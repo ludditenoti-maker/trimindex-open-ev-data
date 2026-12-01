@@ -1,0 +1,5 @@
+body_class,active_models,kbb_models,kbb_median_entry_usd,kbb_min_entry_usd,msrp_median_entry_usd,asking_only_models,asking_median_entry_usd
+Hatchback,4,3,15250,15150,34040,0,
+SUV,52,31,22700,9900,53990,17,39394
+Sedan,17,13,33000,18300,70900,2,59973
+Truck,5,3,48400,47600,54995,2,67498

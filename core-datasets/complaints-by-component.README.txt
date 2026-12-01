@@ -1,0 +1,26 @@
+NHTSA complaints by model year and component
+https://trimindex.com/data/complaints-by-component.csv
+
+One row per model year and NHTSA component: how many owner complaints filed with NHTSA name that component, and how many name any component of its part group (the groups the trim pages' complaint tables and the model-year page count by). A complaint that names several components counts once under each, so component rows cannot be added up; part_group_complaints is the distinct count the pages print.
+
+Data through: 2026-11-22 (records in the NHTSA complaint file through this date).
+Rows: 3,913, plus one header row. UTF-8, comma-separated, RFC 4180 quoting, CRLF line ends.
+A text value that starts with =, +, -, @ or a tab (after any leading spaces) carries a leading apostrophe so spreadsheets do not run it as a formula; numbers are written plainly.
+
+Licence and sources
+- TrimIndex licenses this file under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): its selection, the matching of records to model years and trims, the counts. Credit "TrimIndex (trimindex.com)" and link to https://trimindex.com/data/.
+- The underlying records come from the U.S. National Highway Traffic Safety Administration (NHTSA). NHTSA's terms of use (https://www.nhtsa.gov/about-nhtsa/terms-use) say information on its site is "considered public information and may be distributed or copied". NHTSA's own text (investigation subjects, crash-test ratings) is a U.S. government work (17 U.S.C. 105). Complaints are filed by vehicle owners and recall reports by manufacturers: NHTSA publishes them but did not write them, and it does not verify owner complaints. NHTSA has not reviewed or endorsed TrimIndex.
+
+Columns
+- make: Manufacturer as TrimIndex names it.
+- model: Model as TrimIndex pages name it (EQS Sedan and EQS SUV are separate models).
+- model_year: Model year.
+- part_group: The part group the pages count this component under, in the words of the complaint table (Drive unit, 12-volt battery, Brakes); empty when the component is in no group (UNKNOWN OR OTHER).
+- part_group_complaints: Complaints (distinct NHTSA ODI numbers) for the model year that name any component of this part group, repeated on each of its rows. It is the count the trim pages' complaint tables and the model-year page print for the group. Where one page covers two models (EQS Sedan and EQS SUV), the page counts the complaints of both.
+- nhtsa_component: The component as NHTSA records it, levels separated by colons (for example ELECTRICAL SYSTEM:PROPULSION SYSTEM:CHARGING:PORT). NHTSA also lists a bare system name (ELECTRICAL SYSTEM) as a component of its own.
+- complaints: Complaints (distinct NHTSA ODI numbers) for the model year that name exactly this component. Rows of one part group overlap, so they do not add up to part_group_complaints.
+- model_year_complaints: All complaints TrimIndex matched to the model year.
+- page_url: The TrimIndex model-year page that shows these records.
+
+How the figures are built: https://trimindex.com/methodology/
+Report an error: https://trimindex.com/corrections/

@@ -1,0 +1,32 @@
+NHTSA crash-test stars per trim
+https://trimindex.com/data/crash-test-ratings.csv
+
+One row per TrimIndex trim page: the NHTSA New Car Assessment Program stars of the tested variant the trim matches, "not rated" where NHTSA lists the variant without stars, and "under review" where more than one tested variant could be the trim.
+
+Data through: 2026-11-25 (NHTSA ratings as retrieved on this date).
+Rows: 1,141, plus one header row. UTF-8, comma-separated, RFC 4180 quoting, CRLF line ends.
+A text value that starts with =, +, -, @ or a tab (after any leading spaces) carries a leading apostrophe so spreadsheets do not run it as a formula; numbers are written plainly.
+
+Licence and sources
+- TrimIndex licenses this file under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): its selection, the matching of records to model years and trims, the counts. Credit "TrimIndex (trimindex.com)" and link to https://trimindex.com/data/.
+- The underlying records come from the U.S. National Highway Traffic Safety Administration (NHTSA). NHTSA's terms of use (https://www.nhtsa.gov/about-nhtsa/terms-use) say information on its site is "considered public information and may be distributed or copied". NHTSA's own text (investigation subjects, crash-test ratings) is a U.S. government work (17 U.S.C. 105). Complaints are filed by vehicle owners and recall reports by manufacturers: NHTSA publishes them but did not write them, and it does not verify owner complaints. NHTSA has not reviewed or endorsed TrimIndex.
+
+Columns
+- make: Manufacturer as TrimIndex names it.
+- model: Model as TrimIndex pages name it (EQS Sedan and EQS SUV are separate models).
+- model_year: Model year.
+- trim: Trim as the TrimIndex page names it.
+- trimindex_vehicle_id: TrimIndex vehicle id: the key that joins the per-trim files.
+- status: rated, not_rated, under_review (several tested variants could be this trim) or not_checked.
+- nhtsa_vehicle_id: NHTSA NCAP vehicle id of the tested variant.
+- tested_variant: NHTSA's description of the tested variant.
+- overall_stars: Overall rating, 1 to 5.
+- frontal_stars: Frontal crash, overall.
+- side_stars: Side crash, overall.
+- rollover_stars: Rollover resistance.
+- rollover_risk_pct: NHTSA's rollover risk, percent.
+- retrieved_on: Date the rating was retrieved from NHTSA.
+- page_url: The TrimIndex trim page that shows these figures.
+
+How the figures are built: https://trimindex.com/methodology/
+Report an error: https://trimindex.com/corrections/

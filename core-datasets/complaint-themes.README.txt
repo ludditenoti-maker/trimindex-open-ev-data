@@ -1,0 +1,27 @@
+Complaint themes by model year
+https://trimindex.com/data/complaint-themes.csv
+
+One row per complaint theme: a group of NHTSA complaints about the same problem, grouped by an AI agent from the complaint texts and accepted only after code checked every member and quote. Counts are recomputed from the complaints on file; the share is of the model year's complaints, not a failure rate.
+
+Data through: 2026-11-22 (records in the NHTSA complaint file through this date).
+Rows: 1,223, plus one header row. UTF-8, comma-separated, RFC 4180 quoting, CRLF line ends.
+A text value that starts with =, +, -, @ or a tab (after any leading spaces) carries a leading apostrophe so spreadsheets do not run it as a formula; numbers are written plainly.
+
+Licence and sources
+- TrimIndex licenses this file under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): its selection, the matching of records to model years and trims, the counts and TrimIndex's own scores and themes. Credit "TrimIndex (trimindex.com)" and link to https://trimindex.com/data/.
+- The underlying records come from the U.S. National Highway Traffic Safety Administration (NHTSA). NHTSA's terms of use (https://www.nhtsa.gov/about-nhtsa/terms-use) say information on its site is "considered public information and may be distributed or copied". NHTSA's own text (investigation subjects, crash-test ratings) is a U.S. government work (17 U.S.C. 105). Complaints are filed by vehicle owners and recall reports by manufacturers: NHTSA publishes them but did not write them, and it does not verify owner complaints. NHTSA has not reviewed or endorsed TrimIndex.
+
+Columns
+- make: Manufacturer as TrimIndex names it.
+- model: The model as the themes group its complaints: the page name (Ioniq 5) where every trim of the model year shares one, otherwise the family name (EQS covers EQS Sedan and EQS SUV; Hummer EV covers the Pickup and the SUV). To join with the other files, use page_url, not model.
+- model_year: Model year.
+- theme: Short name of the problem.
+- what_happens: What the complaints in the theme describe, in one sentence.
+- complaints: Complaints in the theme that are on file today.
+- model_year_complaints: All complaints TrimIndex matched to the model year.
+- share_of_complaints_pct: complaints / model_year_complaints × 100, one decimal. A share of complaints filed, not of cars built.
+- checked_on: Date the theme passed the code check.
+- page_url: The TrimIndex model-year page that shows these records.
+
+How the figures are built: https://trimindex.com/methodology/
+Report an error: https://trimindex.com/corrections/

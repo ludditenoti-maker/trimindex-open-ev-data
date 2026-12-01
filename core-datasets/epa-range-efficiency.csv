@@ -1,0 +1,1132 @@
+make,model,model_year,trim,trimindex_vehicle_id,epa_vehicle_id,epa_range_mi,epa_efficiency_kwh_100mi,epa_combined_mpge,epa_charge_240v_hours,epa_record_modified,page_url
+Audi,e-tron,2020,Sportback,58,42674,218,43.9849,77,10,2022-02-02,https://trimindex.com/vehicles/audi/e-tron/2020/sportback/
+Audi,e-tron,2021,e-tron,94,43498,222,43.4088,78,10,2022-02-02,https://trimindex.com/vehicles/audi/e-tron/2021/e-tron/
+Audi,e-tron,2021,Sportback,95,43499,218,43.9807,77,10,2022-02-02,https://trimindex.com/vehicles/audi/e-tron/2021/sportback/
+Audi,e-tron,2022,quattro,174,44920,222,43.4116,78,10,2022-02-02,https://trimindex.com/vehicles/audi/e-tron/2022/quattro/
+Audi,e-tron,2022,Sportback quattro,179,44921,218,43.9841,77,10,2022-02-02,https://trimindex.com/vehicles/audi/e-tron/2022/sportback-quattro/
+Audi,e-tron,2023,quattro,291,45984,226,42.8872,79,10,2023-02-14,https://trimindex.com/vehicles/audi/e-tron/2023/quattro/
+Audi,e-tron,2023,Sportback quattro,297,45987,225,43.1722,78,10,2023-02-14,https://trimindex.com/vehicles/audi/e-tron/2023/sportback-quattro/
+Audi,e-tron GT,2022,e-tron GT,173,44776,238,41.2589,82,10,2022-02-02,https://trimindex.com/vehicles/audi/e-tron-gt/2022/e-tron-gt/
+Audi,e-tron GT,2023,e-tron GT,292,45981,238,41.2589,82,10.5,2023-10-19,https://trimindex.com/vehicles/audi/e-tron-gt/2023/e-tron-gt/
+Audi,e-tron GT,2024,e-tron GT,517,46908,249,39.7102,85,10.5,2024-08-25,https://trimindex.com/vehicles/audi/e-tron-gt/2024/e-tron-gt/
+Audi,e-tron S,2022,(20in wheels),175,44777,208,45.8922,73,10,2022-02-02,https://trimindex.com/vehicles/audi/e-tron-s/2022/20in-wheels/
+Audi,e-tron S,2022,(21/22 inch wheels),177,44778,181,53.3095,63,10,2022-10-26,https://trimindex.com/vehicles/audi/e-tron-s/2022/20in-wheels/
+Audi,e-tron S,2022,Sportback (20 inch wheels),176,44779,212,44.9152,75,10,2022-10-26,https://trimindex.com/vehicles/audi/e-tron-s/2022/sportback-20-inch-wheels/
+Audi,e-tron S,2022,Sportback (21/22 inch wheels),178,44780,185,52.0787,65,10,2022-10-26,https://trimindex.com/vehicles/audi/e-tron-s/2022/sportback-20-inch-wheels/
+Audi,e-tron S,2023,(20 inch wheels),293,45985,208,45.8922,73,10,2023-04-11,https://trimindex.com/vehicles/audi/e-tron-s/2023/20-inch-wheels/
+Audi,e-tron S,2023,(21/22 inch wheels),295,46614,181,53.3095,63,10,2023-05-17,https://trimindex.com/vehicles/audi/e-tron-s/2023/20-inch-wheels/
+Audi,e-tron S,2023,Sportback (20 inch wheels),294,45986,212,44.9152,75,10,2023-02-14,https://trimindex.com/vehicles/audi/e-tron-s/2023/sportback-20-inch-wheels/
+Audi,e-tron S,2023,Sportback (21/22 inch wheels),296,46615,185,52.0787,65,10,2023-05-17,https://trimindex.com/vehicles/audi/e-tron-s/2023/sportback-20-inch-wheels/
+Audi,Q4 e-tron,2022,quattro,180,44781,241,35.6322,95,9,2022-02-02,https://trimindex.com/vehicles/audi/q4-e-tron/2022/quattro/
+Audi,Q4 e-tron,2022,Sportback quattro,181,44782,241,35.6322,95,9,2022-02-02,https://trimindex.com/vehicles/audi/q4-e-tron/2022/sportback-quattro/
+Audi,Q4 e-tron,2023,Q4 e-tron,298,45983,265,32.6939,103,9,2023-02-14,https://trimindex.com/vehicles/audi/q4-e-tron/2023/q4-e-tron/
+Audi,Q4 e-tron,2023,quattro,299,45988,236,36.4003,93,9,2023-02-14,https://trimindex.com/vehicles/audi/q4-e-tron/2023/quattro/
+Audi,Q4 e-tron,2023,Sportback,300,45989,242,35.5517,95,9,2023-02-14,https://trimindex.com/vehicles/audi/q4-e-tron/2023/sportback/
+Audi,Q4 e-tron,2024,Q4 40 e-tron,518,46910,265,32.6939,103,9,2024-08-25,https://trimindex.com/vehicles/audi/q4-e-tron/2024/q4-40-e-tron/
+Audi,Q4 e-tron,2024,Q4 50 e-tron quattro,520,46911,236,36.4003,93,9,2024-08-25,https://trimindex.com/vehicles/audi/q4-e-tron/2024/q4-50-e-tron-quattro/
+Audi,Q4 e-tron,2024,Q4 55 e-tron quattro,519,47810,258,33.7302,100,12,2024-08-25,https://trimindex.com/vehicles/audi/q4-e-tron/2024/q4-55-e-tron-quattro/
+Audi,Q4 e-tron,2024,Q4 Sportback 50 e-tron quattro,521,46912,242,35.5517,95,9,2024-08-25,https://trimindex.com/vehicles/audi/q4-e-tron/2024/q4-sportback-50-e-tron-quattro/
+Audi,Q4 e-tron,2024,Q4 Sportback 55 e-tron quattro,522,47811,258,33.7302,100,12,2024-08-25,https://trimindex.com/vehicles/audi/q4-e-tron/2024/q4-sportback-55-e-tron-quattro/
+Audi,Q4 e-tron,2025,Q4 45 e-tron,789,48296,288,29.4031,115,12,2024-11-18,https://trimindex.com/vehicles/audi/q4-e-tron/2025/q4-45-e-tron/
+Audi,Q4 e-tron,2025,Q4 55 e-tron quattro,790,48681,258,33.7331,100,12,2024-12-16,https://trimindex.com/vehicles/audi/q4-e-tron/2025/q4-55-e-tron-quattro/
+Audi,Q4 e-tron,2025,Q4 Sportback 55 e-tron quattro,791,48682,258,33.7331,100,12,2025-06-25,https://trimindex.com/vehicles/audi/q4-e-tron/2025/q4-sportback-55-e-tron-quattro/
+Audi,Q4 e-tron,2026,Q4 45 e-tron,1084,49612,288,29.4031,115,12,2025-12-11,https://trimindex.com/vehicles/audi/q4-e-tron/2026/q4-45-e-tron/
+Audi,Q4 e-tron,2026,Q4 55 e-tron quattro,1083,50182,251,34.626,97,9.5,2026-02-18,https://trimindex.com/vehicles/audi/q4-e-tron/2026/q4-55-e-tron-quattro/
+Audi,Q4 e-tron,2026,Q4 Sportback 55 e-tron quattro,1085,50183,251,34.626,97,9.5,2026-02-18,https://trimindex.com/vehicles/audi/q4-e-tron/2026/q4-sportback-55-e-tron-quattro/
+Audi,Q6 e-tron,2025,(19 inch wheels),793,48683,310,33.7501,100,14,2024-12-16,https://trimindex.com/vehicles/audi/q6-e-tron/2025/19-inch-wheels/
+Audi,Q6 e-tron,2025,(20 inch wheels),792,48684,298,35.2131,96,14,2024-12-16,https://trimindex.com/vehicles/audi/q6-e-tron/2025/19-inch-wheels/
+Audi,Q6 e-tron,2025,Q6 Sportback e-tron quattro (19 inch wheels),797,48686,319,32.6976,103,14,2024-12-16,https://trimindex.com/vehicles/audi/q6-e-tron/2025/q6-sportback-e-tron-quattro-19-inch-wheels/
+Audi,Q6 e-tron,2025,Q6 Sportback e-tron quattro (20 inch wheels),798,48687,305,34.2764,98,14,2024-12-16,https://trimindex.com/vehicles/audi/q6-e-tron/2025/q6-sportback-e-tron-quattro-19-inch-wheels/
+Audi,Q6 e-tron,2025,quattro (19 inch wheels),794,48297,307,34.0414,99,14,2024-09-10,https://trimindex.com/vehicles/audi/q6-e-tron/2025/quattro-19-inch-wheels/
+Audi,Q6 e-tron,2025,quattro (20 inch wheels),795,48298,295,35.3024,95,14,2024-09-10,https://trimindex.com/vehicles/audi/q6-e-tron/2025/quattro-19-inch-wheels/
+Audi,Q6 e-tron,2025,ultra,796,48685,321,32.4863,104,14,2024-12-16,https://trimindex.com/vehicles/audi/q6-e-tron/2025/ultra/
+Audi,Q8 e-tron,2024,Q8 Sportback e-tron quattro,524,47440,296,38.9209,87,16,2024-08-25,https://trimindex.com/vehicles/audi/q8-e-tron/2024/q8-sportback-e-tron-quattro/
+Audi,Q8 e-tron,2024,Q8 Sportback e-tron ultra quattro,525,46914,300,39.1925,86,16,2024-08-25,https://trimindex.com/vehicles/audi/q8-e-tron/2024/q8-sportback-e-tron-ultra-quattro/
+Audi,Q8 e-tron,2024,quattro,523,46913,285,41.3796,81,16,2024-08-25,https://trimindex.com/vehicles/audi/q8-e-tron/2024/quattro/
+Audi,Q8 e-tron,2025,Q8 Sportback e-tron quattro (20 inch wheels),801,48301,272,43.1758,78,16,2024-09-10,https://trimindex.com/vehicles/audi/q8-e-tron/2025/q8-sportback-e-tron-quattro-20-inch-wheels/
+Audi,Q8 e-tron,2025,Q8 Sportback e-tron quattro (21 inch wheels),802,48302,254,45.5353,74,16,2024-09-10,https://trimindex.com/vehicles/audi/q8-e-tron/2025/q8-sportback-e-tron-quattro-20-inch-wheels/
+Audi,Q8 e-tron,2025,quattro (20 inch wheels),799,48299,272,43.1758,78,16,2024-09-10,https://trimindex.com/vehicles/audi/q8-e-tron/2025/quattro-20-inch-wheels/
+Audi,Q8 e-tron,2025,quattro (21 inch wheels),800,48300,254,45.5353,74,16,2024-09-10,https://trimindex.com/vehicles/audi/q8-e-tron/2025/quattro-20-inch-wheels/
+Audi,RS e-tron GT,2022,RS e-tron GT,182,44783,232,41.8433,81,10,2022-02-02,https://trimindex.com/vehicles/audi/rs-e-tron-gt/2022/rs-e-tron-gt/
+Audi,RS e-tron GT,2023,RS e-tron GT,301,45982,232,41.8433,81,10.5,2023-10-19,https://trimindex.com/vehicles/audi/rs-e-tron-gt/2023/rs-e-tron-gt/
+Audi,RS e-tron GT,2024,RS e-tron GT,526,46909,249,39.7102,85,10.5,2024-08-25,https://trimindex.com/vehicles/audi/rs-e-tron-gt/2024/rs-e-tron-gt/
+Audi,RS e-tron GT,2025,Performance,803,48993,278,40.1762,84,15.5,2025-04-08,https://trimindex.com/vehicles/audi/rs-e-tron/2025/gt-performance/
+Audi,RS e-tron GT,2026,Performance,1087,50184,278,40.1788,84,15.5,2026-02-18,https://trimindex.com/vehicles/audi/rs-e-tron/2026/gt-performance/
+Audi,S e-tron GT,2025,(20 inch wheels),804,48688,300,37.6493,90,15.5,2024-12-16,https://trimindex.com/vehicles/audi/s-e-tron/2025/gt-20-inch-wheels/
+Audi,S e-tron GT,2025,(21 inch wheels),805,48689,294,38.5,88,15.5,2024-12-16,https://trimindex.com/vehicles/audi/s-e-tron/2025/gt-20-inch-wheels/
+Audi,S e-tron GT,2026,(20 inch wheels),1088,50185,300,37.6493,90,15.5,2026-02-18,https://trimindex.com/vehicles/audi/s-e-tron/2026/gt-20-inch-wheels/
+Audi,S e-tron GT,2026,(21 inch wheels),1086,50186,294,38.5,88,15.5,2026-02-18,https://trimindex.com/vehicles/audi/s-e-tron/2026/gt-20-inch-wheels/
+Audi,SQ6 e-tron,2025,SQ6 e-tron,806,48303,275,37.8055,89,14,2024-09-10,https://trimindex.com/vehicles/audi/sq6-e-tron/2025/sq6-e-tron/
+Audi,SQ6 e-tron,2025,SQ6 Sportback e-tron,807,48690,283,36.8708,91,14,2025-03-14,https://trimindex.com/vehicles/audi/sq6-e-tron/2025/sq6-sportback-e-tron/
+Audi,SQ8 e-tron,2024,(20 inch wheels),527,47441,253,46.1062,73,16,2024-08-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2024/20-inch-wheels/
+Audi,SQ8 e-tron,2024,(21/22 inch wheels),528,47442,218,53.8641,63,16,2024-08-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2024/20-inch-wheels/
+Audi,SQ8 e-tron,2024,SQ8 Sportback e-tron (20 inch wheels),529,47443,253,46.1062,73,16,2024-08-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2024/sq8-sportback-e-tron-20-inch-wheels/
+Audi,SQ8 e-tron,2024,SQ8 Sportback e-tron (21/22 inch wheels),530,47444,218,53.8641,63,16,2024-08-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2024/sq8-sportback-e-tron-20-inch-wheels/
+Audi,SQ8 e-tron,2025,(20 inch wheels),808,48304,242,48.1489,70,16,2024-08-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2025/20-inch-wheels/
+Audi,SQ8 e-tron,2025,(21/22 inch wheels),810,48305,208,56.2587,60,16,2024-08-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2025/20-inch-wheels/
+Audi,SQ8 e-tron,2025,SQ8 Sportback e-tron (20 inch wheels),809,48306,242,48.1489,70,16,2024-08-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2025/sq8-sportback-e-tron-20-inch-wheels/
+Audi,SQ8 e-tron,2025,SQ8 Sportback e-tron (21/22 inch wheels),811,48307,208,56.2587,60,16,2024-08-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2025/sq8-sportback-e-tron-20-inch-wheels/
+BMW,i3,2020,i3,28,42512,153,29.7947,113,7,2020-04-14,https://trimindex.com/vehicles/bmw/i3/2020/i3/
+BMW,i3,2020,s,29,42513,153,29.7947,113,7,2020-04-14,https://trimindex.com/vehicles/bmw/i3/2020/s/
+BMW,i3,2021,i3,92,43819,153,29.7947,113,7,2022-02-02,https://trimindex.com/vehicles/bmw/i3/2021/i3/
+BMW,i3,2021,s,93,43662,153,29.7947,113,7,2022-02-02,https://trimindex.com/vehicles/bmw/i3/2021/s/
+BMW,i4,2022,eDrive40 Gran Coupe (18 inch wheels),161,45133,301,30.9281,109,10,2022-10-26,https://trimindex.com/vehicles/bmw/i4/2022/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2022,eDrive40 Gran Coupe (19 inch wheels),163,45134,282,33.9513,99,10,2022-10-26,https://trimindex.com/vehicles/bmw/i4/2022/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2022,M50 Gran Coupe (19 inch wheels),165,45131,270,35.2367,96,10,2022-10-26,https://trimindex.com/vehicles/bmw/i4/2022/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2022,M50 Gran Coupe (20 inch wheels),162,45132,227,42.3096,80,10,2022-10-26,https://trimindex.com/vehicles/bmw/i4/2022/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2023,eDrive35 Gran Coupe (18 inch Wheels),275,46616,256,29.832,113,8,2023-06-01,https://trimindex.com/vehicles/bmw/i4/2023/edrive35-gran-coupe-18-inch-wheels/
+BMW,i4,2023,eDrive35 Gran Coupe (19 inch Wheels),276,46617,235,32.2177,105,8,2023-06-01,https://trimindex.com/vehicles/bmw/i4/2023/edrive35-gran-coupe-18-inch-wheels/
+BMW,i4,2023,eDrive40 Gran Coupe (18 inch wheels),273,45992,301,33.9144,109,10,2023-06-01,https://trimindex.com/vehicles/bmw/i4/2023/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2023,eDrive40 Gran Coupe (19 inch Wheels),274,46618,282,33.9144,99,10,2023-10-19,https://trimindex.com/vehicles/bmw/i4/2023/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2023,M50 Gran Coupe (19 inch wheels),277,45990,271,35.2249,96,10,2023-06-01,https://trimindex.com/vehicles/bmw/i4/2023/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2023,M50 Gran Coupe (20 inch wheels),278,45991,227,42.3096,80,10,2023-06-01,https://trimindex.com/vehicles/bmw/i4/2023/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2024,eDrive35 Gran Coupe (18 inch Wheels),468,46919,276,27.982,120,7,2024-08-25,https://trimindex.com/vehicles/bmw/i4/2024/edrive35-gran-coupe-18-inch-wheels/
+BMW,i4,2024,eDrive35 Gran Coupe (19 inch Wheels),469,46920,252,30.7674,110,7,2024-08-25,https://trimindex.com/vehicles/bmw/i4/2024/edrive35-gran-coupe-18-inch-wheels/
+BMW,i4,2024,eDrive40 Gran Coupe (18 inch Wheels),470,46921,301,30.9281,109,8,2024-08-25,https://trimindex.com/vehicles/bmw/i4/2024/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2024,eDrive40 Gran Coupe (19 inch Wheels),471,46922,283,33.8558,100,8,2024-08-25,https://trimindex.com/vehicles/bmw/i4/2024/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2024,M50 Gran Coupe (19 inch wheels),472,46915,269,35.3627,95,8,2024-08-25,https://trimindex.com/vehicles/bmw/i4/2024/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2024,M50 Gran Coupe (20 inch wheels),473,46916,227,42.3096,80,8,2024-08-25,https://trimindex.com/vehicles/bmw/i4/2024/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2024,xDrive40 Gran Coupe (18 inch Wheels),474,46917,307,30.9718,109,8,2024-08-25,https://trimindex.com/vehicles/bmw/i4/2024/xdrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2024,xDrive40 Gran Coupe (19 inch Wheels),475,46918,279,34.1406,99,8,2024-08-25,https://trimindex.com/vehicles/bmw/i4/2024/xdrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2025,eDrive35 Gran Coupe (18 inch Wheels),736,48308,266,29.1671,116,8,2024-12-16,https://trimindex.com/vehicles/bmw/i4/2025/edrive35-gran-coupe-18-inch-wheels/
+BMW,i4,2025,eDrive35 Gran Coupe (19 inch Wheels),739,48309,244,31.7304,106,8,2024-12-16,https://trimindex.com/vehicles/bmw/i4/2025/edrive35-gran-coupe-18-inch-wheels/
+BMW,i4,2025,eDrive40 Gran Coupe (18 inch wheels),737,48310,318,30.1552,112,10,2024-09-10,https://trimindex.com/vehicles/bmw/i4/2025/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2025,eDrive40 Gran Coupe (19 inch Wheels),738,48311,295,32.3112,104,10,2024-09-10,https://trimindex.com/vehicles/bmw/i4/2025/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2025,M50 Gran Coupe (19 inch wheels),740,48312,267,35.8724,94,10,2024-09-10,https://trimindex.com/vehicles/bmw/i4/2025/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2025,M50 Gran Coupe (20 inch wheels),741,48313,227,42.1631,80,10,2024-09-10,https://trimindex.com/vehicles/bmw/i4/2025/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2025,xDrive40 Gran Coupe (18 inch Wheels),742,48314,287,33.4089,101,10,2024-09-10,https://trimindex.com/vehicles/bmw/i4/2025/xdrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2025,xDrive40 Gran Coupe (19 inch Wheels),743,48315,268,35.9861,94,10,2024-09-10,https://trimindex.com/vehicles/bmw/i4/2025/xdrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2026,eDrive35 Gran Coupe (19 inch Wheels),1032,50187,251,30.8327,109,7,2026-02-18,https://trimindex.com/vehicles/bmw/i4/2026/edrive35-gran-coupe-19-inch-wheels/
+BMW,i4,2026,eDrive40 Gran Coupe (18 inch wheels),1031,50188,333,28.527,118,9,2026-02-18,https://trimindex.com/vehicles/bmw/i4/2026/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2026,eDrive40 Gran Coupe (19 inch Wheels),1033,50189,307,31.0961,108,9,2026-02-18,https://trimindex.com/vehicles/bmw/i4/2026/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2026,M60 xDrive Gran Coupe (19 inch Wheels),1035,50190,278,34.3964,98,9,2026-02-18,https://trimindex.com/vehicles/bmw/i4/2026/m60-xdrive-gran-coupe-19-inch-wheels/
+BMW,i4,2026,M60 xDrive Gran Coupe (20 inch Wheels),1036,50191,232,41.4376,81,9,2026-02-18,https://trimindex.com/vehicles/bmw/i4/2026/m60-xdrive-gran-coupe-19-inch-wheels/
+BMW,i4,2026,xDrive40 Gran Coupe (18 inch Wheels),1037,50192,287,33.4089,101,8,2026-02-18,https://trimindex.com/vehicles/bmw/i4/2026/xdrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2026,xDrive40 Gran Coupe (19 inch Wheels),1038,50193,268,35.9861,94,8,2026-02-18,https://trimindex.com/vehicles/bmw/i4/2026/xdrive40-gran-coupe-18-inch-wheels/
+BMW,i5,2024,eDrive40 Sedan (19 inch Wheels),476,46923,295,32.2089,105,8,2024-08-25,https://trimindex.com/vehicles/bmw/i5/2024/edrive40-sedan-19-inch-wheels/
+BMW,i5,2024,eDrive40 Sedan (20 inch Wheels),477,46924,278,34.2082,99,8,2024-08-25,https://trimindex.com/vehicles/bmw/i5/2024/edrive40-sedan-19-inch-wheels/
+BMW,i5,2024,eDrive40 Sedan (21 inch Wheels),478,46925,270,35.2736,96,8,2024-08-25,https://trimindex.com/vehicles/bmw/i5/2024/edrive40-sedan-19-inch-wheels/
+BMW,i5,2024,M60 xDrive Sedan (19 inch Wheels),479,46926,256,37.0351,91,8,2024-08-25,https://trimindex.com/vehicles/bmw/i5/2024/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2024,M60 xDrive Sedan (20 inch Wheels),480,46927,248,37.7438,89,8,2024-08-25,https://trimindex.com/vehicles/bmw/i5/2024/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2024,M60 xDrive Sedan (21 inch Wheels),481,46928,240,39.5995,85,8,2024-08-25,https://trimindex.com/vehicles/bmw/i5/2024/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2025,eDrive40 Sedan (19 inch Wheels),744,48316,295,32.2089,105,10,2024-09-10,https://trimindex.com/vehicles/bmw/i5/2025/edrive40-sedan-19-inch-wheels/
+BMW,i5,2025,eDrive40 Sedan (20 inch Wheels),745,48317,278,34.2082,99,10,2024-09-10,https://trimindex.com/vehicles/bmw/i5/2025/edrive40-sedan-19-inch-wheels/
+BMW,i5,2025,eDrive40 Sedan (21 inch Wheels),746,48318,271,35.2736,96,10,2024-09-10,https://trimindex.com/vehicles/bmw/i5/2025/edrive40-sedan-19-inch-wheels/
+BMW,i5,2025,M60 xDrive Sedan (19 inch Wheels),747,48319,253,37.5255,90,10,2024-09-10,https://trimindex.com/vehicles/bmw/i5/2025/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2025,M60 xDrive Sedan (20 inch Wheels),748,48320,250,38.2436,88,10,2024-09-10,https://trimindex.com/vehicles/bmw/i5/2025/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2025,M60 xDrive Sedan (21 inch Wheels),749,48321,239,40.1239,84,10,2024-09-10,https://trimindex.com/vehicles/bmw/i5/2025/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2025,xDrive40 Sedan (19 inch Wheels),750,48322,266,36.1443,93,10,2024-09-10,https://trimindex.com/vehicles/bmw/i5/2025/xdrive40-sedan-19-inch-wheels/
+BMW,i5,2025,xDrive40 Sedan (20 inch Wheels),751,48323,262,36.2955,93,10,2024-09-10,https://trimindex.com/vehicles/bmw/i5/2025/xdrive40-sedan-19-inch-wheels/
+BMW,i5,2025,xDrive40 Sedan (21 inch Wheels),752,48324,248,38.8179,87,10,2024-09-10,https://trimindex.com/vehicles/bmw/i5/2025/xdrive40-sedan-19-inch-wheels/
+BMW,i5,2026,eDrive40 Sedan (19 inch Wheels),1039,49613,310,30.6096,110,8,2025-10-28,https://trimindex.com/vehicles/bmw/i5/2026/edrive40-sedan-19-inch-wheels/
+BMW,i5,2026,eDrive40 Sedan (20 inch Wheels),1040,49614,300,31.7381,106,8,2025-10-28,https://trimindex.com/vehicles/bmw/i5/2026/edrive40-sedan-19-inch-wheels/
+BMW,i5,2026,eDrive40 Sedan (21 inch Wheels),1041,49615,278,34.4815,98,8,2025-10-28,https://trimindex.com/vehicles/bmw/i5/2026/edrive40-sedan-19-inch-wheels/
+BMW,i5,2026,M60 xDrive Sedan (19 inch Wheels),1042,50194,277,34.1426,99,8,2026-02-18,https://trimindex.com/vehicles/bmw/i5/2026/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2026,M60 xDrive Sedan (20 inch Wheels),1043,50195,266,35.8185,94,8,2026-02-18,https://trimindex.com/vehicles/bmw/i5/2026/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2026,M60 xDrive Sedan (21 inch Wheels),1044,50196,259,37.1253,91,8,2026-02-18,https://trimindex.com/vehicles/bmw/i5/2026/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2026,xDrive40 Sedan (19 inch Wheels),1045,49616,278,34.3752,98,8,2025-10-28,https://trimindex.com/vehicles/bmw/i5/2026/xdrive40-sedan-19-inch-wheels/
+BMW,i5,2026,xDrive40 Sedan (20 inch Wheels),1046,49617,272,35.2224,96,8,2025-10-28,https://trimindex.com/vehicles/bmw/i5/2026/xdrive40-sedan-19-inch-wheels/
+BMW,i5,2026,xDrive40 Sedan (21 inch Wheels),1047,49618,259,37.2045,91,8,2025-10-28,https://trimindex.com/vehicles/bmw/i5/2026/xdrive40-sedan-19-inch-wheels/
+BMW,i7,2023,xDrive60 Sedan (19 inch wheels),279,45993,318,37.7519,89,12,2022-10-26,https://trimindex.com/vehicles/bmw/i7/2023/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2023,xDrive60 Sedan (20 inch wheels),280,45994,296,40.6332,83,12,2022-10-26,https://trimindex.com/vehicles/bmw/i7/2023/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2023,xDrive60 Sedan (21 inch wheels),281,45995,308,38.7578,87,12,2022-10-26,https://trimindex.com/vehicles/bmw/i7/2023/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2024,eDrive50 Sedan (19 inch Wheels),482,46929,321,37.3574,90,11,2024-08-25,https://trimindex.com/vehicles/bmw/i7/2024/edrive50-sedan-19-inch-wheels/
+BMW,i7,2024,eDrive50 Sedan (20 inch Wheels),483,46930,301,38.9985,86,11,2024-08-25,https://trimindex.com/vehicles/bmw/i7/2024/edrive50-sedan-19-inch-wheels/
+BMW,i7,2024,eDrive50 Sedan (21 inch Wheels),484,46931,311,38.0941,88,11,2024-08-25,https://trimindex.com/vehicles/bmw/i7/2024/edrive50-sedan-19-inch-wheels/
+BMW,i7,2024,M70 xDrive Sedan (20 inch Wheels),485,46932,274,44.0186,77,11,2024-08-25,https://trimindex.com/vehicles/bmw/i7/2024/m70-xdrive-sedan-21-inch-wheels/
+BMW,i7,2024,M70 xDrive Sedan (21 inch Wheels),486,46933,291,41.5264,81,11,2024-08-25,https://trimindex.com/vehicles/bmw/i7/2024/m70-xdrive-sedan-21-inch-wheels/
+BMW,i7,2024,xDrive60 Sedan (19 inch wheels),487,46934,317,37.6463,90,11,2024-08-25,https://trimindex.com/vehicles/bmw/i7/2024/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2024,xDrive60 Sedan (20 inch wheels),488,46935,298,40.2123,84,11,2024-08-25,https://trimindex.com/vehicles/bmw/i7/2024/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2024,xDrive60 Sedan (21 inch wheels),489,46936,307,38.2532,88,11,2024-08-25,https://trimindex.com/vehicles/bmw/i7/2024/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2025,eDrive50 Sedan (19 inch Wheels),753,48325,314,38.1958,88,12,2024-09-10,https://trimindex.com/vehicles/bmw/i7/2025/edrive50-sedan-19-inch-wheels/
+BMW,i7,2025,eDrive50 Sedan (20 inch Wheels),754,48326,301,39.8738,85,12,2024-09-10,https://trimindex.com/vehicles/bmw/i7/2025/edrive50-sedan-19-inch-wheels/
+BMW,i7,2025,eDrive50 Sedan (21 inch Wheels),755,48327,307,38.949,87,12,2024-09-10,https://trimindex.com/vehicles/bmw/i7/2025/edrive50-sedan-19-inch-wheels/
+BMW,i7,2025,M70 xDrive Sedan (20 inch Wheels),756,48328,268,44.9556,75,12,2024-09-10,https://trimindex.com/vehicles/bmw/i7/2025/m70-xdrive-sedan-21-inch-wheels/
+BMW,i7,2025,M70 xDrive Sedan (21 inch Wheels),757,48329,285,42.4501,79,12,2024-09-10,https://trimindex.com/vehicles/bmw/i7/2025/m70-xdrive-sedan-21-inch-wheels/
+BMW,i7,2025,xDrive60 Sedan (19 inch wheels),758,48330,311,38.4128,88,12,2024-09-10,https://trimindex.com/vehicles/bmw/i7/2025/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2025,xDrive60 Sedan (20 inch wheels),759,48331,296,40.754,83,12,2024-09-10,https://trimindex.com/vehicles/bmw/i7/2025/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2025,xDrive60 Sedan (21inch wheels),760,48332,308,38.7685,87,12,2024-09-10,https://trimindex.com/vehicles/bmw/i7/2025/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2026,eDrive50 Sedan (19 inch Wheels),1048,49940,314,38.1958,88,10,2025-12-11,https://trimindex.com/vehicles/bmw/i7/2026/edrive50-sedan-19-inch-wheels/
+BMW,i7,2026,eDrive50 Sedan (20 inch Wheels),1049,49941,301,39.8738,85,10,2025-12-11,https://trimindex.com/vehicles/bmw/i7/2026/edrive50-sedan-19-inch-wheels/
+BMW,i7,2026,eDrive50 Sedan (21 inch Wheels),1050,49942,307,38.949,87,10,2025-12-11,https://trimindex.com/vehicles/bmw/i7/2026/edrive50-sedan-19-inch-wheels/
+BMW,i7,2026,M70 xDrive Sedan (20 inch Wheels),1052,49943,267,45.0571,75,10,2025-12-11,https://trimindex.com/vehicles/bmw/i7/2026/m70-xdrive-sedan-21-inch-wheels/
+BMW,i7,2026,M70 xDrive Sedan (21 inch Wheels),1051,49944,285,42.4501,79,10,2025-12-11,https://trimindex.com/vehicles/bmw/i7/2026/m70-xdrive-sedan-21-inch-wheels/
+BMW,i7,2026,xDrive60 Sedan (19 inch Wheels),1054,49945,311,38.4128,88,10,2025-12-11,https://trimindex.com/vehicles/bmw/i7/2026/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2026,xDrive60 Sedan (20 inch Wheels),1053,49946,296,40.754,83,10,2025-12-11,https://trimindex.com/vehicles/bmw/i7/2026/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2026,xDrive60 Sedan (21 inch Wheels),1055,49947,308,38.7685,87,10,2025-12-11,https://trimindex.com/vehicles/bmw/i7/2026/xdrive60-sedan-19-inch-wheels/
+BMW,iX,2022,xDrive50 (20 inch wheels),164,45135,324,38.9911,86,12,2022-10-26,https://trimindex.com/vehicles/bmw/ix/2022/xdrive50-20-inch-wheels/
+BMW,iX,2022,xDrive50 (21 inch wheels),166,45136,305,40.6757,83,12,2022-10-26,https://trimindex.com/vehicles/bmw/ix/2022/xdrive50-20-inch-wheels/
+BMW,iX,2022,xDrive50 (22 inch wheels),167,45137,315,39.2692,86,12,2022-10-26,https://trimindex.com/vehicles/bmw/ix/2022/xdrive50-20-inch-wheels/
+BMW,iX,2023,M60 (21 inch wheels),286,45326,288,43.5015,77,12,2022-10-26,https://trimindex.com/vehicles/bmw/ix/2023/m60-21-inch-wheels/
+BMW,iX,2023,M60 (22 inch wheels),282,45327,274,42.99,78,12,2022-10-26,https://trimindex.com/vehicles/bmw/ix/2023/m60-21-inch-wheels/
+BMW,iX,2023,xDrive50 (20 inch wheels),283,45996,324,38.9911,86,12,2022-10-26,https://trimindex.com/vehicles/bmw/ix/2023/xdrive50-20-inch-wheels/
+BMW,iX,2023,xDrive50 (21 inch wheels),284,45997,305,40.6757,83,12,2022-10-26,https://trimindex.com/vehicles/bmw/ix/2023/xdrive50-20-inch-wheels/
+BMW,iX,2023,xDrive50 (22 inch wheels),285,45998,315,39.2692,86,12,2022-10-26,https://trimindex.com/vehicles/bmw/ix/2023/xdrive50-20-inch-wheels/
+BMW,iX,2024,M60 (21 inch Wheels),490,46937,296,42.2946,80,11,2024-08-25,https://trimindex.com/vehicles/bmw/ix/2024/m60-21-inch-wheels/
+BMW,iX,2024,M60 (22 inch Wheels),491,46938,296,42.2946,80,11,2024-08-25,https://trimindex.com/vehicles/bmw/ix/2024/m60-21-inch-wheels/
+BMW,iX,2024,xDrive40 (20 inch Wheels),492,46939,217,39.3181,86,8,2024-08-25,https://trimindex.com/vehicles/bmw/ix/2024/xdrive40-20-inch-wheels/
+BMW,iX,2024,xDrive40 (21 inch Wheels),493,46940,217,39.3181,86,8,2024-08-25,https://trimindex.com/vehicles/bmw/ix/2024/xdrive40-20-inch-wheels/
+BMW,iX,2024,xDrive40 (22 inch Wheels),494,46941,217,39.3181,86,8,2024-08-25,https://trimindex.com/vehicles/bmw/ix/2024/xdrive40-20-inch-wheels/
+BMW,iX,2024,xDrive50 (20 inch wheels),495,46942,307,40.8272,83,11,2024-08-25,https://trimindex.com/vehicles/bmw/ix/2024/xdrive50-20-inch-wheels/
+BMW,iX,2024,xDrive50 (21 inch wheels),496,46943,307,40.8272,83,11,2024-08-25,https://trimindex.com/vehicles/bmw/ix/2024/xdrive50-20-inch-wheels/
+BMW,iX,2024,xDrive50 (22 inch wheels),497,46944,307,40.8272,83,11,2024-08-25,https://trimindex.com/vehicles/bmw/ix/2024/xdrive50-20-inch-wheels/
+BMW,iX,2025,M60 (21 inch Wheels),761,48333,284,44.3995,76,13,2024-09-10,https://trimindex.com/vehicles/bmw/ix/2025/m60-22-inch-wheels/
+BMW,iX,2025,M60 (22 inch Wheels),762,48334,285,43.742,77,13,2024-09-10,https://trimindex.com/vehicles/bmw/ix/2025/m60-22-inch-wheels/
+BMW,iX,2025,xDrive40 (20 inch Wheels),763,48335,217,39.2541,86,9,2024-11-18,https://trimindex.com/vehicles/bmw/ix/2025/xdrive40-22-inch-wheels/
+BMW,iX,2025,xDrive40 (21 inch Wheels),764,48336,211,40.6422,83,9,2024-11-18,https://trimindex.com/vehicles/bmw/ix/2025/xdrive40-22-inch-wheels/
+BMW,iX,2025,xDrive40 (22 inch Wheels),765,48337,219,38.578,87,9,2024-11-18,https://trimindex.com/vehicles/bmw/ix/2025/xdrive40-22-inch-wheels/
+BMW,iX,2025,xDrive50 (20 inch wheels),766,48338,309,40.5945,83,13,2024-09-10,https://trimindex.com/vehicles/bmw/ix/2025/xdrive50-20-inch-wheels/
+BMW,iX,2025,xDrive50 (21 inch wheels),767,48339,303,41.4396,81,13,2024-09-10,https://trimindex.com/vehicles/bmw/ix/2025/xdrive50-20-inch-wheels/
+BMW,iX,2025,xDrive50 (22 inch wheels),768,48340,302,41.4915,81,13,2024-09-10,https://trimindex.com/vehicles/bmw/ix/2025/xdrive50-20-inch-wheels/
+BMW,iX,2026,M70 (21 inch Wheels),1056,49627,303,41.9857,80,11,2025-10-28,https://trimindex.com/vehicles/bmw/ix/2026/m70-21-inch-wheels/
+BMW,iX,2026,M70 (22 inch Wheels),1057,49628,284,44.4809,76,11,2025-10-28,https://trimindex.com/vehicles/bmw/ix/2026/m70-21-inch-wheels/
+BMW,iX,2026,M70 (23 inch Wheels),1058,49629,283,44.8149,75,11,2025-10-28,https://trimindex.com/vehicles/bmw/ix/2026/m70-21-inch-wheels/
+BMW,iX,2026,xDrive45 (20 inch Wheels),1059,49619,312,35.9932,94,10,2025-10-28,https://trimindex.com/vehicles/bmw/ix/2026/xdrive45-20-inch-wheels/
+BMW,iX,2026,xDrive45 (21 inch Wheels),1060,49620,297,37.7189,89,10,2025-10-28,https://trimindex.com/vehicles/bmw/ix/2026/xdrive45-20-inch-wheels/
+BMW,iX,2026,xDrive45 (22 inch Wheels),1061,49621,279,40.266,84,10,2025-10-28,https://trimindex.com/vehicles/bmw/ix/2026/xdrive45-20-inch-wheels/
+BMW,iX,2026,xDrive45 (23 inch Wheels),1062,49622,290,38.6474,87,10,2025-10-28,https://trimindex.com/vehicles/bmw/ix/2026/xdrive45-20-inch-wheels/
+BMW,iX,2026,xDrive60 (20 inch Wheels),1063,49623,364,34.7115,97,11,2025-10-28,https://trimindex.com/vehicles/bmw/ix/2026/xdrive60-20-inch-wheels/
+BMW,iX,2026,xDrive60 (21 inch Wheels),1064,49624,341,37.2214,91,11,2025-10-28,https://trimindex.com/vehicles/bmw/ix/2026/xdrive60-20-inch-wheels/
+BMW,iX,2026,xDrive60 (22 inch Wheels),1065,49625,327,38.5172,88,11,2025-10-28,https://trimindex.com/vehicles/bmw/ix/2026/xdrive60-20-inch-wheels/
+BMW,iX,2026,xDrive60 (23 inch Wheels),1066,49626,318,39.5629,85,11,2025-10-28,https://trimindex.com/vehicles/bmw/ix/2026/xdrive60-20-inch-wheels/
+Cadillac,CELESTIQ,2025,CELESTIQ,732,49067,303,41.6988,81,8,2025-06-11,https://trimindex.com/vehicles/cadillac/celestiq/2025/celestiq/
+Cadillac,CELESTIQ,2026,CELESTIQ,1017,50197,303,41.6988,81,8,2026-02-18,https://trimindex.com/vehicles/cadillac/celestiq/2026/celestiq/
+Cadillac,LYRIQ,2023,AWD,271,46619,307,37.981,89,10.7,2023-10-19,https://trimindex.com/vehicles/cadillac/lyriq/2023/awd/
+Cadillac,LYRIQ,2023,LYRIQ,272,45749,312,37.6878,89,6.5,2023-10-19,https://trimindex.com/vehicles/cadillac/lyriq/2023/lyriq/
+Cadillac,LYRIQ,2024,AWD,466,47812,307,37.981,89,6.7,2024-08-25,https://trimindex.com/vehicles/cadillac/lyriq/2024/awd/
+Cadillac,LYRIQ,2024,LYRIQ,465,46945,314,38.0898,88,6.5,2024-08-25,https://trimindex.com/vehicles/cadillac/lyriq/2024/lyriq/
+Cadillac,LYRIQ,2025,AWD (11 kW Charger),734,48692,319,37.6053,89,11.2,2024-12-16,https://trimindex.com/vehicles/cadillac/lyriq/2025/awd-11-kw-charger/
+Cadillac,LYRIQ,2025,AWD (19 kW Charger),735,48693,303,39.7563,86,7,2024-12-16,https://trimindex.com/vehicles/cadillac/lyriq/2025/awd-11-kw-charger/
+Cadillac,LYRIQ,2025,LYRIQ,733,48691,326,36.008,92,11.2,2024-12-16,https://trimindex.com/vehicles/cadillac/lyriq/2025/lyriq/
+Cadillac,LYRIQ,2026,(11 kW Charger),1018,49631,326,36.8206,92,11.2,2025-10-03,https://trimindex.com/vehicles/cadillac/lyriq/2026/11-kw-charger/
+Cadillac,LYRIQ,2026,(19 kW Charger),1029,49632,326,36.8364,91,7,2025-10-03,https://trimindex.com/vehicles/cadillac/lyriq/2026/11-kw-charger/
+Cadillac,LYRIQ,2026,AWD,1019,49948,303,39.7147,85,7,2025-10-03,https://trimindex.com/vehicles/cadillac/lyriq/2026/awd/
+Cadillac,LYRIQ,2026,PAWD,1020,49635,319,37.9814,89,11.2,2025-10-03,https://trimindex.com/vehicles/cadillac/lyriq/2026/pawd/
+Cadillac,LYRIQ,2026,PAWD V Series (11 kW Charger),1021,49633,285,42.359,80,11.2,2025-09-25,https://trimindex.com/vehicles/cadillac/lyriq/2026/pawd-v-series-11-kw-charger/
+Cadillac,LYRIQ,2026,PAWD V Series (19 kW Charger),1022,49634,285,42.359,80,7,2025-09-25,https://trimindex.com/vehicles/cadillac/lyriq/2026/pawd-v-series-11-kw-charger/
+Cadillac,OPTIQ,2026,AWD (11 kW Charger),1023,49951,303,34.0237,99,9.5,2025-10-03,https://trimindex.com/vehicles/cadillac/optiq/2026/awd-11-kw-charger/
+Cadillac,OPTIQ,2026,AWD (19 kW Charger),1030,49952,303,34.0237,99,5.9,2025-10-03,https://trimindex.com/vehicles/cadillac/optiq/2026/awd-11-kw-charger/
+Cadillac,OPTIQ,2026,AWD V Series 11 kW Charger 15 modes,1024,50026,278,36.6617,92,9.5,2026-07-29,https://trimindex.com/vehicles/cadillac/optiq/2026/awd-v-series-11-kw-charger-15-modes/
+Cadillac,OPTIQ,2026,AWD V Series 19 kW charger 15 modes,1025,50027,250,41,83,5.9,2026-07-29,https://trimindex.com/vehicles/cadillac/optiq/2026/awd-v-series-11-kw-charger-15-modes/
+Cadillac,OPTIQ,2026,RWD (11 kW Charger),1026,49949,317,32.0831,105,9.5,2025-10-03,https://trimindex.com/vehicles/cadillac/optiq/2026/rwd-11-kw-charger/
+Cadillac,OPTIQ,2026,RWD (19 kW Charger),1027,49950,317,32.0831,105,5.9,2025-10-03,https://trimindex.com/vehicles/cadillac/optiq/2026/rwd-11-kw-charger/
+Cadillac,VISTIQ,2026,(11 kW Charger),1028,49636,305,39.3469,86,11.2,2025-09-25,https://trimindex.com/vehicles/cadillac/vistiq/2026/11-kw-charger/
+Cadillac,VISTIQ,2026,(19 kW Charger),1034,49637,300,39.3469,86,7,2025-09-25,https://trimindex.com/vehicles/cadillac/vistiq/2026/11-kw-charger/
+Chevrolet,Blazer EV,2024,AWD,453,47445,279,35.2192,96,9.5,2024-08-25,https://trimindex.com/vehicles/chevrolet/blazer/2024/ev-awd/
+Chevrolet,Blazer EV,2024,RWD,452,47813,324,36.631,92,11,2024-08-25,https://trimindex.com/vehicles/chevrolet/blazer/2024/ev-rwd/
+Chevrolet,Blazer EV,2025,AWD,709,48342,283,35.639,95,9.5,2024-11-18,https://trimindex.com/vehicles/chevrolet/blazer/2025/ev-awd/
+Chevrolet,Blazer EV,2025,AWD SS,710,49068,303,39.6711,85,11.2,2025-06-11,https://trimindex.com/vehicles/chevrolet/blazer/2025/ev-awd-ss/
+Chevrolet,Blazer EV,2025,FWD,712,49069,312,32.2898,104,9.5,2025-06-11,https://trimindex.com/vehicles/chevrolet/blazer/2025/ev-fwd/
+Chevrolet,Blazer EV,2025,FWD 22 inch tire,713,49070,283,35.6443,95,9.5,2025-06-11,https://trimindex.com/vehicles/chevrolet/blazer/2025/ev-fwd/
+Chevrolet,Blazer EV,2025,RWD,711,48694,334,35.3391,95,11.2,2024-12-16,https://trimindex.com/vehicles/chevrolet/blazer/2025/ev-rwd/
+Chevrolet,Blazer EV,2026,AWD,1002,49646,283,35.7361,94,9.5,2025-09-25,https://trimindex.com/vehicles/chevrolet/blazer/2026/ev-awd/
+Chevrolet,Blazer EV,2026,AWD SS,1001,49954,302,39.6711,85,11.2,2025-10-28,https://trimindex.com/vehicles/chevrolet/blazer/2026/ev-awd-ss/
+Chevrolet,Blazer EV,2026,FWD,1003,49644,312,32.2898,104,9.5,2025-09-25,https://trimindex.com/vehicles/chevrolet/blazer/2026/ev-fwd/
+Chevrolet,Blazer EV,2026,FWD 22 inch tire,1004,49645,283,35.6443,95,9.5,2025-09-25,https://trimindex.com/vehicles/chevrolet/blazer/2026/ev-fwd/
+Chevrolet,Bolt EUV,2022,Bolt EUV,159,43954,247,29.4031,115,7.5,2023-10-19,https://trimindex.com/vehicles/chevrolet/bolt-euv/2022/bolt-euv/
+Chevrolet,Bolt EUV,2023,Bolt EUV,270,45750,247,29.4031,115,7.5,2023-10-19,https://trimindex.com/vehicles/chevrolet/bolt-euv/2023/bolt-euv/
+Chevrolet,Bolt EV,2020,Bolt EV,27,42191,259,28.6629,118,10,2022-02-02,https://trimindex.com/vehicles/chevrolet/bolt-ev/2020/bolt-ev/
+Chevrolet,Bolt EV,2021,Bolt EV,91,43663,259,28.6629,118,10,2023-10-19,https://trimindex.com/vehicles/chevrolet/bolt-ev/2021/bolt-ev/
+Chevrolet,Bolt EV,2022,Bolt EV,160,43955,259,28.1083,120,7.5,2023-10-19,https://trimindex.com/vehicles/chevrolet/bolt-ev/2022/bolt-ev/
+Chevrolet,Bolt EV,2023,Bolt EV,269,45751,259,28.1083,120,7.5,2023-10-19,https://trimindex.com/vehicles/chevrolet/bolt-ev/2023/bolt-ev/
+Chevrolet,Equinox EV,2024,AWD,455,47815,285,35.1247,96,9.5,2024-08-25,https://trimindex.com/vehicles/chevrolet/equinox/2024/ev-awd/
+Chevrolet,Equinox EV,2024,FWD,456,47814,319,31.0964,108,9.4,2024-08-25,https://trimindex.com/vehicles/chevrolet/equinox/2024/ev-fwd/
+Chevrolet,Equinox EV,2025,AWD (11 kW Charger),714,48695,307,32.6179,103,9.5,2024-12-16,https://trimindex.com/vehicles/chevrolet/equinox/2025/ev-awd-11-kw-charger/
+Chevrolet,Equinox EV,2025,AWD (19 kW Charger),715,48696,307,35.1701,96,9.5,2024-12-16,https://trimindex.com/vehicles/chevrolet/equinox/2025/ev-awd-11-kw-charger/
+Chevrolet,Equinox EV,2025,FWD,716,48697,319,31.2399,109,9.5,2024-12-16,https://trimindex.com/vehicles/chevrolet/equinox/2025/ev-fwd/
+Chevrolet,Equinox EV,2026,AWD (11 kW Charger),1005,49955,307,32.6179,103,9.5,2025-10-03,https://trimindex.com/vehicles/chevrolet/equinox/2026/ev-awd-11-kw-charger/
+Chevrolet,Equinox EV,2026,AWD (19 kW Charger),1006,49956,288,35.1127,96,5.9,2025-10-03,https://trimindex.com/vehicles/chevrolet/equinox/2026/ev-awd-11-kw-charger/
+Chevrolet,Equinox EV,2026,FWD,1007,49953,319,31.0762,108,9.5,2025-10-03,https://trimindex.com/vehicles/chevrolet/equinox/2026/ev-fwd/
+Chevrolet,Silverado EV,2024,EV,457,46946,450,53.3826,63,12.7,2024-08-25,https://trimindex.com/vehicles/chevrolet/silverado/2024/ev/
+Chevrolet,Silverado EV,2025,(11 kW Charger),717,48700,408,49.9059,68,18.6,2024-12-16,https://trimindex.com/vehicles/chevrolet/silverado/2025/ev-11-kw-charger/
+Chevrolet,Silverado EV,2025,(19 kW Charger),718,48701,390,52.3625,64,11.5,2024-12-16,https://trimindex.com/vehicles/chevrolet/silverado/2025/ev-11-kw-charger/
+Chevrolet,Silverado EV,2025,2WT,719,49071,282,50.7794,66,13.3,2025-06-11,https://trimindex.com/vehicles/chevrolet/silverado/2025/ev-2wt/
+Chevrolet,Silverado EV,2025,5WT (11 kW Charger),720,48699,422,48.3284,70,18.6,2024-12-16,https://trimindex.com/vehicles/chevrolet/silverado/2025/ev-5wt-11-kw-charger/
+Chevrolet,Silverado EV,2025,5WT (19 kW Charger),721,48702,422,48.3284,70,11.5,2024-12-16,https://trimindex.com/vehicles/chevrolet/silverado/2025/ev-5wt-11-kw-charger/
+Chevrolet,Silverado EV,2025,8WT,722,48698,492,49.881,68,13.3,2024-12-16,https://trimindex.com/vehicles/chevrolet/silverado/2025/ev-8wt/
+Chevrolet,Silverado EV,2026,"14-mod battery, 11kW 15-mode charger",1008,49643,283,50.2832,67,13.3,2026-07-29,https://trimindex.com/vehicles/chevrolet/silverado/2026/ev-14-mod-battery-11kw-6-mode-charger/
+Chevrolet,Silverado EV,2026,"14-mod battery, 11kW 6-mode charger",1009,49642,286,49.5517,68,13.3,2026-07-29,https://trimindex.com/vehicles/chevrolet/silverado/2026/ev-14-mod-battery-11kw-6-mode-charger/
+Chevrolet,Silverado EV,2026,"20-mod battery, 11kW 15-mode charger",1011,49640,410,49.5493,68,18.6,2026-07-29,https://trimindex.com/vehicles/chevrolet/silverado/2026/ev-20-mod-battery-19kw-6-mode-charger/
+Chevrolet,Silverado EV,2026,"20-mod battery, 19kW 15-mode charger",1010,49641,385,52.4183,64,11.5,2026-07-29,https://trimindex.com/vehicles/chevrolet/silverado/2026/ev-20-mod-battery-19kw-6-mode-charger/
+Chevrolet,Silverado EV,2026,"20-mod battery, 19kW 6-mode charger",1012,49638,424,47.8421,70,11.5,2026-07-29,https://trimindex.com/vehicles/chevrolet/silverado/2026/ev-20-mod-battery-19kw-6-mode-charger/
+Chevrolet,Silverado EV,2026,"24-mod battery, 19kW 6-mode charger",1013,49639,493,49.4829,68,13.8,2026-07-29,https://trimindex.com/vehicles/chevrolet/silverado/2026/ev-24-mod-battery-19kw-6-mode-charger/
+Fisker,Ocean,2023,Extreme One,2615,46984,360,36.8159,92,,2023-07-31,https://trimindex.com/vehicles/fisker/ocean/2023/extreme-one/
+Fisker,Ocean,2024,Sport 20in,2852,48470,231,36.6051,92,12,2024-10-17,https://trimindex.com/vehicles/fisker/ocean/2024/sport-20in/
+Fisker,Ocean,2024,Sport 22in,2856,48471,194,42.7309,79,12,2024-10-17,https://trimindex.com/vehicles/fisker/ocean/2024/sport-20in/
+Ford,F-150 Lightning,2022,4WD,150,45318,230,49.3643,68,11.9,2022-05-10,https://trimindex.com/vehicles/ford/f-150-lightning/2022/4wd/
+Ford,F-150 Lightning,2022,4WD Extended Range,149,45317,320,47.9143,70,10.1,2022-05-10,https://trimindex.com/vehicles/ford/f-150-lightning/2022/4wd-extended-range/
+Ford,F-150 Lightning,2022,Platinum 4WD,148,45316,300,50.7071,66,9.3,2022-05-10,https://trimindex.com/vehicles/ford/f-150-lightning/2022/platinum-4wd/
+Ford,F-150 Lightning,2023,4WD,258,46329,240,49.3643,68,11.9,2023-10-19,https://trimindex.com/vehicles/ford/f-150-lightning/2023/4wd/
+Ford,F-150 Lightning,2023,4WD Extended Range,259,46327,320,47.9143,70,10.1,2023-10-19,https://trimindex.com/vehicles/ford/f-150-lightning/2023/4wd-extended-range/
+Ford,F-150 Lightning,2023,Platinum 4WD,260,46328,300,50.7071,66,9.3,2023-10-19,https://trimindex.com/vehicles/ford/f-150-lightning/2023/platinum-4wd/
+Ford,F-150 Lightning,2024,4WD,443,47821,240,49.3643,68,11.9,2024-08-25,https://trimindex.com/vehicles/ford/f-150-lightning/2024/4wd/
+Ford,F-150 Lightning,2024,4WD Extended Range,454,47818,320,47.9143,70,14.6,2024-08-25,https://trimindex.com/vehicles/ford/f-150-lightning/2024/4wd-extended-range/
+Ford,F-150 Lightning,2024,Platinum 4WD,445,47819,300,50.7071,66,14.6,2024-08-25,https://trimindex.com/vehicles/ford/f-150-lightning/2024/platinum-4wd/
+Ford,F-150 Lightning,2024,PRO 4WD Extended Range,444,47820,320,47.9143,70,10.1,2024-08-25,https://trimindex.com/vehicles/ford/f-150-lightning/2024/pro-4wd-extended-range/
+Ford,F-150 Lightning,2025,4WD ER1,698,48705,320,47.9143,70,14.6,2025-06-25,https://trimindex.com/vehicles/ford/f-150-lightning/2025/4wd-er1/
+Ford,F-150 Lightning,2025,4WD ER2,700,49077,300,46.9714,72,13.7,2025-06-11,https://trimindex.com/vehicles/ford/f-150-lightning/2025/4wd-er2/
+Ford,F-150 Lightning,2025,4WD PRO ER1,701,48706,320,47.9143,70,10.1,2025-06-25,https://trimindex.com/vehicles/ford/f-150-lightning/2025/4wd-pro-er1/
+Ford,F-150 Lightning,2025,4WD SR,699,48707,240,49.3643,68,11.9,2025-06-25,https://trimindex.com/vehicles/ford/f-150-lightning/2025/4wd-sr/
+Ford,F-150 Lightning,2025,Platinum 4WD,702,48708,300,50.7071,66,14.6,2025-06-25,https://trimindex.com/vehicles/ford/f-150-lightning/2025/platinum-4wd/
+Ford,Mustang Mach-E,2021,AWD,84,43602,211,36.3643,93,8.5,2022-02-02,https://trimindex.com/vehicles/ford/mustang-mach-e/2021/awd/
+Ford,Mustang Mach-E,2021,AWD Extended,86,43603,270,37.2743,90,10.7,2022-02-02,https://trimindex.com/vehicles/ford/mustang-mach-e/2021/awd-extended/
+Ford,Mustang Mach-E,2021,GT,85,44797,270,40.1838,84,10.3,2022-02-02,https://trimindex.com/vehicles/ford/mustang-mach-e/2021/gt/
+Ford,Mustang Mach-E,2021,GT Performance,87,44798,260,41.1883,82,10.1,2023-10-19,https://trimindex.com/vehicles/ford/mustang-mach-e/2021/gt-performance/
+Ford,Mustang Mach-E,2021,RWD,88,43604,230,33.8643,100,8.8,2022-02-02,https://trimindex.com/vehicles/ford/mustang-mach-e/2021/rwd/
+Ford,Mustang Mach-E,2021,RWD California Route 1,89,43683,305,33.3429,101,11.4,2022-02-02,https://trimindex.com/vehicles/ford/mustang-mach-e/2021/rwd-california-route-1/
+Ford,Mustang Mach-E,2021,RWD Extended,90,43605,300,34.6143,97,10.9,2022-02-02,https://trimindex.com/vehicles/ford/mustang-mach-e/2021/rwd-extended/
+Ford,Mustang Mach-E,2022,AWD,151,45138,224,36.3143,93,8,2022-04-11,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/awd/
+Ford,Mustang Mach-E,2022,AWD Extended,152,45139,277,37.0929,91,10.7,2022-04-11,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/awd-extended/
+Ford,Mustang Mach-E,2022,California Route 1 Extended Range AWD,153,45140,312,34.3429,98,11.4,2022-10-26,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/cal-rt-1-er-awd/
+Ford,Mustang Mach-E,2022,California Route 1 Extended Range RWD,154,45141,314,33.3429,101,10.1,2022-10-26,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/cal-rt-1-er-rwd/
+Ford,Mustang Mach-E,2022,GT,155,45142,270,40.1929,84,10.3,2022-04-11,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/gt/
+Ford,Mustang Mach-E,2022,GT Performance,156,45143,260,41.1786,82,10.1,2022-04-11,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/gt-performance/
+Ford,Mustang Mach-E,2022,RWD,157,45144,247,32.6286,103,8.1,2022-04-11,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/rwd/
+Ford,Mustang Mach-E,2022,RWD Extended,158,45145,303,34.6143,97,10.9,2022-04-11,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/rwd-extended/
+Ford,Mustang Mach-E,2023,AWD,261,46512,224,36.3182,93,8,2023-06-01,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/awd/
+Ford,Mustang Mach-E,2023,AWD Extended,262,46513,290,36.7996,92,10,2023-06-01,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/awd-extended/
+Ford,Mustang Mach-E,2023,California Route 1 Extended Range AWD,263,46514,312,34.3412,98,10.1,2023-06-01,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/mustang-mach-e-cal-rt-1-er-awd/
+Ford,Mustang Mach-E,2023,GT,265,46515,270,40.1838,84,10.3,2023-06-01,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/gt/
+Ford,Mustang Mach-E,2023,GT Performance,264,46516,260,41,82,10.1,2023-06-01,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/gt-performance/
+Ford,Mustang Mach-E,2023,RWD,266,46517,247,32.6522,103,8.1,2023-06-01,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/rwd/
+Ford,Mustang Mach-E,2023,RWD Extended,267,46518,310,34.0119,99,10.2,2023-06-01,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/rwd-extended/
+Ford,Mustang Mach-E,2023,RWD LFP,268,46985,250,33.3071,101,7.4,2023-07-31,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/rwd-lfp/
+Ford,Mustang Mach-E,2024,AWD,446,47824,230,36.9214,91,7.5,2024-08-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2024/awd/
+Ford,Mustang Mach-E,2024,AWD Extended,447,47825,300,34.1929,99,10,2024-08-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2024/awd-extended/
+Ford,Mustang Mach-E,2024,GT,448,47826,280,37.3571,90,9.9,2024-08-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2024/gt/
+Ford,Mustang Mach-E,2024,Rally,449,47827,265,39.3571,86,10.2,2024-08-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2024/rally/
+Ford,Mustang Mach-E,2024,RWD,450,47822,250,32.9357,102,7.1,2024-08-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2024/rwd/
+Ford,Mustang Mach-E,2024,RWD Extended,451,47823,320,31.8286,106,10.1,2024-08-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2024/rwd-extended/
+Ford,Mustang Mach-E,2025,AWD,703,49078,240,33.6352,100,7.7,2025-06-11,https://trimindex.com/vehicles/ford/mustang-mach-e/2025/awd/
+Ford,Mustang Mach-E,2025,AWD Extended,704,49079,300,32.2577,104,10.2,2025-06-11,https://trimindex.com/vehicles/ford/mustang-mach-e/2025/awd-extended/
+Ford,Mustang Mach-E,2025,GT,705,49080,280,37.3929,90,9.9,2025-06-11,https://trimindex.com/vehicles/ford/mustang-mach-e/2025/gt/
+Ford,Mustang Mach-E,2025,Rally,706,49081,265,39.3847,86,10.2,2025-06-11,https://trimindex.com/vehicles/ford/mustang-mach-e/2025/rally/
+Ford,Mustang Mach-E,2025,RWD,707,49082,260,31.4375,107,7.8,2025-06-11,https://trimindex.com/vehicles/ford/mustang-mach-e/2025/rwd/
+Ford,Mustang Mach-E,2025,RWD Extended,708,49083,320,30.6701,110,9.6,2025-06-11,https://trimindex.com/vehicles/ford/mustang-mach-e/2025/rwd-extended/
+Ford,Mustang Mach-E,2026,AWD,996,50200,240,33.6352,100,7.7,2026-02-18,https://trimindex.com/vehicles/ford/mustang-mach-e/2026/awd/
+Ford,Mustang Mach-E,2026,AWD Extended,995,50201,300,32.2577,104,10.2,2026-02-18,https://trimindex.com/vehicles/ford/mustang-mach-e/2026/awd-extended/
+Ford,Mustang Mach-E,2026,GT,999,50202,280,37.393,90,9.9,2026-02-18,https://trimindex.com/vehicles/ford/mustang-mach-e/2026/gt/
+Ford,Mustang Mach-E,2026,Rally,997,50203,255,40.1534,84,10,2026-02-18,https://trimindex.com/vehicles/ford/mustang-mach-e/2026/rally/
+Ford,Mustang Mach-E,2026,RWD,998,50204,260,31.4375,107,7.8,2026-02-18,https://trimindex.com/vehicles/ford/mustang-mach-e/2026/rwd/
+Ford,Mustang Mach-E,2026,RWD Extended,1000,50205,320,30.6702,110,9.6,2026-02-18,https://trimindex.com/vehicles/ford/mustang-mach-e/2026/rwd-extended/
+Genesis,Electrified G80,2023,Electrified G80,334,45999,282,33.5099,97,9,2022-10-26,https://trimindex.com/vehicles/genesis/g80/2023/electrified-g80/
+Genesis,Electrified G80,2024,Electrified G80,567,47447,282,35,97,9,2024-08-25,https://trimindex.com/vehicles/genesis/g80/2024/electrified-g80/
+Genesis,Electrified G80,2025,Electrified G80,859,48351,282,35,97,9,2024-08-25,https://trimindex.com/vehicles/genesis/g80/2025/electrified-g80/
+Genesis,Electrified G80,2026,Electrified G80,1131,49651,300,35,96,10.3,2025-09-25,https://trimindex.com/vehicles/genesis/g80/2026/electrified-g80/
+Genesis,Electrified GV70,2024,Electrified GV70,568,46947,236,37.1566,91,7.9,2024-08-25,https://trimindex.com/vehicles/genesis/gv70/2024/electrified-gv70/
+Genesis,Electrified GV70,2025,Electrified GV70,858,48353,236,37.1566,91,7.9,2024-08-25,https://trimindex.com/vehicles/genesis/gv70/2025/electrified-gv70/
+Genesis,Electrified GV70,2026,AWD (19 inch Wheels),1132,49656,263,35,96,8.9,2025-10-28,https://trimindex.com/vehicles/genesis/gv70/2026/electrified-gv70-awd-19-inch-wheels/
+Genesis,Electrified GV70,2026,AWD (20 inch Wheels),1133,49657,243,38,88,9,2025-10-28,https://trimindex.com/vehicles/genesis/gv70/2026/electrified-gv70-awd-19-inch-wheels/
+Genesis,GV60,2023,Advance,335,45328,248,35.4988,95,7.2,2024-01-18,https://trimindex.com/vehicles/genesis/gv60/2023/advance/
+Genesis,GV60,2023,Performance,336,45329,235,36.8341,90,7.2,2024-01-18,https://trimindex.com/vehicles/genesis/gv60/2023/performance/
+Genesis,GV60,2024,Advanced (19 inch Wheels),569,46948,264,34,100,7.2,2024-08-25,https://trimindex.com/vehicles/genesis/gv60/2024/advanced-19-inch-wheels/
+Genesis,GV60,2024,Advanced (20 inch Wheels),572,46949,248,35.4988,95,7.2,2024-08-25,https://trimindex.com/vehicles/genesis/gv60/2024/advanced-19-inch-wheels/
+Genesis,GV60,2024,Performance,570,46950,235,37,90,7.2,2024-08-25,https://trimindex.com/vehicles/genesis/gv60/2024/performance/
+Genesis,GV60,2024,Standard,571,47448,294,30,112,7.2,2024-08-25,https://trimindex.com/vehicles/genesis/gv60/2024/standard/
+Genesis,GV60,2025,AWD (19 inch Wheels),860,48356,264,34,100,7.2,2024-10-17,https://trimindex.com/vehicles/genesis/gv60/2025/awd-19-inch-wheels/
+Genesis,GV60,2025,AWD Advanced (20 inch Wheels),861,48354,248,35.4988,95,7.2,2024-10-17,https://trimindex.com/vehicles/genesis/gv60/2025/awd-advanced-20-inch-wheels/
+Genesis,GV60,2025,AWD Performance,862,48355,235,36.8341,90,7.2,2024-10-17,https://trimindex.com/vehicles/genesis/gv60/2025/awd-performance/
+Genesis,GV60,2025,RWD,863,48352,294,30,112,7.2,2024-10-17,https://trimindex.com/vehicles/genesis/gv60/2025/rwd/
+Genesis,GV60,2026,AWD (19 inch Wheels),1137,49653,282,33.5879,100,9.2,2025-12-11,https://trimindex.com/vehicles/genesis/gv60/2026/awd-19-inch-wheels/
+Genesis,GV60,2026,AWD Advanced (20 inch Wheels),1135,49654,267,35.1749,96,9.2,2025-12-11,https://trimindex.com/vehicles/genesis/gv60/2026/awd-advanced-20-inch-wheels/
+Genesis,GV60,2026,AWD Performance,1134,49655,252,37.0265,90,9,2025-12-11,https://trimindex.com/vehicles/genesis/gv60/2026/awd-performance/
+Genesis,GV60,2026,RWD,1136,49652,306,30.5687,110,8.1,2025-12-11,https://trimindex.com/vehicles/genesis/gv60/2026/rwd/
+GMC,Hummer EV Pickup,2024,2M20,458,48787,311,65,52,10.5,2024-12-16,https://trimindex.com/vehicles/gmc/hummer-ev/2024/pickup-2m20/
+GMC,Hummer EV Pickup,2024,MT Tires,460,46952,298,63.0286,50,10.5,2024-08-25,https://trimindex.com/vehicles/gmc/hummer-ev/2024/pickup/
+GMC,Hummer EV Pickup,2024,MT Tires 2M20,461,48788,279,71.7483,47,10.5,2024-12-16,https://trimindex.com/vehicles/gmc/hummer-ev/2024/pickup-2m20/
+GMC,Hummer EV Pickup,2024,Pickup,459,46951,314,63.4112,53,10.5,2024-08-25,https://trimindex.com/vehicles/gmc/hummer-ev/2024/pickup/
+GMC,Hummer EV Pickup,2025,2X,724,48343,318,63.8996,53,11.2,2024-10-17,https://trimindex.com/vehicles/gmc/hummer-ev/2025/pickup-2x/
+GMC,Hummer EV Pickup,2025,3X,723,48344,312,65.1464,52,11.2,2024-10-17,https://trimindex.com/vehicles/gmc/hummer-ev/2025/pickup-3x/
+GMC,Hummer EV Pickup,2025,MT Tires 2X,726,48345,282,71.709,47,11.2,2024-10-17,https://trimindex.com/vehicles/gmc/hummer-ev/2025/pickup-2x/
+GMC,Hummer EV Pickup,2025,MT Tires 3X,727,48346,289,70.2768,48,11.2,2024-10-17,https://trimindex.com/vehicles/gmc/hummer-ev/2025/pickup-3x/
+GMC,Hummer EV SUV,2024,2M20,463,48789,303,65.9777,51,10.5,2024-12-16,https://trimindex.com/vehicles/gmc/hummer-ev/2024/suv-2m20/
+GMC,Hummer EV SUV,2024,MT Tires,467,46954,298,63.0286,50,10.5,2024-08-25,https://trimindex.com/vehicles/gmc/hummer-ev/2024/suv/
+GMC,Hummer EV SUV,2024,MT Tires 2M20,464,48790,279,71.7483,47,10.5,2024-12-16,https://trimindex.com/vehicles/gmc/hummer-ev/2024/suv-2m20/
+GMC,Hummer EV SUV,2024,SUV,462,46953,314,63.4112,53,10.5,2024-08-25,https://trimindex.com/vehicles/gmc/hummer-ev/2024/suv/
+GMC,Hummer EV SUV,2025,2X,725,48347,315,63.935,53,11.2,2024-10-17,https://trimindex.com/vehicles/gmc/hummer-ev/2025/suv-2x/
+GMC,Hummer EV SUV,2025,3X,728,48348,312,65.1464,52,11.2,2024-10-17,https://trimindex.com/vehicles/gmc/hummer-ev/2025/suv-3x/
+GMC,Hummer EV SUV,2025,MT Tires 2X,729,48349,282,71.709,47,11.2,2024-10-17,https://trimindex.com/vehicles/gmc/hummer-ev/2025/suv-2x/
+GMC,Hummer EV SUV,2025,MT Tires 3X,730,48350,289,70.2768,48,11.2,2024-10-17,https://trimindex.com/vehicles/gmc/hummer-ev/2025/suv-3x/
+GMC,Sierra EV,2025,EV,731,48709,390,52.3625,64,11.5,2024-12-16,https://trimindex.com/vehicles/gmc/sierra/2025/ev/
+GMC,Sierra EV,2026,"14-mod battery, 11kW 15-mode charger",1014,49660,283,50.2832,67,13.3,2026-07-29,https://trimindex.com/vehicles/gmc/sierra/2026/ev-14-mod-battery-11kw-15-mode-charger/
+GMC,Sierra EV,2026,"20-mod battery, 11kW 15-mode charger",1015,49658,410,49.5493,68,18.6,2026-07-29,https://trimindex.com/vehicles/gmc/sierra/2026/ev-20-mod-battery-11kw-15-mode-charger/
+GMC,Sierra EV,2026,"20-mod battery, 19kW 15-mode charger",1016,49659,385,52.4183,64,11.5,2026-07-29,https://trimindex.com/vehicles/gmc/sierra/2026/ev-20-mod-battery-11kw-15-mode-charger/
+Honda,Prologue,2024,AWD Elite,564,47829,273,36.7604,92,9.5,2024-08-25,https://trimindex.com/vehicles/honda/prologue/2024/awd-elite/
+Honda,Prologue,2024,AWD Touring,566,47830,281,35.5276,95,9.5,2024-08-25,https://trimindex.com/vehicles/honda/prologue/2024/awd-touring/
+Honda,Prologue,2024,FWD,565,47828,296,33.9679,99,9.5,2024-08-25,https://trimindex.com/vehicles/honda/prologue/2024/fwd/
+Honda,Prologue,2025,AWD Elite,855,49090,283,35.2951,95,9.5,2025-06-11,https://trimindex.com/vehicles/honda/prologue/2025/awd-elite/
+Honda,Prologue,2025,AWD Touring,857,49089,294,33.7777,99,9.5,2025-06-11,https://trimindex.com/vehicles/honda/prologue/2025/awd-touring/
+Honda,Prologue,2025,FWD,856,49091,308,32.5465,104,9.5,2025-06-11,https://trimindex.com/vehicles/honda/prologue/2025/fwd/
+Honda,Prologue,2026,AWD,1130,50206,294,34.0725,99,9.5,2026-09-09,https://trimindex.com/vehicles/honda/prologue/2026/awd/
+Honda,Prologue,2026,FWD,1129,50208,308,32.5465,104,9.5,2026-02-18,https://trimindex.com/vehicles/honda/prologue/2026/fwd/
+Hyundai,Ioniq 5,2022,AWD (Long Range),140,44922,256,34.3285,98,8.5,2022-04-11,https://trimindex.com/vehicles/hyundai/ioniq-5/2022/awd-long-range/
+Hyundai,Ioniq 5,2022,RWD (Long Range),141,44923,303,30,114,8.5,2022-04-11,https://trimindex.com/vehicles/hyundai/ioniq-5/2022/rwd-long-range/
+Hyundai,Ioniq 5,2022,RWD (Standard Range),142,44924,220,31,110,6.3,2022-04-11,https://trimindex.com/vehicles/hyundai/ioniq-5/2022/rwd-standard-range/
+Hyundai,Ioniq 5,2024,Long range AWD,424,46962,260,34.0206,99,8.5,2024-08-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2024/long-range-awd/
+Hyundai,Ioniq 5,2024,Long range RWD,423,46960,303,30,114,8.5,2024-08-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2024/long-range-rwd/
+Hyundai,Ioniq 5,2024,Standard range RWD,426,46961,220,31,110,6.3,2024-08-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2024/standard-range-rwd/
+Hyundai,Ioniq 5,2025,AWD (19 inch Wheels),673,48710,290,31.6676,106,8.2,2024-12-16,https://trimindex.com/vehicles/hyundai/ioniq-5/2025/awd-19-inch-wheels/
+Hyundai,Ioniq 5,2025,AWD (20 inch Wheels),674,48711,269,34.497,98,8.2,2024-12-16,https://trimindex.com/vehicles/hyundai/ioniq-5/2025/awd-19-inch-wheels/
+Hyundai,Ioniq 5,2025,AWD XRT,676,48712,259,35.7633,94,8.2,2024-12-16,https://trimindex.com/vehicles/hyundai/ioniq-5/2025/awd-xrt/
+Hyundai,Ioniq 5,2025,N,675,48360,221,43,78,8.7,2024-08-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2025/n/
+Hyundai,Ioniq 5,2025,Robo taxi,677,49092,168,47.5266,71,10.3,2025-06-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2025/robo-taxi/
+Hyundai,Ioniq 5,2025,RWD,678,48713,318,30,114,9.1,2024-12-16,https://trimindex.com/vehicles/hyundai/ioniq-5/2025/rwd/
+Hyundai,Ioniq 5,2025,Standard range,679,48714,245,29,115,6.3,2024-12-16,https://trimindex.com/vehicles/hyundai/ioniq-5/2025/standard-range/
+Hyundai,Ioniq 5,2026,AWD (19inch Wheels),977,49962,290,31.6676,106,8.2,2025-12-11,https://trimindex.com/vehicles/hyundai/ioniq-5/2026/awd-19inch-wheels/
+Hyundai,Ioniq 5,2026,AWD (20inch Wheels),975,49963,269,34.497,98,8.2,2025-12-11,https://trimindex.com/vehicles/hyundai/ioniq-5/2026/awd-19inch-wheels/
+Hyundai,Ioniq 5,2026,AWD XRT,974,49964,259,35.7633,94,8.2,2025-12-11,https://trimindex.com/vehicles/hyundai/ioniq-5/2026/awd-xrt/
+Hyundai,Ioniq 5,2026,N,976,49965,221,43,78,8.7,2025-10-03,https://trimindex.com/vehicles/hyundai/ioniq-5/2026/n/
+Hyundai,Ioniq 5,2026,Robo taxi,978,50028,168,47.5266,71,10.3,2025-10-28,https://trimindex.com/vehicles/hyundai/ioniq-5/2026/robo-taxi/
+Hyundai,Ioniq 5,2026,RWD,979,49960,318,30,114,9.1,2025-12-11,https://trimindex.com/vehicles/hyundai/ioniq-5/2026/rwd/
+Hyundai,Ioniq 5,2026,Standard range,981,49961,245,29,115,6.3,2025-12-11,https://trimindex.com/vehicles/hyundai/ioniq-5/2026/standard-range/
+Hyundai,Ioniq 6,2023,Long range AWD (18 inch Wheels),246,46620,316,28,121,7.5,2023-05-17,https://trimindex.com/vehicles/hyundai/ioniq-6/2023/long-range-awd-18-inch-wheels/
+Hyundai,Ioniq 6,2023,Long range AWD (20 inch Wheels),247,46621,270,32.5202,103,7.5,2023-05-17,https://trimindex.com/vehicles/hyundai/ioniq-6/2023/long-range-awd-18-inch-wheels/
+Hyundai,Ioniq 6,2023,Long range RWD (18 inch Wheels),248,46622,361,23.5724,140,7.5,2023-05-17,https://trimindex.com/vehicles/hyundai/ioniq-6/2023/long-range-rwd-18-inch-wheels/
+Hyundai,Ioniq 6,2023,Long range RWD (20 inch Wheels),250,46623,305,29,117,7.5,2023-05-17,https://trimindex.com/vehicles/hyundai/ioniq-6/2023/long-range-rwd-18-inch-wheels/
+Hyundai,Ioniq 6,2023,Standard Range RWD,249,46624,240,25,135,6.1,2023-05-17,https://trimindex.com/vehicles/hyundai/ioniq-6/2023/standard-range-rwd/
+Hyundai,Ioniq 6,2024,Long range AWD (18 inch Wheels),425,46955,316,27.2272,121,7.5,2024-08-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2024/long-range-awd-18-inch-wheels/
+Hyundai,Ioniq 6,2024,Long range AWD (20 inch Wheels),427,46956,270,33,103,7.5,2024-08-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2024/long-range-awd-18-inch-wheels/
+Hyundai,Ioniq 6,2024,Long range RWD (18 inch Wheels),428,46957,361,24,140,7.5,2024-08-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2024/long-range-rwd-18-inch-wheels/
+Hyundai,Ioniq 6,2024,Long range RWD (20 inch Wheels),429,46958,305,29,117,7.5,2024-08-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2024/long-range-rwd-18-inch-wheels/
+Hyundai,Ioniq 6,2024,Standard Range RWD,430,46959,240,25,135,6.1,2024-08-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2024/standard-range-rwd/
+Hyundai,Ioniq 6,2025,AWD (18 inch Wheels),680,48361,316,28,121,7.5,2024-10-17,https://trimindex.com/vehicles/hyundai/ioniq-6/2025/awd-18-inch-wheels/
+Hyundai,Ioniq 6,2025,AWD (20 inch Wheels),681,48365,270,32.5202,103,7.5,2024-10-17,https://trimindex.com/vehicles/hyundai/ioniq-6/2025/awd-18-inch-wheels/
+Hyundai,Ioniq 6,2025,RWD (18 inch Wheels),682,48362,342,26,132,7.5,2024-10-17,https://trimindex.com/vehicles/hyundai/ioniq-6/2025/rwd-18-inch-wheels/
+Hyundai,Ioniq 6,2025,RWD (20 inch Wheels),683,48363,291,29.7709,111,7.5,2024-10-17,https://trimindex.com/vehicles/hyundai/ioniq-6/2025/rwd-18-inch-wheels/
+Hyundai,Ioniq 6,2025,Standard Range,684,48364,240,25,135,6.1,2024-10-17,https://trimindex.com/vehicles/hyundai/ioniq-6/2025/standard-range/
+Hyundai,Ioniq 9,2026,AWD,980,49662,320,38,88,11.6,2025-10-28,https://trimindex.com/vehicles/hyundai/ioniq-9/2026/awd/
+Hyundai,Ioniq 9,2026,AWD Performance,982,49663,311,40,85,11.5,2025-10-28,https://trimindex.com/vehicles/hyundai/ioniq-9/2026/awd-performance/
+Hyundai,Ioniq 9,2026,RWD,983,49661,335,37,92,11.7,2025-10-28,https://trimindex.com/vehicles/hyundai/ioniq-9/2026/rwd/
+Hyundai,Ioniq Electric,2020,Electric,23,42273,170,25.3864,133,5.8,2023-10-19,https://trimindex.com/vehicles/hyundai/ioniq/2020/electric/
+Hyundai,Ioniq Electric,2021,Electric,81,43879,170,25.3864,133,5.8,2022-02-02,https://trimindex.com/vehicles/hyundai/ioniq/2021/electric/
+Hyundai,Kona Electric,2020,Electric,24,42089,258,27.4801,120,9,2022-02-02,https://trimindex.com/vehicles/hyundai/kona/2020/electric/
+Hyundai,Kona Electric,2021,Electric,82,43747,258,27,120,9,2022-02-02,https://trimindex.com/vehicles/hyundai/kona/2021/electric/
+Hyundai,Kona Electric,2022,Electric,143,44444,258,28,120,9.5,2022-10-26,https://trimindex.com/vehicles/hyundai/kona/2022/electric/
+Hyundai,Kona Electric,2023,Electric,251,46000,258,27.4801,120,9.5,2023-04-11,https://trimindex.com/vehicles/hyundai/kona/2023/electric/
+Hyundai,Kona Electric,2024,Long Range,431,47449,261,29.0825,116,6.7,2024-08-25,https://trimindex.com/vehicles/hyundai/kona/2024/electric-long-range/
+Hyundai,Kona Electric,2024,Standard Range,432,47831,200,28.5326,118,5.1,2024-08-25,https://trimindex.com/vehicles/hyundai/kona/2024/electric-standard-range/
+Hyundai,Kona Electric,2025,(17 inch Wheels),686,48357,261,29.0825,116,6.7,2024-08-25,https://trimindex.com/vehicles/hyundai/kona/2025/electric-17-inch-wheels/
+Hyundai,Kona Electric,2025,(19 inch Wheels),685,48358,230,31,103,6.9,2024-08-25,https://trimindex.com/vehicles/hyundai/kona/2025/electric-17-inch-wheels/
+Hyundai,Kona Electric,2025,Standard Range,687,48359,200,28.5326,118,5.1,2024-08-25,https://trimindex.com/vehicles/hyundai/kona/2025/electric-standard-range/
+Jaguar,I-Pace,2020,I-Pace,66,41413,234,44.3076,76,13,2020-03-24,https://trimindex.com/vehicles/jaguar/i-pace/2020/i-pace/
+Jaguar,I-Pace,2021,EV400,116,43889,234,44.3076,76,13,2022-02-02,https://trimindex.com/vehicles/jaguar/i-pace/2021/ev400/
+Jaguar,I-Pace,2023,EV400 (20 inch tires),340,46001,246,39.4505,85,13,2022-10-26,https://trimindex.com/vehicles/jaguar/i-pace/2023/ev400-20-inch-tires/
+Jaguar,I-Pace,2023,EV400 (22 inch tires),341,46002,217,44.6407,76,13,2022-10-26,https://trimindex.com/vehicles/jaguar/i-pace/2023/ev400-20-inch-tires/
+Jaguar,I-Pace,2024,EV400 (20 inch tires),578,46963,246,39.4505,85,13,2024-08-25,https://trimindex.com/vehicles/jaguar/i-pace/2024/ev400-20-inch-tires/
+Jaguar,I-Pace,2024,EV400 (22 inch tires),579,46964,217,44.6407,76,13,2024-08-25,https://trimindex.com/vehicles/jaguar/i-pace/2024/ev400-20-inch-tires/
+Kia,EV6,2022,AWD (Long Range),144,44925,274,31.7188,105,8.4,2022-04-11,https://trimindex.com/vehicles/kia/ev6/2022/awd-long-range/
+Kia,EV6,2022,RWD (Long Range),146,44926,310,29,117,8.7,2022-04-11,https://trimindex.com/vehicles/kia/ev6/2022/rwd-long-range/
+Kia,EV6,2022,RWD (Standard Range),145,44927,232,29,117,6.3,2022-04-11,https://trimindex.com/vehicles/kia/ev6/2022/rwd-standard-range/
+Kia,EV6,2023,AWD GT,252,46003,206,42.4438,79,8.9,2022-10-26,https://trimindex.com/vehicles/kia/ev6/2023/awd-gt/
+Kia,EV6,2023,Long Range AWD (19 inch tires),253,46004,282,31.0595,109,8.4,2023-05-10,https://trimindex.com/vehicles/kia/ev6/2023/long-range-awd-19-inch-tires/
+Kia,EV6,2023,Long Range AWD (20 inch tires),254,46005,252,34.2496,96,8.4,2023-05-10,https://trimindex.com/vehicles/kia/ev6/2023/long-range-awd-19-inch-tires/
+Kia,EV6,2023,Long Range RWD,255,46006,310,28.0361,117,8.7,2023-05-10,https://trimindex.com/vehicles/kia/ev6/2023/long-range-rwd/
+Kia,EV6,2023,Standard Range RWD,256,46007,232,28.3108,117,6.3,2023-05-10,https://trimindex.com/vehicles/kia/ev6/2023/standard-range-rwd/
+Kia,EV6,2024,AWD GT,433,46968,218,41,83,7.7,2024-08-25,https://trimindex.com/vehicles/kia/ev6/2024/awd-gt/
+Kia,EV6,2024,Long Range AWD (19 inch Wheels),434,46969,282,31.0595,109,8.4,2024-08-25,https://trimindex.com/vehicles/kia/ev6/2024/long-range-awd-19-inch-wheels/
+Kia,EV6,2024,Long Range AWD (20 inch Wheels),436,46970,252,35,96,8.4,2024-08-25,https://trimindex.com/vehicles/kia/ev6/2024/long-range-awd-19-inch-wheels/
+Kia,EV6,2024,Long Range RWD,435,46965,310,29,117,8.7,2024-08-25,https://trimindex.com/vehicles/kia/ev6/2024/long-range-rwd/
+Kia,EV6,2024,Standard Range RWD,437,46966,232,29,117,6.3,2024-08-25,https://trimindex.com/vehicles/kia/ev6/2024/standard-range-rwd/
+Kia,EV6,2025,AWD GT,688,49094,231,40,83,8.6,2025-06-11,https://trimindex.com/vehicles/kia/ev6/2025/awd-gt/
+Kia,EV6,2025,Long Range AWD (19 inch Wheels),689,49095,295,32,106,8.8,2025-06-11,https://trimindex.com/vehicles/kia/ev6/2025/long-range-awd-19-inch-wheels/
+Kia,EV6,2025,Long Range AWD (20 inch Wheels),691,49096,270,34.5856,97,8.9,2025-06-11,https://trimindex.com/vehicles/kia/ev6/2025/long-range-awd-19-inch-wheels/
+Kia,EV6,2025,Long Range RWD,690,49097,319,29.5817,114,9,2025-06-11,https://trimindex.com/vehicles/kia/ev6/2025/long-range-rwd/
+Kia,EV6,2025,Standard Range RWD,692,49098,237,29.2248,115,6.2,2025-06-11,https://trimindex.com/vehicles/kia/ev6/2025/standard-range-rwd/
+Kia,EV6,2026,AWD GT,984,50211,231,41,83,8.6,2026-03-18,https://trimindex.com/vehicles/kia/ev6/2026/awd-gt/
+Kia,EV6,2026,Long Range AWD (19 inch Wheels),985,50212,295,31.5813,106,8.8,2026-03-18,https://trimindex.com/vehicles/kia/ev6/2026/long-range-awd-19-inch-wheels/
+Kia,EV6,2026,Long Range AWD (20 inch Wheels),987,50213,270,34.5856,97,8.9,2026-02-18,https://trimindex.com/vehicles/kia/ev6/2026/long-range-awd-19-inch-wheels/
+Kia,EV6,2026,Long Range RWD,986,50214,319,29.5817,114,9,2026-02-18,https://trimindex.com/vehicles/kia/ev6/2026/long-range-rwd/
+Kia,EV6,2026,Standard Range RWD,988,50215,237,29.2248,115,6.2,2026-02-18,https://trimindex.com/vehicles/kia/ev6/2026/standard-range-rwd/
+Kia,EV9,2024,Long Range AWD,442,47452,280,41,83,14.5,2024-08-25,https://trimindex.com/vehicles/kia/ev9/2024/long-range-awd/
+Kia,EV9,2024,Long Range AWD GT-Line,438,47453,270,42,80,15.2,2024-08-25,https://trimindex.com/vehicles/kia/ev9/2024/long-range-awd-gt-line/
+Kia,EV9,2024,Long Range RWD,440,47450,304,38,89,9.9,2024-08-25,https://trimindex.com/vehicles/kia/ev9/2024/long-range-rwd/
+Kia,EV9,2024,Standard Range RWD,439,47451,230,38,88,7.6,2024-08-25,https://trimindex.com/vehicles/kia/ev9/2024/standard-range-rwd/
+Kia,EV9,2025,Long Range AWD,693,48368,280,41,83,14.5,2024-09-10,https://trimindex.com/vehicles/kia/ev9/2025/long-range-awd/
+Kia,EV9,2025,Long Range AWD GT-Line,694,48369,270,42,80,15.2,2024-09-10,https://trimindex.com/vehicles/kia/ev9/2025/long-range-awd-gt-line/
+Kia,EV9,2025,Long Range RWD,695,48366,304,38,89,15.2,2024-09-10,https://trimindex.com/vehicles/kia/ev9/2025/long-range-rwd/
+Kia,EV9,2025,Standard Range RWD,696,48367,230,38,88,11.4,2024-09-10,https://trimindex.com/vehicles/kia/ev9/2025/standard-range-rwd/
+Kia,EV9,2026,GT,989,49669,260,43,78,10.8,2025-09-25,https://trimindex.com/vehicles/kia/ev9/2026/gt/
+Kia,EV9,2026,Long Range AWD,990,49667,283,40,84,10.7,2025-09-25,https://trimindex.com/vehicles/kia/ev9/2026/long-range-awd/
+Kia,EV9,2026,Long Range AWD GT-Line,991,49668,280,41,82,10.5,2025-09-25,https://trimindex.com/vehicles/kia/ev9/2026/long-range-awd-gt-line/
+Kia,EV9,2026,Long Range RWD,992,49666,305,38,89,10.7,2025-09-25,https://trimindex.com/vehicles/kia/ev9/2026/long-range-rwd/
+Kia,EV9,2026,Standard Range RWD,993,49665,230,38,88,8.1,2025-09-25,https://trimindex.com/vehicles/kia/ev9/2026/standard-range-rwd/
+Kia,Niro EV,2020,Electric,25,42514,239,30.0071,112,9.5,2020-05-18,https://trimindex.com/vehicles/kia/niro/2020/electric/
+Kia,Niro EV,2021,Electric,83,43820,239,30.0071,112,9.5,2022-02-02,https://trimindex.com/vehicles/kia/niro/2021/electric/
+Kia,Niro EV,2022,Electric,147,44445,239,30.0071,112,9.5,2022-04-11,https://trimindex.com/vehicles/kia/niro/2022/electric/
+Kia,Niro EV,2023,Electric,257,46008,253,29.2513,113,7.5,2023-04-11,https://trimindex.com/vehicles/kia/niro/2023/electric/
+Kia,Niro EV,2024,Electric,441,46967,253,29,113,7.5,2024-08-25,https://trimindex.com/vehicles/kia/niro/2024/electric/
+Kia,Niro EV,2025,Electric,697,48370,253,30,113,7.5,2024-12-16,https://trimindex.com/vehicles/kia/niro/2025/electric/
+Kia,Niro EV,2026,Electric,994,49664,253,30,113,7.5,2026-02-18,https://trimindex.com/vehicles/kia/niro/2026/electric/
+Kia,Soul EV,2020,Electric,26,43412,243,29.1732,114,9.5,2022-02-02,https://trimindex.com/vehicles/kia/soul/2020/electric/
+Lucid,Air,2022,Dream P AWD w/19 inch wheels,132,44491,471,29.1655,116,13,2022-10-26,https://trimindex.com/vehicles/lucid/air/2022/dream-p-awd-w-19-inch-wheels/
+Lucid,Air,2022,Dream P AWD w/21 inch wheels,134,44492,451,30.4704,111,13,2022-10-26,https://trimindex.com/vehicles/lucid/air/2022/dream-p-awd-w-19-inch-wheels/
+Lucid,Air,2022,Dream R AWD w/19 inch wheels,133,44493,520,26.8675,125,13,2022-10-26,https://trimindex.com/vehicles/lucid/air/2022/dream-r-awd-w-19-inch-wheels/
+Lucid,Air,2022,Dream R AWD w/21 inch wheels,136,44494,481,29.1656,116,13,2022-10-26,https://trimindex.com/vehicles/lucid/air/2022/dream-r-awd-w-19-inch-wheels/
+Lucid,Air,2022,G Touring AWD w/19 inch wheels,135,44495,516,25.709,131,13,2022-10-26,https://trimindex.com/vehicles/lucid/air/2022/g-touring-awd-w-19-inch-wheels/
+Lucid,Air,2022,G Touring AWD w/21 inch wheels,137,44496,469,27.793,121,13,2022-10-26,https://trimindex.com/vehicles/lucid/air/2022/g-touring-awd-w-19-inch-wheels/
+Lucid,Air,2023,G Touring XR AWD with 19 inch wheels,233,46303,516,25.709,131,13,2023-10-19,https://trimindex.com/vehicles/lucid/air/2023/g-touring-xr-awd-with-19-inch-wheels/
+Lucid,Air,2023,G Touring XR AWD with 20 inch wheels,234,46304,469,27.793,121,13,2023-10-19,https://trimindex.com/vehicles/lucid/air/2023/g-touring-xr-awd-with-19-inch-wheels/
+Lucid,Air,2023,G Touring XR AWD with 21 inch wheels,235,46305,469,27.793,121,13,2023-10-19,https://trimindex.com/vehicles/lucid/air/2023/g-touring-xr-awd-with-19-inch-wheels/
+Lucid,Air,2023,GT P AWD with 21 inch wheels,236,46306,446,30.4704,111,13,2023-10-19,https://trimindex.com/vehicles/lucid/air/2023/gt-p-awd-with-21-inch-wheels/
+Lucid,Air,2023,Pure AWD with 19 inch wheels,237,46307,410,24.0616,140,10,2023-10-19,https://trimindex.com/vehicles/lucid/air/2023/pure-awd-with-19-inch-wheels/
+Lucid,Air,2023,Pure AWD with 20 inch wheels,238,46308,384,27.857,121,10,2023-10-19,https://trimindex.com/vehicles/lucid/air/2023/pure-awd-with-19-inch-wheels/
+Lucid,Air,2023,Touring AWD with 19 inch wheels,239,46309,425,24.0616,140,10,2023-10-19,https://trimindex.com/vehicles/lucid/air/2023/touring-awd-with-19-inch-wheels/
+Lucid,Air,2023,Touring AWD with 20 inch wheels,240,46310,384,27.857,121,10,2023-10-19,https://trimindex.com/vehicles/lucid/air/2023/touring-awd-with-19-inch-wheels/
+Lucid,Air,2023,Touring AWD with 21 inch wheels,241,46311,384,27.857,121,10,2023-10-19,https://trimindex.com/vehicles/lucid/air/2023/touring-awd-with-19-inch-wheels/
+Lucid,Air,2024,G Touring XR AWD with 19 inch wheels,410,47836,516,26.1381,129,13,2024-08-25,https://trimindex.com/vehicles/lucid/air/2024/g-touring-xr-awd-with19-inch-wheels/
+Lucid,Air,2024,G Touring XR AWD with 20 inch wheels,411,47837,485,27.8516,121,13,2024-08-25,https://trimindex.com/vehicles/lucid/air/2024/g-touring-xr-awd-with19-inch-wheels/
+Lucid,Air,2024,G Touring XR AWD with 21 inch wheels,409,47838,450,29.7946,113,13,2024-08-25,https://trimindex.com/vehicles/lucid/air/2024/g-touring-xr-awd-with19-inch-wheels/
+Lucid,Air,2024,Pure RWD with 19 inch wheels,413,47454,419,24.5788,137,10,2024-08-25,https://trimindex.com/vehicles/lucid/air/2024/pure-rwd-with-19-inch-wheels/
+Lucid,Air,2024,Pure RWD with 20 inch wheels,412,47455,394,25.9281,130,10,2024-08-25,https://trimindex.com/vehicles/lucid/air/2024/pure-rwd-with-19-inch-wheels/
+Lucid,Air,2024,Sapphire AWD,414,47456,427,32.1321,105,13,2024-08-25,https://trimindex.com/vehicles/lucid/air/2024/sapphire-awd/
+Lucid,Air,2024,Touring AWD with 19 inch wheels,415,47839,411,25.3039,133,10,2024-08-25,https://trimindex.com/vehicles/lucid/air/2024/touring-awd-with-19-inch-wheels/
+Lucid,Air,2024,Touring AWD with 20 inch wheels,416,47840,382,27.4478,123,10,2024-08-25,https://trimindex.com/vehicles/lucid/air/2024/touring-awd-with-19-inch-wheels/
+Lucid,Air,2024,Touring AWD with 21inch wheels,421,47841,365,28.6247,118,10,2024-08-25,https://trimindex.com/vehicles/lucid/air/2024/touring-awd-with-19-inch-wheels/
+Lucid,Air,2025,G Touring XR AWD with 19 inch wheels,644,48371,512,26.4283,128,13,2024-11-18,https://trimindex.com/vehicles/lucid/air/2025/g-touring-xr-awd-with-19-inch-wheels/
+Lucid,Air,2025,G Touring XR AWD with 20 inch wheels,645,48372,480,28.1608,120,13,2024-11-18,https://trimindex.com/vehicles/lucid/air/2025/g-touring-xr-awd-with-19-inch-wheels/
+Lucid,Air,2025,G Touring XR AWD with 21 inch wheels,646,48373,446,30.1254,112,13,2024-11-18,https://trimindex.com/vehicles/lucid/air/2025/g-touring-xr-awd-with-19-inch-wheels/
+Lucid,Air,2025,Pure RWD with 19 inch wheels,647,48374,420,23.141,146,10,2024-11-18,https://trimindex.com/vehicles/lucid/air/2025/pure-rwd-with-19-inch-wheels/
+Lucid,Air,2025,Pure RWD with 20 inch wheels,648,48375,372,26.1017,129,10,2024-11-18,https://trimindex.com/vehicles/lucid/air/2025/pure-rwd-with-19-inch-wheels/
+Lucid,Air,2025,Sapphire AWD,670,48376,427,32.1321,105,13,2024-11-18,https://trimindex.com/vehicles/lucid/air/2025/sapphire-awd/
+Lucid,Air,2025,Touring AWD with 19 inch wheels,669,48377,406,25.5849,132,10,2024-11-18,https://trimindex.com/vehicles/lucid/air/2025/touring-awd-with-19-inch-wheels/
+Lucid,Air,2025,Touring AWD with 20 inch wheels,649,48378,377,27.7525,121,10,2024-11-18,https://trimindex.com/vehicles/lucid/air/2025/touring-awd-with-19-inch-wheels/
+Lucid,Air,2025,Touring AWD with 21 inch wheels,650,48379,361,28.9425,116,10,2024-11-18,https://trimindex.com/vehicles/lucid/air/2025/touring-awd-with-19-inch-wheels/
+Lucid,Air,2026,G Touring XR AWD with 19 inch wheels,950,49966,512,26.4283,128,13,2025-12-11,https://trimindex.com/vehicles/lucid/air/2026/g-touring-xr-awd-with19-inch-wheels/
+Lucid,Air,2026,G Touring XR AWD with 20 inch wheels,948,49967,480,28.1608,120,13,2025-12-11,https://trimindex.com/vehicles/lucid/air/2026/g-touring-xr-awd-with19-inch-wheels/
+Lucid,Air,2026,G Touring XR AWD with 21 inch wheels,949,49968,446,30.1254,112,13,2025-12-11,https://trimindex.com/vehicles/lucid/air/2026/g-touring-xr-awd-with19-inch-wheels/
+Lucid,Air,2026,Pure RWD with 19 inch wheels,951,49969,420,23.141,146,10,2025-12-11,https://trimindex.com/vehicles/lucid/air/2026/pure-rwd-with-19-inch-wheels/
+Lucid,Air,2026,Pure RWD with 20 inch wheels,952,49970,372,26.1017,129,10,2025-12-11,https://trimindex.com/vehicles/lucid/air/2026/pure-rwd-with-19-inch-wheels/
+Lucid,Air,2026,Sapphire AWD,953,49971,427,32.1321,105,13,2025-12-11,https://trimindex.com/vehicles/lucid/air/2026/sapphire-awd/
+Lucid,Air,2026,Touring AWD with 19 inch wheels,954,49972,431,25.1902,134,10,2025-12-11,https://trimindex.com/vehicles/lucid/air/2026/touring-awd-with-19-inch-wheels/
+Lucid,Air,2026,Touring AWD with 20 inch wheels,956,49973,396,27.3055,123,10,2025-12-11,https://trimindex.com/vehicles/lucid/air/2026/touring-awd-with-19-inch-wheels/
+Lucid,Gravity,2025,GT w/20F21R wheels (2R),651,49110,450,31.0845,108,9.5,2025-06-25,https://trimindex.com/vehicles/lucid/gravity/2025/gt-w-20f21r-wheels-2r/
+Lucid,Gravity,2025,GT w/20F21R wheels (3R),652,49111,437,32.4302,104,9.5,2025-06-25,https://trimindex.com/vehicles/lucid/gravity/2025/gt-w-20f21r-wheels-3r/
+Lucid,Gravity,2025,GT w/21F22R wheels (2R),653,49112,407,34.3333,98,9.5,2025-06-25,https://trimindex.com/vehicles/lucid/gravity/2025/gt-w-20f21r-wheels-2r/
+Lucid,Gravity,2025,GT w/21F22R wheels (3R),654,49113,386,36.4512,92,9.5,2025-06-25,https://trimindex.com/vehicles/lucid/gravity/2025/gt-w-20f21r-wheels-3r/
+Lucid,Gravity,2025,GT w/22F23R wheels (2R),655,49114,407,34.3333,98,9.5,2025-06-25,https://trimindex.com/vehicles/lucid/gravity/2025/gt-w-20f21r-wheels-2r/
+Lucid,Gravity,2025,GT w/22F23R wheels (3R),656,49115,386,36.4512,92,9.5,2025-06-25,https://trimindex.com/vehicles/lucid/gravity/2025/gt-w-20f21r-wheels-3r/
+Lucid,Gravity,2026,Dream w/20F21R wheels (3R),955,49675,420,33.8831,99,9.5,2025-12-11,https://trimindex.com/vehicles/lucid/gravity/2026/dream-w-20f21r-wheels-3r/
+Lucid,Gravity,2026,Dream w/21F22R wheels (3R),957,49676,378,37.641,90,9.5,2025-12-11,https://trimindex.com/vehicles/lucid/gravity/2026/dream-w-20f21r-wheels-3r/
+Lucid,Gravity,2026,Dream w/22F23R wheels (3R),958,49677,378,37.641,90,9.5,2025-12-11,https://trimindex.com/vehicles/lucid/gravity/2026/dream-w-20f21r-wheels-3r/
+Lucid,Gravity,2026,GT w/20F21R wheels (2R),959,49670,450,31.0948,108,9.5,2025-12-11,https://trimindex.com/vehicles/lucid/gravity/2026/gt-w-20f21r-wheels-2r/
+Lucid,Gravity,2026,GT w/20F21R wheels (3R),960,50029,437,32.4302,104,9.5,2025-12-11,https://trimindex.com/vehicles/lucid/gravity/2026/gt-w-20f21r-wheels-3r/
+Lucid,Gravity,2026,GT w/21F22R wheels (2R),961,49671,407,34.3333,98,9.5,2025-12-11,https://trimindex.com/vehicles/lucid/gravity/2026/gt-w-20f21r-wheels-2r/
+Lucid,Gravity,2026,GT w/21F22R wheels (3R),962,49673,386,36.4512,92,9.5,2025-12-11,https://trimindex.com/vehicles/lucid/gravity/2026/gt-w-20f21r-wheels-3r/
+Lucid,Gravity,2026,GT w/22F23R wheels (2R),965,49672,407,34.3333,98,9.5,2025-12-11,https://trimindex.com/vehicles/lucid/gravity/2026/gt-w-20f21r-wheels-2r/
+Lucid,Gravity,2026,GT w/22F23R wheels (3R),964,49674,386,36.4512,92,9.5,2025-12-11,https://trimindex.com/vehicles/lucid/gravity/2026/gt-w-20f21r-wheels-3r/
+Lucid,Gravity,2026,Touring w/20F21R wheels,963,50221,337,30.3355,111,9.5,2026-02-18,https://trimindex.com/vehicles/lucid/gravity/2026/touring-w-20f21r-wheels/
+Mazda,MX-30,2022,MX-30,202,44784,100,36.7506,92,5.3,2022-04-11,https://trimindex.com/vehicles/mazda/mx-30/2022/mx-30/
+Mazda,MX-30,2023,MX-30,333,46988,100,36.7506,92,5.3,2024-07-01,https://trimindex.com/vehicles/mazda/mx-30/2023/mx-30/
+Mercedes-Benz,CLA,2026,250 Plus with EQ Tech,1070,50030,317,31,109,8.75,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/cla-class/2026/cla250-plus-with-eq-tech/
+Mercedes-Benz,CLA,2026,250 Plus with EQ Tech (R22),1069,50031,374,27,126,8.75,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/cla-class/2026/cla250-plus-with-eq-tech-r22/
+Mercedes-Benz,CLA,2026,350 4matic with EQ Tech,1071,50032,312,29,118,8.75,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/cla-class/2026/cla350-4matic-with-eq-tech/
+Mercedes-Benz,EQB,2022,300 4matic,169,46331,243,33.3166,101,8.25,2023-01-11,https://trimindex.com/vehicles/mercedes-benz/eqb/2022/300-4matic/
+Mercedes-Benz,EQB,2022,350 4matic,171,46332,227,35,96,8.25,2023-01-11,https://trimindex.com/vehicles/mercedes-benz/eqb/2022/350-4matic/
+Mercedes-Benz,EQB,2024,250 Plus,501,47844,251,31.4691,107,8.25,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqb/2024/250-plus/
+Mercedes-Benz,EQB,2024,300 4matic,502,48472,205,38.6807,87,8.32,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqb/2024/300-4matic/
+Mercedes-Benz,EQB,2024,350 4matic,503,47845,207,38.7794,87,8.25,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqb/2024/350-4matic/
+Mercedes-Benz,EQB,2025,250 Plus,772,49116,251,31.4691,107,8.25,2025-06-11,https://trimindex.com/vehicles/mercedes-benz/eqb/2025/250-plus/
+Mercedes-Benz,EQB,2025,300 4matic,773,49117,205,38.6807,87,8.32,2025-06-11,https://trimindex.com/vehicles/mercedes-benz/eqb/2025/300-4matic/
+Mercedes-Benz,EQB,2025,350 4matic,776,49118,207,38.7794,87,8.25,2025-06-11,https://trimindex.com/vehicles/mercedes-benz/eqb/2025/350-4matic/
+Mercedes-Benz,EQE Sedan,2024,350 4matic,504,47458,280,37,90,10.5,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/350-4matic/
+Mercedes-Benz,EQE Sedan,2024,350 Plus,506,47459,298,34.6491,96,10.5,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/350-plus/
+Mercedes-Benz,EQE Sedan,2024,500 4matic,508,47460,298,34.6491,96,10.5,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/500-4matic/
+Mercedes-Benz,EQE Sedan,2024,AMG EQE 4matic Plus,500,47457,230,46,73,10.5,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/amg-eqe-4matic-plus/
+Mercedes-Benz,EQE Sedan,2025,350 4matic,775,48383,267,39,86,10.75,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/350-4matic/
+Mercedes-Benz,EQE Sedan,2025,350 Plus,777,48384,308,36,94,11.5,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/350-plus/
+Mercedes-Benz,EQE Sedan,2025,500 4matic,779,48385,266,40,85,11.5,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/500-4matic/
+Mercedes-Benz,EQE Sedan,2025,AMG EQE 4matic Plus,770,48382,220,48,70,10.75,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/amg-eqe-4matic-plus/
+Mercedes-Benz,EQE Sedan,2026,320 4matic,1072,49680,267,39,86,10.75,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/eqe/2026/320-4matic/
+Mercedes-Benz,EQE Sedan,2026,320 Plus,1075,49679,308,35.6258,94,11.5,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/eqe/2026/320-plus/
+Mercedes-Benz,EQE Sedan,2026,AMG EQE 4matic Plus,1067,49678,220,48,70,10.75,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/eqe/2026/amg-eqe-4matic-plus/
+Mercedes-Benz,EQE SUV,2024,350 4matic,505,47848,265,40,85,10.75,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/350-4matic-suv/
+Mercedes-Benz,EQE SUV,2024,350 Plus,507,47846,307,35.7183,94,12.5,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/350-plus-suv/
+Mercedes-Benz,EQE SUV,2024,500 4matic,509,47849,282,38.5738,86,11.5,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/500-4matic-suv/
+Mercedes-Benz,EQE SUV,2024,AMG EQE 4matic Plus,498,46971,235,46,74,10.75,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/amg-eqe-4matic-plus-suv/
+Mercedes-Benz,EQE SUV,2025,350 4matic,774,48394,253,42,81,10.75,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/350-4matic-suv/
+Mercedes-Benz,EQE SUV,2025,350 Plus,778,48390,302,36.0755,93,11.5,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/350-plus-suv/
+Mercedes-Benz,EQE SUV,2025,500 4matic,780,48391,264,42,81,11.5,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/500-4matic-suv/
+Mercedes-Benz,EQE SUV,2025,AMG EQE 4matic Plus,769,48393,230,45.5282,74,10.75,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/amg-eqe-4matic-plus-suv/
+Mercedes-Benz,EQE SUV,2026,320 4matic,1073,49685,253,42,81,10.75,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/eqe/2026/320-4matic-suv/
+Mercedes-Benz,EQE SUV,2026,320 Plus,1074,49684,302,36.0755,93,11.5,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/eqe/2026/320-plus-suv/
+Mercedes-Benz,EQE SUV,2026,AMG EQE 4matic Plus,1068,49686,230,45.5282,74,10.75,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/eqe/2026/amg-eqe-4matic-plus-suv/
+Mercedes-Benz,EQS Sedan,2022,450 Plus,170,44785,350,35,97,12.5,2022-02-02,https://trimindex.com/vehicles/mercedes-benz/eqs/2022/450-plus/
+Mercedes-Benz,EQS Sedan,2022,580 4matic,172,45023,340,35.5155,95,12.5,2022-03-16,https://trimindex.com/vehicles/mercedes-benz/eqs/2022/580-4matic/
+Mercedes-Benz,EQS Sedan,2022,AMG EQS 4matic Plus,168,46330,277,43.9782,77,12.5,2023-01-26,https://trimindex.com/vehicles/mercedes-benz/eqs/2022/amg-eqs-4matic-plus/
+Mercedes-Benz,EQS Sedan,2023,450 4matic,287,46009,340,31.0304,103,12.5,2024-02-21,https://trimindex.com/vehicles/mercedes-benz/eqs/2023/450-4matic/
+Mercedes-Benz,EQS Sedan,2024,450 4matic,511,47462,345,35.1346,95,12.75,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/450-4matic/
+Mercedes-Benz,EQS Sedan,2024,450 Plus,512,47463,352,35,96,12.5,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/450-plus/
+Mercedes-Benz,EQS Sedan,2024,580 4matic,514,47464,345,34.8968,96,11.5,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/580-4matic/
+Mercedes-Benz,EQS Sedan,2024,AMG EQS 4matic Plus,499,47461,305,41,82,12.75,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/amg-eqs-4matic-plus/
+Mercedes-Benz,EQS Sedan,2025,450 4matic,781,48387,367,37,92,12.75,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/450-4matic/
+Mercedes-Benz,EQS Sedan,2025,450 Plus,783,48388,390,34,98,14,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/450-plus/
+Mercedes-Benz,EQS Sedan,2025,580 4matic,785,48389,371,36,93,11.5,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/580-4matic/
+Mercedes-Benz,EQS Sedan,2025,AMG EQS 4matic Plus,771,48386,315,42.8479,78,12.75,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/amg-eqs-4matic-plus/
+Mercedes-Benz,EQS Sedan,2026,450 4matic,1077,49683,367,37,92,12.75,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/eqs/2026/450-4matic/
+Mercedes-Benz,EQS Sedan,2026,450 Plus,1078,49681,390,34.0127,98,14,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/eqs/2026/450-plus/
+Mercedes-Benz,EQS Sedan,2026,580 4matic,1080,49682,371,35.622,93,11.5,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/eqs/2026/580-4matic/
+Mercedes-Benz,EQS SUV,2023,450 4matic,288,46010,285,42.6052,78,12.75,2024-02-21,https://trimindex.com/vehicles/mercedes-benz/eqs/2023/450-4matic-suv/
+Mercedes-Benz,EQS SUV,2023,450 Plus,289,46011,305,39.1151,85,12.75,2023-10-19,https://trimindex.com/vehicles/mercedes-benz/eqs/2023/450-plus-suv/
+Mercedes-Benz,EQS SUV,2023,580 4matic,290,46012,285,42.0553,77,12.75,2024-02-21,https://trimindex.com/vehicles/mercedes-benz/eqs/2023/580-4matic-suv/
+Mercedes-Benz,EQS SUV,2024,450 4matic,510,47850,330,41,83,14,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/450-4matic-suv/
+Mercedes-Benz,EQS SUV,2024,450 Plus,513,47847,339,38.5572,86,14,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/450-plus-suv/
+Mercedes-Benz,EQS SUV,2024,580 4matic,515,47851,330,41,83,14,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/580-4matic-suv/
+Mercedes-Benz,EQS SUV,2024,680 4matic Maybach,516,47465,280,44,76,12.75,2024-08-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/680-4matic-maybach-suv/
+Mercedes-Benz,EQS SUV,2025,450 4matic,782,48395,312,43,79,14,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/450-4matic-suv/
+Mercedes-Benz,EQS SUV,2025,450 Plus,784,48392,323,41,82,14,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/450-plus-suv/
+Mercedes-Benz,EQS SUV,2025,580 4matic,786,48396,317,42,80,14,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/580-4matic-suv/
+Mercedes-Benz,EQS SUV,2025,680 4matic Maybach,787,48397,302,43.559,76,14,2025-01-27,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/680-4matic-maybach-suv/
+Mercedes-Benz,EQS SUV,2026,400 4matic,1076,49688,312,43,79,14,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/eqs/2026/400-4matic-suv/
+Mercedes-Benz,EQS SUV,2026,550 4matic,1079,49689,317,42,80,14,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/eqs/2026/550-4matic-suv/
+Mercedes-Benz,EQS SUV,2026,680 4matic Maybach,1082,49690,300,39.823,84,14,2025-10-28,https://trimindex.com/vehicles/mercedes-benz/eqs/2026/680-4matic-maybach-suv/
+Mercedes-Benz,G 580 with EQ Technology,2025,G 580 with EQ Technology,788,48717,239,54,62,14,2024-12-16,https://trimindex.com/vehicles/mercedes-benz/g-class/2025/g-580-with-eq-technology/
+Mercedes-Benz,G 580 with EQ Technology,2026,G 580 with EQ Technology,1081,49687,239,54,62,14,2025-12-11,https://trimindex.com/vehicles/mercedes-benz/g-class/2026/g-580-with-eq-technology/
+MINI,Cooper SE,2020,Hardtop 2 door,65,42508,110,31.2795,108,4,2020-08-11,https://trimindex.com/vehicles/mini/cooper/2020/se-hardtop-2-door/
+MINI,Cooper SE,2021,Hardtop 2 door,114,42634,110,31.2795,108,4,2022-02-02,https://trimindex.com/vehicles/mini/cooper/2021/se-hardtop-2-door/
+MINI,Cooper SE,2022,Hardtop 2 door,203,43953,114,30.714,110,4,2022-02-16,https://trimindex.com/vehicles/mini/cooper/2022/se-hardtop-2-door/
+MINI,Cooper SE,2023,Hardtop 2 door,337,45330,114,30.714,110,4,2022-05-17,https://trimindex.com/vehicles/mini/cooper/2023/se-hardtop-2-door/
+MINI,Cooper SE,2024,Hardtop 2 door,573,46972,114,30.714,110,4,2024-08-25,https://trimindex.com/vehicles/mini/cooper/2024/se-hardtop-2-door/
+MINI,Countryman SE,2025,ALL4 (18 inch Wheels),864,48398,212,34.9904,96,8,2024-09-10,https://trimindex.com/vehicles/mini/countryman/2025/se-all4-18-inch-wheels/
+MINI,Countryman SE,2025,ALL4 (19 inch Wheels),865,48399,204,36.8577,91,8,2024-09-10,https://trimindex.com/vehicles/mini/countryman/2025/se-all4-18-inch-wheels/
+MINI,Countryman SE,2026,ALL4 (18 inch Wheels),1138,50222,212,34.9904,96,8,2026-02-18,https://trimindex.com/vehicles/mini/countryman/2026/se-all4-18-inch-wheels/
+MINI,Countryman SE,2026,ALL4 (19 inch Wheels),1139,50223,204,36.8577,91,8,2026-02-18,https://trimindex.com/vehicles/mini/countryman/2026/se-all4-18-inch-wheels/
+Nissan,ARIYA,2023,ENG Plus/EVO Plus e-4ORCE 87kWh,319,46989,272,36.6389,92,13,2023-10-19,https://trimindex.com/vehicles/nissan/ariya/2023/eng-plus-evo-plus-e-4orce-87kwh/
+Nissan,ARIYA,2023,Engage e-4ORCE 63kWh,320,46990,205,35.2939,95,10,2023-10-19,https://trimindex.com/vehicles/nissan/ariya/2023/engage-e-4orce-63kwh/
+Nissan,ARIYA,2023,Engage FWD 63kWh,321,46013,216,33.2574,101,10,2022-10-26,https://trimindex.com/vehicles/nissan/ariya/2023/engage-fwd-63kwh/
+Nissan,ARIYA,2023,EVO Plus/EMP Plus/PRM FWD 87kWh,322,46014,289,34.3726,98,14,2022-10-26,https://trimindex.com/vehicles/nissan/ariya/2023/evo-plus-emp-plus-prm-fwd-87kwh/
+Nissan,ARIYA,2023,PLAT Plus e-4ORCE 87kWh 19,323,46991,267,37.3979,90,14,2023-10-19,https://trimindex.com/vehicles/nissan/ariya/2023/plat-plus-e-4orce-87kwh-19/
+Nissan,ARIYA,2023,PLAT Plus e-4ORCE 87kWh 20,324,46992,257,38.8396,87,14,2023-10-19,https://trimindex.com/vehicles/nissan/ariya/2023/plat-plus-e-4orce-87kwh-19/
+Nissan,ARIYA,2023,Venture Plus FWD 87kWh,325,46015,304,32.7108,103,14,2022-10-26,https://trimindex.com/vehicles/nissan/ariya/2023/venture-plus-fwd-87kwh/
+Nissan,ARIYA,2024,Engage e-4ORCE 63kWh,551,47853,205,35.2939,95,10,2024-08-25,https://trimindex.com/vehicles/nissan/ariya/2024/engage-e-4orce-63kwh/
+Nissan,ARIYA,2024,Engage FWD 63kWh,552,47854,216,33.2574,101,10,2024-08-25,https://trimindex.com/vehicles/nissan/ariya/2024/engage-fwd-63kwh/
+Nissan,ARIYA,2024,Engage+/Evolve+ e-4ORCE 87kWh,553,47855,272,36.6389,92,13,2024-08-25,https://trimindex.com/vehicles/nissan/ariya/2024/engage-evolve-e-4orce-87kwh/
+Nissan,ARIYA,2024,Evolve+/Empower+ FWD 87kWh,554,47856,289,34.3726,98,14,2024-08-25,https://trimindex.com/vehicles/nissan/ariya/2024/evolve-empower-fwd-87kwh/
+Nissan,ARIYA,2024,Platinum+ e-4ORCE 87kWh 19in. Wheels,555,47857,267,37.3979,90,14,2024-08-25,https://trimindex.com/vehicles/nissan/ariya/2024/platinum-e-4orce-87kwh-19in-wheels/
+Nissan,ARIYA,2024,Platinum+ e-4ORCE 87kWh 20in. Wheels,557,47858,257,38.8396,87,14,2024-08-25,https://trimindex.com/vehicles/nissan/ariya/2024/platinum-e-4orce-87kwh-19in-wheels/
+Nissan,ARIYA,2024,Venture Plus FWD 87kWh,556,47859,304,32.7108,103,14,2024-08-25,https://trimindex.com/vehicles/nissan/ariya/2024/venture-plus-fwd-87kwh/
+Nissan,ARIYA,2025,e-4ORCE 63kWh,842,48718,205,35.2939,95,10,2025-05-07,https://trimindex.com/vehicles/nissan/ariya/2025/e-4orce-63kwh/
+Nissan,ARIYA,2025,Engage+/Evolve+ e-4ORCE 87kWh,843,48719,272,36.6389,92,13,2025-05-07,https://trimindex.com/vehicles/nissan/ariya/2025/engage-evolve-e-4orce-87kwh/
+Nissan,ARIYA,2025,Evolve+ FWD 87kWh,845,48720,289,34.3726,98,14,2025-05-07,https://trimindex.com/vehicles/nissan/ariya/2025/evolve-fwd-87kwh/
+Nissan,ARIYA,2025,FWD 63kWh,844,48721,216,33.2574,101,10,2025-05-07,https://trimindex.com/vehicles/nissan/ariya/2025/fwd-63kwh/
+Nissan,ARIYA,2025,Platinum+ e-4ORCE 87kWh 19in. Wheels,846,48722,267,37.3979,90,14,2025-05-07,https://trimindex.com/vehicles/nissan/ariya/2025/platinum-e-4orce-87kwh-19in-wheels/
+Nissan,ARIYA,2025,Platinum+ e-4ORCE 87kWh 20in. Wheels,847,48723,257,38.8396,87,14,2025-05-07,https://trimindex.com/vehicles/nissan/ariya/2025/platinum-e-4orce-87kwh-19in-wheels/
+Nissan,ARIYA,2026,e-4ORCE 63kWh,1111,50224,205,35.2939,95,10,2026-02-18,https://trimindex.com/vehicles/nissan/ariya/2026/e-4orce-63kwh/
+Nissan,ARIYA,2026,e-4ORCE 87kWh,1112,50225,272,36.6389,92,13,2026-02-18,https://trimindex.com/vehicles/nissan/ariya/2026/e-4orce-87kwh/
+Nissan,ARIYA,2026,FWD 63kWh,1115,50226,216,33.2574,101,10,2026-02-18,https://trimindex.com/vehicles/nissan/ariya/2026/fwd-63kwh/
+Nissan,ARIYA,2026,FWD 87kWh,1114,50227,289,34.3726,98,14,2026-02-18,https://trimindex.com/vehicles/nissan/ariya/2026/fwd-87kwh/
+Nissan,ARIYA,2026,Platinum+ e-4ORCE 87kWh 19in. Wheels,1113,50228,267,37.3979,90,14,2026-02-18,https://trimindex.com/vehicles/nissan/ariya/2026/platinum-e-4orce-87kwh-19in-wheels/
+Nissan,LEAF,2020,(40 kWh battery pack),64,42561,149,30.4264,111,8,2022-02-02,https://trimindex.com/vehicles/nissan/leaf/2020/40-kw-hr-battery-pack/
+Nissan,LEAF,2020,(62 kWh battery pack),62,42562,226,31.3048,108,11,2022-02-02,https://trimindex.com/vehicles/nissan/leaf/2020/62-kw-hr-battery-pack/
+Nissan,LEAF,2020,SV/SL (62 kWh battery pack),63,42563,215,32.283,104,11,2022-02-02,https://trimindex.com/vehicles/nissan/leaf/2020/sv-sl-62-kw-hr-battery-pack/
+Nissan,LEAF,2021,(40 kWh battery pack),113,43664,149,30.4264,111,8,2022-02-02,https://trimindex.com/vehicles/nissan/leaf/2021/40-kw-hr-battery-pack/
+Nissan,LEAF,2021,(62 kWh battery pack),112,43665,226,31.3048,108,11,2022-02-02,https://trimindex.com/vehicles/nissan/leaf/2021/62-kw-hr-battery-pack/
+Nissan,LEAF,2021,SV/SL (62 kWh battery pack),111,43666,215,32.283,104,11,2022-02-02,https://trimindex.com/vehicles/nissan/leaf/2021/sv-sl-62-kw-hr-battery-pack/
+Nissan,LEAF,2022,(40 kWh battery pack),201,44446,149,30.4264,111,8,2022-02-02,https://trimindex.com/vehicles/nissan/leaf/2022/40-kw-hr-battery-pack/
+Nissan,LEAF,2022,(62 kWh battery pack),199,44447,226,31.3048,108,11,2022-02-02,https://trimindex.com/vehicles/nissan/leaf/2022/62-kw-hr-battery-pack/
+Nissan,LEAF,2022,SV/SL (62 kWh battery pack),200,44448,215,32.283,104,11,2022-02-02,https://trimindex.com/vehicles/nissan/leaf/2022/sv-sl-62-kw-hr-battery-pack/
+Nissan,LEAF,2023,LEAF,326,46016,149,30.4264,111,8,2023-04-11,https://trimindex.com/vehicles/nissan/leaf/2023/leaf/
+Nissan,LEAF,2023,SV,327,46017,212,30.7824,109,11,2023-04-11,https://trimindex.com/vehicles/nissan/leaf/2023/sv/
+Nissan,LEAF,2024,LEAF,559,46973,149,30.4264,111,8,2024-08-25,https://trimindex.com/vehicles/nissan/leaf/2024/leaf/
+Nissan,LEAF,2024,SV,558,46974,212,30.7824,109,11,2024-08-25,https://trimindex.com/vehicles/nissan/leaf/2024/sv/
+Nissan,LEAF,2025,LEAF,848,48400,149,30.4264,111,8,2024-09-10,https://trimindex.com/vehicles/nissan/leaf/2025/leaf/
+Nissan,LEAF,2025,SV,849,48401,212,30.7824,109,11,2024-09-10,https://trimindex.com/vehicles/nissan/leaf/2025/sv/
+Nissan,LEAF,2026,75kWh (18 inch alloy Wheels),1118,49974,288,30,114,12,2025-10-03,https://trimindex.com/vehicles/nissan/leaf/2026/75kwh-18-inch-steel-wheels/
+Nissan,LEAF,2026,75kWh (18 inch steel Wheels),1117,49975,303,27.8215,121,12,2025-10-03,https://trimindex.com/vehicles/nissan/leaf/2026/75kwh-18-inch-steel-wheels/
+Nissan,LEAF,2026,75kWh (19 inch Wheels),1116,49976,259,32.7274,103,12,2025-10-03,https://trimindex.com/vehicles/nissan/leaf/2026/75kwh-18-inch-steel-wheels/
+Polestar,2,2021,2,80,43294,233,36.6656,92,8,2022-02-02,https://trimindex.com/vehicles/polestar/2/2021/2/
+Polestar,2,2022,Dual Motor,139,44449,249,37.8103,89,8,2022-10-26,https://trimindex.com/vehicles/polestar/2/2022/dual-motor/
+Polestar,2,2022,Single Motor,138,44928,270,31.4956,107,8,2022-10-26,https://trimindex.com/vehicles/polestar/2/2022/single-motor/
+Polestar,2,2023,BST edition,242,45752,247,35.5787,95,8,2022-12-05,https://trimindex.com/vehicles/polestar/2/2023/bst-edition/
+Polestar,2,2023,Dual Motor,243,45753,260,33.6036,100,8,2022-12-05,https://trimindex.com/vehicles/polestar/2/2023/dual-motor/
+Polestar,2,2023,Dual Motor Perf Pack,244,45754,260,33.6036,100,8,2022-12-05,https://trimindex.com/vehicles/polestar/2/2023/dual-motor-perf-pack/
+Polestar,2,2023,Single Motor,245,45755,270,31.4956,107,8,2022-12-05,https://trimindex.com/vehicles/polestar/2/2023/single-motor/
+Polestar,2,2024,Dual Motor (19 Inch Wheels),418,46975,276,31.7153,106,8,2024-08-25,https://trimindex.com/vehicles/polestar/2/2024/dual-motor-19-inch-wheels/
+Polestar,2,2024,Dual Motor (20 Inch Wheels),417,46976,266,33,102,8,2024-08-25,https://trimindex.com/vehicles/polestar/2/2024/dual-motor-19-inch-wheels/
+Polestar,2,2024,Dual Motor Performance Pack,419,46977,247,35,95,8,2024-08-25,https://trimindex.com/vehicles/polestar/2/2024/dual-motor-performance-pack/
+Polestar,2,2024,Single Motor (19 Inch Wheels),420,46978,320,29.2238,115,8,2024-08-25,https://trimindex.com/vehicles/polestar/2/2024/single-motor-19-inch-wheels/
+Polestar,2,2024,Single Motor (20 Inch Wheels),422,46979,307,30,111,8,2024-08-25,https://trimindex.com/vehicles/polestar/2/2024/single-motor-19-inch-wheels/
+Polestar,2,2025,Dual Motor (19 Inch Wheels),657,48402,278,33.5166,101,8,2024-09-10,https://trimindex.com/vehicles/polestar/2/2025/dual-motor-19-inch-wheels/
+Polestar,2,2025,Dual Motor (20 Inch Wheels),658,48403,268,35,97,8,2024-09-10,https://trimindex.com/vehicles/polestar/2/2025/dual-motor-19-inch-wheels/
+Polestar,2,2025,Dual Motor Performance Pack,659,48404,254,36.8773,91,8,2024-09-10,https://trimindex.com/vehicles/polestar/2/2025/dual-motor-performance-pack/
+Polestar,2,2025,Single Motor (19 Inch Wheels),660,48405,314,29.6426,114,8,2024-09-10,https://trimindex.com/vehicles/polestar/2/2025/single-motor-19-inch-wheels/
+Polestar,2,2025,Single Motor (20 Inch Wheels),661,48406,300,30.827,109,8,2024-09-10,https://trimindex.com/vehicles/polestar/2/2025/single-motor-19-inch-wheels/
+Polestar,3,2025,Long Range Dual Motor (20 Inch Wheels),662,48408,310,39,87,10,2024-09-10,https://trimindex.com/vehicles/polestar/3/2025/long-range-dual-motor-21-inch-wheels/
+Polestar,3,2025,Long Range Dual Motor (21 Inch Wheels),663,48409,315,38.3624,88,10,2024-09-10,https://trimindex.com/vehicles/polestar/3/2025/long-range-dual-motor-21-inch-wheels/
+Polestar,3,2025,Long Range Dual Motor (22 Inch Wheels),664,48410,287,42,80,10,2024-09-10,https://trimindex.com/vehicles/polestar/3/2025/long-range-dual-motor-21-inch-wheels/
+Polestar,3,2025,Long Range Dual Motor Performance Pack,665,48411,279,43.7426,77,10,2024-09-10,https://trimindex.com/vehicles/polestar/3/2025/long-range-dual-motor-performance-pack/
+Polestar,3,2025,Long Range Single Motor (20 Inch Wheels),666,48724,342,36.0134,94,10,2024-12-16,https://trimindex.com/vehicles/polestar/3/2025/long-range-single-motor-21-inch-wheels/
+Polestar,3,2025,Long Range Single Motor (21 Inch Wheels),667,48725,350,35.3013,95,10,2024-12-16,https://trimindex.com/vehicles/polestar/3/2025/long-range-single-motor-21-inch-wheels/
+Polestar,3,2025,Long Range Single Motor (22 Inch Wheels),668,48726,333,36.9495,91,10,2024-12-16,https://trimindex.com/vehicles/polestar/3/2025/long-range-single-motor-21-inch-wheels/
+Polestar,3,2026,Long Range Dual Motor (21 Inch Wheels),966,50229,312,37.5261,90,11,2026-02-18,https://trimindex.com/vehicles/polestar/3/2026/long-range-dual-motor-21-inch-wheels/
+Polestar,3,2026,Long Range Dual Motor (22 Inch Wheels),967,50230,281,41.5494,81,11,2026-02-18,https://trimindex.com/vehicles/polestar/3/2026/long-range-dual-motor-21-inch-wheels/
+Polestar,3,2026,Long Range Dual Motor Performance Pack,968,50231,281,41.5494,81,11,2026-02-18,https://trimindex.com/vehicles/polestar/3/2026/long-range-dual-motor-performance-pack/
+Polestar,3,2026,Long Range Single Motor (20 Inch Wheels),969,50232,286,35.4976,95,10,2026-02-18,https://trimindex.com/vehicles/polestar/3/2026/long-range-single-motor-21-inch-wheels/
+Polestar,3,2026,Long Range Single Motor (21 Inch Wheels),971,50233,291,34.7334,97,10,2026-02-18,https://trimindex.com/vehicles/polestar/3/2026/long-range-single-motor-21-inch-wheels/
+Polestar,4,2025,Long Range Dual Motor,672,48412,272,41,83,11,2024-09-10,https://trimindex.com/vehicles/polestar/4/2025/long-range-dual-motor/
+Polestar,4,2025,Long Range Single Motor,671,48407,300,37,90,11,2024-09-10,https://trimindex.com/vehicles/polestar/4/2025/long-range-single-motor/
+Polestar,4,2026,Long Range Dual Motor,970,50034,280,40,85,11,2025-12-11,https://trimindex.com/vehicles/polestar/4/2026/long-range-dual-motor/
+Polestar,4,2026,Long Range Dual Motor Performance,972,50035,255,44,77,11,2025-12-11,https://trimindex.com/vehicles/polestar/4/2026/long-range-dual-motor-performance/
+Polestar,4,2026,Long Range Single Motor,973,50033,310,35,95,11,2025-12-11,https://trimindex.com/vehicles/polestar/4/2026/long-range-single-motor/
+Porsche,Macan,2024,4 Electric,531,48793,308,34.4628,98,11.5,2024-12-16,https://trimindex.com/vehicles/porsche/macan/2024/4-electric/
+Porsche,Macan,2024,Turbo Electric,532,48794,288,36.9137,91,11.5,2024-12-16,https://trimindex.com/vehicles/porsche/macan/2024/turbo-electric/
+Porsche,Macan,2025,4 Electric,812,48727,308,34.4628,98,11.5,2025-06-25,https://trimindex.com/vehicles/porsche/macan/2025/4-electric/
+Porsche,Macan,2025,4S Electric,813,48728,288,37.1664,91,11.5,2025-06-25,https://trimindex.com/vehicles/porsche/macan/2025/4s-electric/
+Porsche,Macan,2025,Electric,814,49119,315,34.0545,99,11.5,2025-06-11,https://trimindex.com/vehicles/porsche/macan/2025/electric/
+Porsche,Macan,2025,Turbo Electric,815,48729,288,36.9137,91,11.5,2025-06-25,https://trimindex.com/vehicles/porsche/macan/2025/turbo-electric/
+Porsche,Macan,2026,4 Electric,1089,50294,304,35.3093,95,11.5,2026-03-18,https://trimindex.com/vehicles/porsche/macan/2026/4-electric/
+Porsche,Macan,2026,4S Electric,1090,50295,290,36.7931,92,11.5,2026-03-18,https://trimindex.com/vehicles/porsche/macan/2026/4s-electric/
+Porsche,Macan,2026,Electric,1091,50296,309,34.5857,97,11.5,2026-03-18,https://trimindex.com/vehicles/porsche/macan/2026/electric/
+Porsche,Macan,2026,GTS Electric,1092,50297,294,36.7101,92,11.5,2026-03-18,https://trimindex.com/vehicles/porsche/macan/2026/gts-electric/
+Porsche,Macan,2026,Turbo Electric,1093,50298,293,36.8515,91,11.5,2026-03-18,https://trimindex.com/vehicles/porsche/macan/2026/turbo-electric/
+Porsche,Taycan,2020,4S Perf Battery Plus,59,42590,203,48.8109,69,10.5,2022-02-02,https://trimindex.com/vehicles/porsche/taycan/2020/4s-perf-battery-plus/
+Porsche,Taycan,2020,Turbo,61,42383,201,48.677,69,10,2019-12-18,https://trimindex.com/vehicles/porsche/taycan/2020/turbo/
+Porsche,Taycan,2020,Turbo S,60,42427,192,49.9016,68,10.5,2020-01-10,https://trimindex.com/vehicles/porsche/taycan/2020/turbo-s/
+Porsche,Taycan,2021,4 Cross Turismo,96,44721,215,44.0965,76,10.5,2022-02-02,https://trimindex.com/vehicles/porsche/taycan/2021/4-cross-turismo/
+Porsche,Taycan,2021,4S Cross Turismo,97,44722,215,45,75,10.5,2022-02-02,https://trimindex.com/vehicles/porsche/taycan/2021/4s-cross-turismo/
+Porsche,Taycan,2021,4S Perf Battery,99,43684,199,42.4471,79,9.5,2022-02-02,https://trimindex.com/vehicles/porsche/taycan/2021/4s-perf-battery/
+Porsche,Taycan,2021,4S Perf Battery Plus,98,43685,227,43.4913,77,10.5,2022-02-02,https://trimindex.com/vehicles/porsche/taycan/2021/4s-perf-battery-plus/
+Porsche,Taycan,2021,Perf Battery,100,43802,200,41,79,9.5,2022-04-11,https://trimindex.com/vehicles/porsche/taycan/2021/perf-battery/
+Porsche,Taycan,2021,Perf Battery Plus,101,43803,225,44.9454,75,10.5,2022-04-11,https://trimindex.com/vehicles/porsche/taycan/2021/perf-battery-plus/
+Porsche,Taycan,2021,Turbo,102,43910,212,45,73,10.5,2022-02-02,https://trimindex.com/vehicles/porsche/taycan/2021/turbo/
+Porsche,Taycan,2021,Turbo Cross Turismo,103,44724,204,46.8796,72,10.5,2022-02-02,https://trimindex.com/vehicles/porsche/taycan/2021/turbo-cross-turismo/
+Porsche,Taycan,2021,Turbo S,104,43911,201,48.0973,70,10.5,2022-02-02,https://trimindex.com/vehicles/porsche/taycan/2021/turbo-s/
+Porsche,Taycan,2021,Turbo S Cross Turismo,105,44723,202,46.0355,73,10.5,2022-02-02,https://trimindex.com/vehicles/porsche/taycan/2021/turbo-s-cross-turismo/
+Porsche,Taycan,2022,4 Cross Turismo,184,44793,215,44.0965,76,10.5,2022-02-16,https://trimindex.com/vehicles/porsche/taycan/2022/4-cross-turismo/
+Porsche,Taycan,2022,4S Cross Turismo,183,44794,215,45,75,10.5,2022-02-16,https://trimindex.com/vehicles/porsche/taycan/2022/4s-cross-turismo/
+Porsche,Taycan,2022,4S Perf Battery,185,44787,199,42.4471,79,9.5,2022-02-16,https://trimindex.com/vehicles/porsche/taycan/2022/4s-perf-battery/
+Porsche,Taycan,2022,4S Perf Battery Plus,187,44788,227,43.4913,77,10.5,2022-02-16,https://trimindex.com/vehicles/porsche/taycan/2022/4s-perf-battery-plus/
+Porsche,Taycan,2022,GTS,186,45715,246,40.6946,83,10.5,2022-08-02,https://trimindex.com/vehicles/porsche/taycan/2022/gts/
+Porsche,Taycan,2022,GTS ST,189,45716,233,42.0951,80,10.5,2022-08-02,https://trimindex.com/vehicles/porsche/taycan/2022/gts-st/
+Porsche,Taycan,2022,Perf Battery,190,44789,200,42,79,9.5,2022-04-11,https://trimindex.com/vehicles/porsche/taycan/2022/perf-battery/
+Porsche,Taycan,2022,Perf Battery Plus,188,44790,225,44.9454,75,10.5,2022-04-11,https://trimindex.com/vehicles/porsche/taycan/2022/perf-battery-plus/
+Porsche,Taycan,2022,Turbo,191,44791,212,46,73,10.5,2022-04-11,https://trimindex.com/vehicles/porsche/taycan/2022/turbo/
+Porsche,Taycan,2022,Turbo Cross Turismo,192,44795,204,46.8796,72,10.5,2022-02-16,https://trimindex.com/vehicles/porsche/taycan/2022/turbo-cross-turismo/
+Porsche,Taycan,2022,Turbo S,193,44792,201,48.0973,70,10.5,2022-02-16,https://trimindex.com/vehicles/porsche/taycan/2022/turbo-s/
+Porsche,Taycan,2022,Turbo S Cross Turismo,194,44796,202,46.0355,73,10.5,2022-02-16,https://trimindex.com/vehicles/porsche/taycan/2022/turbo-s-cross-turismo/
+Porsche,Taycan,2023,4 Cross Turismo,302,46018,235,42.0106,80,10.5,2022-10-20,https://trimindex.com/vehicles/porsche/taycan/2023/4-cross-turismo/
+Porsche,Taycan,2023,4S Cross Turismo,303,46019,230,42.7868,78,10.5,2022-10-20,https://trimindex.com/vehicles/porsche/taycan/2023/4s-cross-turismo/
+Porsche,Taycan,2023,4S Perf Battery Plus,304,46020,235,42.2815,80,10.5,2022-10-20,https://trimindex.com/vehicles/porsche/taycan/2023/4s-perf-battery-plus/
+Porsche,Taycan,2023,4S Performance Battery,305,46021,206,40.4962,82,9.5,2022-10-20,https://trimindex.com/vehicles/porsche/taycan/2023/4s-performance-battery/
+Porsche,Taycan,2023,GTS,306,46022,246,40.6946,83,10.5,2022-10-20,https://trimindex.com/vehicles/porsche/taycan/2023/gts/
+Porsche,Taycan,2023,GTS Sport Turismo,307,46023,233,42.0951,80,10.5,2022-10-20,https://trimindex.com/vehicles/porsche/taycan/2023/gts-sport-turismo/
+Porsche,Taycan,2023,Perf Battery Plus,308,46024,242,41.1859,82,10.5,2022-10-20,https://trimindex.com/vehicles/porsche/taycan/2023/perf-battery-plus/
+Porsche,Taycan,2023,Performance Battery,309,46025,208,40.6731,83,9.5,2022-10-20,https://trimindex.com/vehicles/porsche/taycan/2023/performance-battery/
+Porsche,Taycan,2023,Turbo,310,46026,238,41.8137,81,10.5,2022-10-20,https://trimindex.com/vehicles/porsche/taycan/2023/turbo/
+Porsche,Taycan,2023,Turbo Cross Turismo,311,46027,233,41.631,79,10.5,2022-10-20,https://trimindex.com/vehicles/porsche/taycan/2023/turbo-cross-turismo/
+Porsche,Taycan,2023,Turbo S,312,46028,222,44.5214,75,10.5,2022-10-20,https://trimindex.com/vehicles/porsche/taycan/2023/turbo-s/
+Porsche,Taycan,2023,Turbo S Cross Turismo,313,46029,222,44.5214,75,10.5,2022-10-20,https://trimindex.com/vehicles/porsche/taycan/2023/turbo-s-cross-turismo/
+Porsche,Taycan,2024,4 Cross Turismo,534,47474,235,42.0106,80,10.5,2024-08-25,https://trimindex.com/vehicles/porsche/taycan/2024/4-cross-turismo/
+Porsche,Taycan,2024,4S Cross Turismo,533,47860,230,42.7868,78,10.5,2024-08-25,https://trimindex.com/vehicles/porsche/taycan/2024/4s-cross-turismo/
+Porsche,Taycan,2024,4S Performance Battery,535,47467,206,41,82,9.5,2024-08-25,https://trimindex.com/vehicles/porsche/taycan/2024/4s-performance-battery/
+Porsche,Taycan,2024,4S Performance Battery Plus,536,47466,235,42.2815,80,10.5,2024-08-25,https://trimindex.com/vehicles/porsche/taycan/2024/4s-performance-battery-plus/
+Porsche,Taycan,2024,GTS,537,47468,246,40.6946,83,10.5,2024-08-25,https://trimindex.com/vehicles/porsche/taycan/2024/gts/
+Porsche,Taycan,2024,GTS Sport Turismo,538,47469,233,42.0951,80,10.5,2024-08-25,https://trimindex.com/vehicles/porsche/taycan/2024/gts-sport-turismo/
+Porsche,Taycan,2024,Performance Battery,539,47471,208,40.6731,83,9.5,2024-08-25,https://trimindex.com/vehicles/porsche/taycan/2024/performance-battery/
+Porsche,Taycan,2024,Performance Battery Plus,540,47470,242,41.1859,82,10.5,2024-08-25,https://trimindex.com/vehicles/porsche/taycan/2024/performance-battery-plus/
+Porsche,Taycan,2024,Turbo,541,47472,238,41.8137,81,10.5,2024-08-25,https://trimindex.com/vehicles/porsche/taycan/2024/turbo/
+Porsche,Taycan,2024,Turbo Cross Turismo,542,47475,233,43,79,10.5,2024-08-25,https://trimindex.com/vehicles/porsche/taycan/2024/turbo-cross-turismo/
+Porsche,Taycan,2024,Turbo S,543,47473,222,44.5214,75,10.5,2024-08-25,https://trimindex.com/vehicles/porsche/taycan/2024/turbo-s/
+Porsche,Taycan,2024,Turbo S Cross Turismo,544,47476,222,44.5214,75,10.5,2024-08-25,https://trimindex.com/vehicles/porsche/taycan/2024/turbo-s-cross-turismo/
+Porsche,Taycan,2025,4 Cross Turismo,817,48730,277,41.5097,81,13,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/4-cross-turismo/
+Porsche,Taycan,2025,4 Perf Battery Plus,816,49120,294,38.7298,87,13,2025-06-11,https://trimindex.com/vehicles/porsche/taycan/2025/4-perf-battery-plus/
+Porsche,Taycan,2025,4S Cross Turismo,818,48731,272,42.2417,80,13,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/4s-cross-turismo/
+Porsche,Taycan,2025,4S Perf Battery Plus,819,48732,295,38.5437,87,13,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/4s-perf-battery-plus/
+Porsche,Taycan,2025,4S Perf Battery Plus 19 inch Wheels,820,48413,315,36.2403,93,13,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/4s-perf-battery-plus/
+Porsche,Taycan,2025,4S Performance Battery,821,48733,252,38.4498,88,11.5,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/4s-performance-battery/
+Porsche,Taycan,2025,GTS,823,49121,293,38.977,86,13,2025-06-11,https://trimindex.com/vehicles/porsche/taycan/2025/gts/
+Porsche,Taycan,2025,GTS Sport Turismo,822,49122,279,41.0496,82,13,2025-06-11,https://trimindex.com/vehicles/porsche/taycan/2025/gts-sport-turismo/
+Porsche,Taycan,2025,Perf Battery Plus,824,48414,318,36.6041,92,13,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/perf-battery-plus/
+Porsche,Taycan,2025,Performance Battery,825,48415,274,37.0713,91,11.5,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/performance-battery/
+Porsche,Taycan,2025,Turbo,826,48734,292,39.3432,86,13,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo/
+Porsche,Taycan,2025,Turbo 21in Aero-Design wheel (285/35),827,48735,317,36.188,93,13,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo/
+Porsche,Taycan,2025,Turbo Cross Turismo,829,48736,265,42.9487,78,13,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo-cross-turismo/
+Porsche,Taycan,2025,Turbo GT,828,48737,276,40.8761,82,13,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo-gt/
+Porsche,Taycan,2025,Turbo GT with Weissach Package,830,48738,269,41.7469,81,13,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo-gt-with-weissach-package/
+Porsche,Taycan,2025,Turbo S,831,48739,266,42.7654,79,13,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo-s/
+Porsche,Taycan,2025,Turbo S 21in Aero-Design wheel (285/35),832,48740,298,37.5527,90,13,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo-s/
+Porsche,Taycan,2025,Turbo S Cross Turismo,833,48741,261,43.6145,77,13,2025-06-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo-s-cross-turismo/
+Porsche,Taycan,2026,4 Cross Turismo,1094,50234,277,41.5097,81,13,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/4-cross-turismo/
+Porsche,Taycan,2026,4 Perf Battery Plus,1096,50235,294,38.7298,87,13,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/4-perf-battery-plus/
+Porsche,Taycan,2026,4S Cross Turismo,1095,50236,272,42.2417,80,13,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/4s-cross-turismo/
+Porsche,Taycan,2026,4S Perf Battery Plus,1097,50237,295,38.5437,87,13,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/4s-perf-battery-plus/
+Porsche,Taycan,2026,4S Perf Battery Plus 19in All-Season (M+S),1098,50238,315,36.2403,93,13,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/4s-perf-battery-plus/
+Porsche,Taycan,2026,4S Performance Battery,1099,50239,252,38.4498,88,11.5,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/4s-performance-battery/
+Porsche,Taycan,2026,GTS,1100,50240,293,38.977,86,13,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/gts/
+Porsche,Taycan,2026,GTS Sport Turismo,1101,50241,279,41.0496,82,13,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/gts-sport-turismo/
+Porsche,Taycan,2026,Performance Battery,1102,50242,274,37.0713,91,11.5,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/performance-battery/
+Porsche,Taycan,2026,Turbo,1103,50243,292,39.3432,86,13,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/turbo/
+Porsche,Taycan,2026,Turbo Cross Turismo,1105,50244,265,42.9487,78,13,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/turbo-cross-turismo/
+Porsche,Taycan,2026,Turbo GT,1104,50245,276,40.8761,82,13,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/turbo-gt/
+Porsche,Taycan,2026,Turbo GT with Weissach Package,1106,50246,269,41.7469,81,13,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/turbo-gt-with-weissach-package/
+Porsche,Taycan,2026,Turbo S,1107,50247,266,42.7654,79,13,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/turbo-s/
+Porsche,Taycan,2026,Turbo S Cross Turismo,1108,50248,261,43.6145,77,13,2026-02-18,https://trimindex.com/vehicles/porsche/taycan/2026/turbo-s-cross-turismo/
+Rivian,R1S,2022,R1S,130,44461,316,48.6142,69,13,2022-02-24,https://trimindex.com/vehicles/rivian/r1s/2022/r1s/
+Rivian,R1S,2023,(20 inch wheels),217,46315,289,52.3772,64,13,2023-10-19,https://trimindex.com/vehicles/rivian/r1s/2023/21-inch-wheels/
+Rivian,R1S,2023,(21 inch wheels),216,46316,321,47.3963,71,13,2023-10-19,https://trimindex.com/vehicles/rivian/r1s/2023/21-inch-wheels/
+Rivian,R1S,2023,(22 inch wheels),218,46317,303,49.3574,68,13,2023-10-19,https://trimindex.com/vehicles/rivian/r1s/2023/21-inch-wheels/
+Rivian,R1S,2023,20 inch All-Terrain,219,46993,274,53.6978,63,13,2023-07-31,https://trimindex.com/vehicles/rivian/r1s/2023/20-inch-all-terrain/
+Rivian,R1S,2023,20 inch All-Terrain Dual Large,220,46994,307,49.2406,68,13,2023-07-31,https://trimindex.com/vehicles/rivian/r1s/2023/20-inch-all-terrain-dual-large/
+Rivian,R1S,2023,20 inch All-Terrain Performance Dual Large,221,46995,307,49.2406,68,13,2023-07-31,https://trimindex.com/vehicles/rivian/r1s/2023/20-inch-all-terrain-performance-dual-large/
+Rivian,R1S,2023,21 inch Dual Large,222,46996,352,43.2259,78,13,2023-07-31,https://trimindex.com/vehicles/rivian/r1s/2023/21-inch-dual-large/
+Rivian,R1S,2023,21 inch Performance Dual Large,223,46997,352,43.2259,78,13,2023-07-31,https://trimindex.com/vehicles/rivian/r1s/2023/21-inch-performance-dual-large/
+Rivian,R1S,2023,22 inch Dual Large,224,46998,341,44.7406,75,13,2023-07-31,https://trimindex.com/vehicles/rivian/r1s/2023/21-inch-dual-large/
+Rivian,R1S,2023,22 inch Performance Dual Large,225,46999,341,44.7406,75,13,2023-07-31,https://trimindex.com/vehicles/rivian/r1s/2023/21-inch-performance-dual-large/
+Rivian,R1S,2024,All-Terrain Dual Large (20in),359,47885,307,49.2406,68,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/all-terrain-dual-large-20in/
+Rivian,R1S,2024,All-Terrain Dual Max (20in),360,47886,355,46.124,73,14.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/all-terrain-dual-max-20in/
+Rivian,R1S,2024,All-Terrain Dual Standard Plus (20in),363,47887,277,51.6452,65,12.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/all-terrain-dual-standard-plus-20in/
+Rivian,R1S,2024,All-Terrain Performance Dual Large (20in),364,47888,307,49.2406,68,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/all-terrain-performance-dual-large-20in/
+Rivian,R1S,2024,All-Terrain Performance Dual Max (20in),365,47889,355,46.124,73,14.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/all-terrain-performance-dual-max-20in/
+Rivian,R1S,2024,All-Terrain Quad Large (20 inch),366,47477,274,53.6978,63,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/all-terrain-quad-large-20-inch/
+Rivian,R1S,2024,AT Performance Dual Standard Plus (20in),367,47890,277,51.6452,65,12.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/at-performance-dual-standard-plus-20in/
+Rivian,R1S,2024,Dual Large (21in),368,47891,352,43.2259,78,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-large-21in/
+Rivian,R1S,2024,Dual Large (22in),369,47892,341,44.7406,75,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-large-21in/
+Rivian,R1S,2024,Dual Max (21in),370,47893,400,40.8697,82,14.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-max-21in/
+Rivian,R1S,2024,Dual Max (22in),371,47894,380,43.3111,78,14.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-max-21in/
+Rivian,R1S,2024,Dual Standard (21in),373,47895,270,45.2041,75,11.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-standard-21in/
+Rivian,R1S,2024,Dual Standard (22in),372,47896,255,48.031,70,11.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-standard-21in/
+Rivian,R1S,2024,Dual Standard Plus (21in),374,47897,315,43.8057,77,12.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-standard-plus-21in/
+Rivian,R1S,2024,Dual Standard Plus (22in),375,47898,300,46.7443,72,12.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-standard-plus-21in/
+Rivian,R1S,2024,Performance Dual Large (21in),376,47899,352,43.2259,78,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/performance-dual-large-21in/
+Rivian,R1S,2024,Performance Dual Large (22in),377,47900,341,44.7406,75,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/performance-dual-large-21in/
+Rivian,R1S,2024,Performance Dual Max (21in),379,47901,400,40.8697,82,14.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/performance-dual-max-21in/
+Rivian,R1S,2024,Performance Dual Max (22in),378,47902,380,43.3111,78,14.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/performance-dual-max-21in/
+Rivian,R1S,2024,Performance Dual Standard (22in),380,47903,300,46.7443,72,12.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/performance-dual-standard-22in/
+Rivian,R1S,2024,Performance Dual Standard Plus (21in),381,47904,315,43.8057,77,12.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/performance-dual-standard-plus-21in/
+Rivian,R1S,2024,Quad Large (20in),382,47905,289,52.3772,64,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/quad-large-21in/
+Rivian,R1S,2024,Quad Large (21in),385,47906,321,47.3963,71,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/quad-large-21in/
+Rivian,R1S,2024,Quad Large (22in),383,47907,303,49.3574,68,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1s/2024/quad-large-21in/
+Rivian,R1S,2025,All-Terrain Dual Large (20in),600,48742,289,44.3622,76,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/all-terrain-dual-large-20in/
+Rivian,R1S,2025,All-Terrain Dual Large Plus (20in),601,48428,292,46.8874,72,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/all-terrain-dual-large-plus-20in/
+Rivian,R1S,2025,All-Terrain Dual Max (20in),602,48429,370,43.2248,78,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/all-terrain-dual-max-20in/
+Rivian,R1S,2025,All-Terrain Performance Dual Large (20in),604,48743,289,44.3622,76,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/all-terrain-performance-dual-large-20in/
+Rivian,R1S,2025,All-Terrain Performance Dual Large Plus (20in),605,48431,292,46.8874,72,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/all-terrain-performance-dual-large-plus-20in/
+Rivian,R1S,2025,All-Terrain Performance Dual Max (20in),603,48430,370,43.2248,78,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/all-terrain-performance-dual-max-20in/
+Rivian,R1S,2025,All-Terrain Tri Max (20in),631,48744,329,49.8346,68,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/all-terrain-tri-max-20in/
+Rivian,R1S,2025,Dual Large (20in),606,48745,300,42.8711,79,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-large-22in/
+Rivian,R1S,2025,Dual Large (22in),607,48746,329,39.4726,85,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-large-22in/
+Rivian,R1S,2025,Dual Large Plus (20in),608,48747,317,43.1237,78,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-large-plus-22in/
+Rivian,R1S,2025,Dual Large Plus (22in),609,48432,330,40.9029,82,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-large-plus-22in/
+Rivian,R1S,2025,Dual Max (20in),610,48433,380,41.9729,80,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-max-22in/
+Rivian,R1S,2025,Dual Max (22in),611,48434,410,39.9385,84,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-max-22in/
+Rivian,R1S,2025,Dual Standard (20in),613,48435,258,42.8683,79,9.5,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-standard-22in/
+Rivian,R1S,2025,Dual Standard (22in),612,48436,270,39.8854,85,9.5,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-standard-22in/
+Rivian,R1S,2025,Performance Dual Large (20in),614,48748,300,42.8711,79,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/performance-dual-large-22in/
+Rivian,R1S,2025,Performance Dual Large (22in),615,48749,329,39.4726,85,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/performance-dual-large-22in/
+Rivian,R1S,2025,Performance Dual Large Plus (20in),616,48750,317,43.1237,78,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/performance-dual-large-plus-22in/
+Rivian,R1S,2025,Performance Dual Large Plus (22in),617,48437,330,40.9029,82,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/performance-dual-large-plus-22in/
+Rivian,R1S,2025,Performance Dual Max (20in),618,48438,380,41.9729,80,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/performance-dual-max-22in/
+Rivian,R1S,2025,Performance Dual Max (22in),619,48439,410,39.9385,84,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/performance-dual-max-22in/
+Rivian,R1S,2025,Tri Max (22in),620,48751,371,44.5717,76,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1s/2025/tri-max-22in/
+Rivian,R1S,2026,All-Terrain Dual Large (20in),898,49734,289,44.3622,76,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/all-terrain-dual-large-20in/
+Rivian,R1S,2026,All-Terrain Dual Large Plus (20in),899,49725,292,46.8874,72,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/all-terrain-dual-large-plus-20in/
+Rivian,R1S,2026,All-Terrain Dual Max (20in),900,49720,370,43.2248,78,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/all-terrain-dual-max-20in/
+Rivian,R1S,2026,All-Terrain Performance Dual Large (20in),902,49737,289,44.3622,76,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/all-terrain-performance-dual-large-20in/
+Rivian,R1S,2026,All-Terrain Performance Dual Large Plus (20in),903,49727,292,46.8874,72,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/all-terrain-performance-dual-large-plus-20in/
+Rivian,R1S,2026,All-Terrain Performance Dual Max (20in),901,49723,370,43.2248,78,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/all-terrain-performance-dual-max-20in/
+Rivian,R1S,2026,All-Terrain Tri Max (20in),904,49731,329,49.8346,68,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/all-terrain-tri-max-20in/
+Rivian,R1S,2026,Dual Large (20in),905,49733,300,42.8711,79,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/dual-large-22in/
+Rivian,R1S,2026,Dual Large (22in),906,49732,329,39.4726,85,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/dual-large-22in/
+Rivian,R1S,2026,Dual Large Plus (20in),907,49728,317,43.1237,78,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/dual-large-plus-22in/
+Rivian,R1S,2026,Dual Large Plus (22in),908,49724,330,40.9029,82,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/dual-large-plus-22in/
+Rivian,R1S,2026,Dual Max (20in),909,49718,380,41.9729,80,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/dual-max-22in/
+Rivian,R1S,2026,Dual Max (22in),910,49719,410,39.9385,84,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/dual-max-22in/
+Rivian,R1S,2026,Dual Standard (20in),911,49717,258,42.8683,79,9.5,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/dual-standard-22in/
+Rivian,R1S,2026,Dual Standard (22in),912,49716,270,39.8854,85,9.5,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/dual-standard-22in/
+Rivian,R1S,2026,Performance Dual Large (20in),913,49736,300,42.8711,79,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/performance-dual-large-22in/
+Rivian,R1S,2026,Performance Dual Large (22in),914,49735,329,39.4726,85,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/performance-dual-large-22in/
+Rivian,R1S,2026,Performance Dual Large Plus (20in),915,49729,317,43.1237,78,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/performance-dual-large-plus-22in/
+Rivian,R1S,2026,Performance Dual Large Plus (22in),916,49726,330,40.9029,82,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/performance-dual-large-plus-22in/
+Rivian,R1S,2026,Performance Dual Max (20in),918,49721,380,41.9729,80,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/performance-dual-max-22in/
+Rivian,R1S,2026,Performance Dual Max (22in),917,49722,410,39.9385,84,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/performance-dual-max-22in/
+Rivian,R1S,2026,Quad Max (20in AT),919,49739,325,50.1027,67,14,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/quad-max-20in-at/
+Rivian,R1S,2026,Quad Max (22in UHP),920,49738,338,47.3466,71,14,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/quad-max-22in/
+Rivian,R1S,2026,Quad Max (22in),921,49740,374,44.3718,76,14,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/quad-max-22in/
+Rivian,R1S,2026,Tri Max (22in),922,49730,371,44.5717,76,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1s/2026/tri-max-22in/
+Rivian,R1T,2022,R1T,131,44462,314,48.0759,70,13,2023-04-27,https://trimindex.com/vehicles/rivian/r1t/2022/r1t/
+Rivian,R1T,2023,(20 inch wheels),226,46312,289,52.3772,64,13,2023-10-19,https://trimindex.com/vehicles/rivian/r1t/2023/21-inch-wheels/
+Rivian,R1T,2023,(21 inch wheels),227,46313,328,46.1441,73,13,2023-10-19,https://trimindex.com/vehicles/rivian/r1t/2023/21-inch-wheels/
+Rivian,R1T,2023,(22 inch wheels),228,46314,303,49.3574,68,13,2023-10-19,https://trimindex.com/vehicles/rivian/r1t/2023/21-inch-wheels/
+Rivian,R1T,2023,21 inch Dual Large,229,47000,352,43.2259,78,13,2023-07-31,https://trimindex.com/vehicles/rivian/r1t/2023/21-inch-dual-large/
+Rivian,R1T,2023,21 inch Performance Dual Large,230,47001,352,43.2259,78,13,2023-07-31,https://trimindex.com/vehicles/rivian/r1t/2023/21-inch-performance-dual-large/
+Rivian,R1T,2023,22 inch Dual Large,231,47002,341,44.478,76,13,2023-07-31,https://trimindex.com/vehicles/rivian/r1t/2023/21-inch-dual-large/
+Rivian,R1T,2023,22 inch Performance Dual Large,232,47003,341,44.478,76,13,2023-07-31,https://trimindex.com/vehicles/rivian/r1t/2023/21-inch-performance-dual-large/
+Rivian,R1T,2024,All-Terrain Dual Large (20in),384,47861,307,49.2406,68,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/all-terrain-dual-large-20in/
+Rivian,R1T,2024,All-Terrain Dual Max (20in),386,47862,355,46.124,73,14.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/all-terrain-dual-max-20in/
+Rivian,R1T,2024,All-Terrain Dual Standard Plus (20in),387,47863,277,51.6452,65,12.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/all-terrain-dual-standard-plus-20in/
+Rivian,R1T,2024,All-Terrain Performance Dual Large (20in),388,47864,307,49.2406,68,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/all-terrain-performance-dual-large-20in/
+Rivian,R1T,2024,All-Terrain Performance Dual Max (20in),389,47865,355,46.124,73,14.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/all-terrain-performance-dual-max-20in/
+Rivian,R1T,2024,All-Terrain Quad Large (20in),391,47866,274,53.6978,63,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/all-terrain-quad-large-20in/
+Rivian,R1T,2024,AT Performance Dual Standard Plus (20in),390,47867,277,51.6452,65,12.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/at-performance-dual-standard-plus-20in/
+Rivian,R1T,2024,Dual Large (21in),392,47868,352,43.2259,78,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-large-21in/
+Rivian,R1T,2024,Dual Large (22in),394,47869,341,44.478,76,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-large-21in/
+Rivian,R1T,2024,Dual Max (21in),393,47870,410,39.9444,84,14.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-max-21in/
+Rivian,R1T,2024,Dual Max (22in),395,47871,380,43.3111,78,14.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-max-21in/
+Rivian,R1T,2024,Dual Standard (21in),396,47872,270,45.2041,75,11.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-standard-21in/
+Rivian,R1T,2024,Dual Standard (22in),398,47873,255,48.031,70,11.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-standard-21in/
+Rivian,R1T,2024,Dual Standard Plus (21in),399,47874,315,43.8057,77,12.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-standard-plus-21in/
+Rivian,R1T,2024,Dual Standard Plus (22in),397,47875,300,46.7443,72,12.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-standard-plus-21in/
+Rivian,R1T,2024,Performance Dual Large (21in),400,47876,352,43.2259,78,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/performance-dual-large-21in/
+Rivian,R1T,2024,Performance Dual Large (22in),401,47877,341,44.478,76,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/performance-dual-large-21in/
+Rivian,R1T,2024,Performance Dual Max (21in),402,47878,410,39.9444,84,14.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/performance-dual-max-21in/
+Rivian,R1T,2024,Performance Dual Max (22in),403,47879,380,43.3111,78,14.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/performance-dual-max-21in/
+Rivian,R1T,2024,Performance Dual Standard Plus (21in),405,47880,315,43.8057,77,12.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/performance-dual-standard-plus-21in/
+Rivian,R1T,2024,Performance Dual Standard Plus (22in),404,47881,300,46.7443,72,12.5,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/performance-dual-standard-plus-21in/
+Rivian,R1T,2024,Quad Large (20in),406,47882,289,52.3772,64,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/quad-large-21in/
+Rivian,R1T,2024,Quad Large (21in),407,47883,328,46.1441,73,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/quad-large-21in/
+Rivian,R1T,2024,Quad Large (22in),408,47884,303,49.3574,68,13,2024-08-25,https://trimindex.com/vehicles/rivian/r1t/2024/quad-large-21in/
+Rivian,R1T,2025,All-Terrain Dual Large (20in),621,48752,289,44.3622,76,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/all-terrain-dual-large-20in/
+Rivian,R1T,2025,All-Terrain Dual Large Plus (20in),622,48416,292,46.8874,72,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/all-terrain-dual-large-plus-20in/
+Rivian,R1T,2025,All-Terrain Dual Max (20in),623,48417,370,43.2248,78,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/all-terrain-dual-max-20in/
+Rivian,R1T,2025,All-Terrain Performance Dual Large (20in),625,48753,289,44.3622,76,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/all-terrain-performance-dual-large-20in/
+Rivian,R1T,2025,All-Terrain Performance Dual Large Plus (20in),624,48418,292,46.8874,72,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/all-terrain-performance-dual-large-plus-20in/
+Rivian,R1T,2025,All-Terrain Performance Dual Max (20in),626,48419,370,43.2248,78,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/all-terrain-performance-dual-max-20in/
+Rivian,R1T,2025,All-Terrain Tri Max (20in),627,48754,329,49.8346,68,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/all-terrain-tri-max-20in/
+Rivian,R1T,2025,Dual Large (20in),628,48755,300,42.8711,79,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-large-22in/
+Rivian,R1T,2025,Dual Large (22in),629,48756,329,39.4726,85,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-large-22in/
+Rivian,R1T,2025,Dual Large Plus (20in),630,48757,317,43.1237,78,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-large-plus-22in/
+Rivian,R1T,2025,Dual Large Plus (22in),633,48420,330,40.9029,82,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-large-plus-22in/
+Rivian,R1T,2025,Dual Max (20in),635,48421,380,41.9729,80,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-max-22in/
+Rivian,R1T,2025,Dual Max (22in),634,48422,420,38.8406,87,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-max-22in/
+Rivian,R1T,2025,Dual Standard (20in),632,48423,258,42.8683,79,9.5,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-standard-22in/
+Rivian,R1T,2025,Dual Standard (22in),636,48424,270,39.8854,85,9.5,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-standard-22in/
+Rivian,R1T,2025,Performance Dual Large (20in),637,48758,300,42.8711,79,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/performance-dual-large-22in/
+Rivian,R1T,2025,Performance Dual Large (22in),640,48759,329,39.4726,85,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/performance-dual-large-22in/
+Rivian,R1T,2025,Performance Dual Large Plus (20in),639,48760,317,43.1237,78,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/performance-dual-large-plus-22in/
+Rivian,R1T,2025,Performance Dual Large Plus (22in),638,48425,330,40.9029,82,12,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/performance-dual-large-plus-22in/
+Rivian,R1T,2025,Performance Dual Max (20in),641,48426,380,41.9729,80,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/performance-dual-max-22in/
+Rivian,R1T,2025,Performance Dual Max (22in),642,48427,420,38.8406,87,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/performance-dual-max-22in/
+Rivian,R1T,2025,Tri Max (22in),643,48761,371,44.5717,76,15,2025-06-25,https://trimindex.com/vehicles/rivian/r1t/2025/tri-max-22in/
+Rivian,R1T,2026,All-Terrain Dual Large (20in),923,49709,289,44.3622,76,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/all-terrain-dual-large-20in/
+Rivian,R1T,2026,All-Terrain Dual Large Plus (20in),924,49700,292,46.8874,72,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/all-terrain-dual-large-plus-20in/
+Rivian,R1T,2026,All-Terrain Dual Max (20in),926,49695,370,43.2248,78,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/all-terrain-dual-max-20in/
+Rivian,R1T,2026,All-Terrain Performance Dual Large (20in),925,49712,289,44.3622,76,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/all-terrain-performance-dual-large-20in/
+Rivian,R1T,2026,All-Terrain Performance Dual Large Plus (20in),927,49702,292,46.8874,72,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/all-terrain-performance-dual-large-plus-20in/
+Rivian,R1T,2026,All-Terrain Performance Dual Max (20in),928,49698,370,43.2248,78,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/all-terrain-performance-dual-max-20in/
+Rivian,R1T,2026,All-Terrain Tri Max (20in),929,49706,329,49.8346,68,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/all-terrain-tri-max-20in/
+Rivian,R1T,2026,Dual Large (20in),930,49708,300,42.8711,79,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/dual-large-22in/
+Rivian,R1T,2026,Dual Large (22in),931,49707,329,39.4726,85,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/dual-large-22in/
+Rivian,R1T,2026,Dual Large Plus (20in),933,49703,317,43.1237,78,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/dual-large-plus-22in/
+Rivian,R1T,2026,Dual Large Plus (22in),932,49699,330,40.9029,82,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/dual-large-plus-22in/
+Rivian,R1T,2026,Dual Max (20in),934,49693,380,41.9729,80,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/dual-max-22in/
+Rivian,R1T,2026,Dual Max (22in),935,49694,420,38.8406,87,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/dual-max-22in/
+Rivian,R1T,2026,Dual Standard (20in),936,49692,258,42.8683,79,9.5,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/dual-standard-22in/
+Rivian,R1T,2026,Dual Standard (22in),937,49691,270,39.8854,85,9.5,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/dual-standard-22in/
+Rivian,R1T,2026,Performance Dual Large (20in),939,49711,300,42.8711,79,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/performance-dual-large-22in/
+Rivian,R1T,2026,Performance Dual Large (22in),938,49710,329,39.4726,85,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/performance-dual-large-22in/
+Rivian,R1T,2026,Performance Dual Large Plus (20in),940,49704,317,43.1237,78,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/performance-dual-large-plus-22in/
+Rivian,R1T,2026,Performance Dual Large Plus (22in),941,49701,330,40.9029,82,12,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/performance-dual-large-plus-22in/
+Rivian,R1T,2026,Performance Dual Max (20in),943,49696,380,41.9729,80,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/performance-dual-max-22in/
+Rivian,R1T,2026,Performance Dual Max (22in),942,49697,420,38.8406,87,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/performance-dual-max-22in/
+Rivian,R1T,2026,Quad Max (20in AT),944,49714,325,50.1027,67,14,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/quad-max-20in-at/
+Rivian,R1T,2026,Quad Max (22in UHP),945,49713,338,47.3466,71,14,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/quad-max-22in/
+Rivian,R1T,2026,Quad Max (22in),946,49715,374,44.3718,76,14,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/quad-max-22in/
+Rivian,R1T,2026,Tri Max (22in),947,49705,371,44.5717,76,15,2026-03-18,https://trimindex.com/vehicles/rivian/r1t/2026/tri-max-22in/
+Subaru,Solterra,2023,AWD,342,46030,228,30.9339,104,11,2022-10-26,https://trimindex.com/vehicles/subaru/solterra/2023/awd/
+Subaru,Solterra,2023,Limited/Touring AWD,344,46031,222,32.1274,102,11,2022-10-26,https://trimindex.com/vehicles/subaru/solterra/2023/limited-touring-awd/
+Subaru,Solterra,2024,AWD,580,47482,227,32,104,11,2024-08-25,https://trimindex.com/vehicles/subaru/solterra/2024/awd/
+Subaru,Solterra,2024,Limited/Touring AWD,581,47483,222,33,102,11,2024-08-25,https://trimindex.com/vehicles/subaru/solterra/2024/limited-touring-awd/
+Subaru,Solterra,2025,AWD,877,48762,227,32,104,11,2025-05-07,https://trimindex.com/vehicles/subaru/solterra/2025/awd/
+Subaru,Solterra,2025,Limited/Touring AWD,878,48763,222,33,102,11,2025-05-07,https://trimindex.com/vehicles/subaru/solterra/2025/limited-touring-awd/
+Subaru,Solterra,2026,20 AWD,1155,49981,278,28.9223,117,8,2025-10-28,https://trimindex.com/vehicles/subaru/solterra/2026/20-awd/
+Subaru,Solterra,2026,AWD,1154,49982,288,27.9567,120,8,2025-10-28,https://trimindex.com/vehicles/subaru/solterra/2026/awd/
+Subaru,Trailseeker,2026,20 inch AWD,1156,50299,274,30,114,8,2026-03-18,https://trimindex.com/vehicles/subaru/trailseeker/2026/awd/
+Subaru,Trailseeker,2026,AWD,1157,50300,281,29,117,8,2026-03-18,https://trimindex.com/vehicles/subaru/trailseeker/2026/awd/
+Subaru,Uncharted,2026,20 inch AWD,1159,50302,273,29.5015,112,8,2026-03-18,https://trimindex.com/vehicles/subaru/uncharted/2026/awd/
+Subaru,Uncharted,2026,AWD,1160,50303,287,29,117,8,2026-03-18,https://trimindex.com/vehicles/subaru/uncharted/2026/awd/
+Subaru,Uncharted,2026,Uncharted,1158,50301,308,25.6644,129,8,2026-03-18,https://trimindex.com/vehicles/subaru/uncharted/2026/uncharted/
+Tesla,Cybertruck,2025,AWD,584,49123,325,42.9059,79,11.7,2025-06-11,https://trimindex.com/vehicles/tesla/cybertruck/2025/awd/
+Tesla,Cybertruck,2025,Long Range,585,49152,335,40.8735,82,12,2025-08-21,https://trimindex.com/vehicles/tesla/cybertruck/2025/long-range/
+Tesla,Cybertruck,2025,Long Range (20in Cyber wheels),586,49153,335,43.3555,78,12,2025-08-21,https://trimindex.com/vehicles/tesla/cybertruck/2025/long-range/
+Tesla,Cybertruck,2026,AWD,879,50039,325,42.9059,79,11.7,2026-02-18,https://trimindex.com/vehicles/tesla/cybertruck/2026/awd/
+Tesla,Cybertruck,2026,Long Range (20in Cyber wheels),881,50249,335,43.3555,78,12,2026-02-18,https://trimindex.com/vehicles/tesla/cybertruck/2026/long-range-20in-cyber-wheels/
+Tesla,Model 3,2020,Long Range,2,42274,330,25.8779,130,10,2022-02-02,https://trimindex.com/vehicles/tesla/model-3/2020/long-range/
+Tesla,Model 3,2020,Long Range AWD,3,42275,322,27.9607,121,10,2022-02-02,https://trimindex.com/vehicles/tesla/model-3/2020/long-range-awd/
+Tesla,Model 3,2020,Long Range Performance AWD (18in),4,42279,322,28,121,10,2022-02-02,https://trimindex.com/vehicles/tesla/model-3/2020/long-range-performance-awd-18in/
+Tesla,Model 3,2020,Long Range Performance AWD (19in),5,42280,304,29.1267,116,10,2022-02-02,https://trimindex.com/vehicles/tesla/model-3/2020/long-range-performance-awd-18in/
+Tesla,Model 3,2020,Long Range Performance AWD (20in),6,42281,299,29.8797,113,10,2022-02-02,https://trimindex.com/vehicles/tesla/model-3/2020/long-range-performance-awd-18in/
+Tesla,Model 3,2020,Mid Range,7,42276,264,27.4857,123,10,2022-02-02,https://trimindex.com/vehicles/tesla/model-3/2020/mid-range/
+Tesla,Model 3,2020,Standard Range,8,42277,220,25.6917,131,8.5,2022-02-02,https://trimindex.com/vehicles/tesla/model-3/2020/standard-range/
+Tesla,Model 3,2020,Standard Range Plus,9,42278,250,23.979,141,8.5,2022-02-02,https://trimindex.com/vehicles/tesla/model-3/2020/standard-range-plus/
+Tesla,Model 3,2021,Long Range AWD,67,43401,353,25.109,134,11.2,2023-10-19,https://trimindex.com/vehicles/tesla/model-3/2021/long-range-awd/
+Tesla,Model 3,2021,Performance AWD,69,43402,315,29.9572,113,11.6,2023-10-19,https://trimindex.com/vehicles/tesla/model-3/2021/performance-awd/
+Tesla,Model 3,2021,Standard Range Plus RWD,68,43821,263,23.7441,142,7.8,2023-10-19,https://trimindex.com/vehicles/tesla/model-3/2021/standard-range-plus-rwd/
+Tesla,Model 3,2022,Long Range AWD,118,45011,358,25.8238,131,11.5,2023-10-19,https://trimindex.com/vehicles/tesla/model-3/2022/long-range-awd/
+Tesla,Model 3,2022,Performance AWD,117,45012,315,29.9572,113,10,2023-10-19,https://trimindex.com/vehicles/tesla/model-3/2022/performance-awd/
+Tesla,Model 3,2022,RWD,119,45013,272,25.4929,132,10.4,2023-10-19,https://trimindex.com/vehicles/tesla/model-3/2022/rwd/
+Tesla,Model 3,2023,Long Range AWD,207,46204,358,25.8238,131,11.5,2023-10-19,https://trimindex.com/vehicles/tesla/model-3/2023/long-range-awd/
+Tesla,Model 3,2023,Performance AWD,206,46205,315,29.9572,113,10,2023-10-19,https://trimindex.com/vehicles/tesla/model-3/2023/performance-awd/
+Tesla,Model 3,2023,RWD,210,46206,272,25.4929,132,10.4,2023-10-19,https://trimindex.com/vehicles/tesla/model-3/2023/rwd/
+Tesla,Model 3,2024,Long Range AWD,343,47908,342,25.8361,130,9.4,2024-08-25,https://trimindex.com/vehicles/tesla/model-3/2024/long-range-awd/
+Tesla,Model 3,2024,Long Range AWD-E,346,48473,341,26.3757,128,10,2024-08-25,https://trimindex.com/vehicles/tesla/model-3/2024/long-range-awd-e/
+Tesla,Model 3,2024,Long Range RWD,347,48795,363,24.6398,137,10.5,2025-09-25,https://trimindex.com/vehicles/tesla/model-3/2024/long-range-rwd/
+Tesla,Model 3,2024,Performance AWD,358,48796,303,30.1017,112,10,2025-09-25,https://trimindex.com/vehicles/tesla/model-3/2024/performance-awd/
+Tesla,Model 3,2024,RWD,361,47909,272,25.4472,132,10.5,2024-08-25,https://trimindex.com/vehicles/tesla/model-3/2024/rwd/
+Tesla,Model 3,2025,Long Range AWD,587,48764,346,26.3757,128,11.7,2025-06-25,https://trimindex.com/vehicles/tesla/model-3/2025/long-range-awd/
+Tesla,Model 3,2025,Long Range RWD,588,48765,363,24.6398,137,11.7,2025-06-25,https://trimindex.com/vehicles/tesla/model-3/2025/long-range-rwd/
+Tesla,Model 3,2025,Long Range RWD-I (19in wheels),589,49154,346,25.6484,131,9.5,2025-08-21,https://trimindex.com/vehicles/tesla/model-3/2025/long-range-rwd-i-19in-wheels/
+Tesla,Model 3,2025,Performance AWD,591,48996,298,30.9191,109,12,2025-06-25,https://trimindex.com/vehicles/tesla/model-3/2025/performance-awd/
+Tesla,Model 3,2026,Performance,880,50036,309,29.585,114,12,2026-02-18,https://trimindex.com/vehicles/tesla/model-3/2026/performance/
+Tesla,Model 3,2026,Performance AWD,882,50250,314,30.2452,111,12,2026-02-18,https://trimindex.com/vehicles/tesla/model-3/2026/performance-awd/
+Tesla,Model 3,2026,Premium AWD,883,50037,346,26.3757,128,11.7,2026-02-18,https://trimindex.com/vehicles/tesla/model-3/2026/premium-awd/
+Tesla,Model 3,2026,Premium RWD,885,50038,363,24.6398,137,11.7,2026-02-18,https://trimindex.com/vehicles/tesla/model-3/2026/premium-rwd/
+Tesla,Model 3,2026,Standard RWD,886,50251,321,24.3033,139,12.1,2026-02-18,https://trimindex.com/vehicles/tesla/model-3/2026/standard-rwd/
+Tesla,Model S,2020,Long Range,10,42282,373,30.2726,111,12,2022-02-02,https://trimindex.com/vehicles/tesla/model-s/2020/long-range/
+Tesla,Model S,2020,Long Range Plus,11,42755,402,28.9,117,15.3,2022-02-02,https://trimindex.com/vehicles/tesla/model-s/2020/long-range-plus/
+Tesla,Model S,2020,Performance (19in Wheels),12,42283,348,32.4322,104,12,2022-02-02,https://trimindex.com/vehicles/tesla/model-s/2020/performance-19in-wheels/
+Tesla,Model S,2020,Performance (21in Wheels),13,42284,326,34.731,97,12,2022-02-02,https://trimindex.com/vehicles/tesla/model-s/2020/performance-19in-wheels/
+Tesla,Model S,2020,Standard Range,14,42285,287,30.8184,109,9.2,2022-02-02,https://trimindex.com/vehicles/tesla/model-s/2020/standard-range/
+Tesla,Model S,2021,Long Range,70,44051,405,28.1799,120,15,2023-10-19,https://trimindex.com/vehicles/tesla/model-s/2021/long-range/
+Tesla,Model S,2021,Performance (19in Wheels),71,43516,387,30.569,110,14.7,2023-10-19,https://trimindex.com/vehicles/tesla/model-s/2021/performance-19in-wheels/
+Tesla,Model S,2021,Performance (21in Wheels),72,43517,334,35.2475,96,14.7,2023-10-19,https://trimindex.com/vehicles/tesla/model-s/2021/performance-19in-wheels/
+Tesla,Model S,2021,Plaid (21inch wheels),73,44069,348,33.4451,101,15,2023-10-19,https://trimindex.com/vehicles/tesla/model-s/2021/plaid-21inch-wheels/
+Tesla,Model S,2022,Model S,120,45014,405,28.1799,120,15,2022-01-04,https://trimindex.com/vehicles/tesla/model-s/2022/model-s/
+Tesla,Model S,2022,Plaid (19 inch wheels),121,45015,396,29.1522,116,15,2022-10-26,https://trimindex.com/vehicles/tesla/model-s/2022/plaid-19-inch-wheels/
+Tesla,Model S,2022,Plaid (21 inch wheels),122,45016,348,33.4451,101,15,2022-10-26,https://trimindex.com/vehicles/tesla/model-s/2022/plaid-19-inch-wheels/
+Tesla,Model S,2023,Model S,208,46207,405,28.1799,120,15,2022-11-30,https://trimindex.com/vehicles/tesla/model-s/2023/model-s/
+Tesla,Model S,2024,Model S,362,47910,402,27.7036,122,15,2024-08-25,https://trimindex.com/vehicles/tesla/model-s/2024/model-s/
+Tesla,Model S,2024,Plaid (19in wheels),348,47911,359,31.4651,107,15,2024-08-25,https://trimindex.com/vehicles/tesla/model-s/2024/plaid-19in-wheels/
+Tesla,Model S,2024,Plaid (21in wheels),349,47912,320,35.2387,96,15,2024-08-25,https://trimindex.com/vehicles/tesla/model-s/2024/plaid-19in-wheels/
+Tesla,Model S,2025,Model S,592,49124,410,27.1309,124,9.7,2025-06-11,https://trimindex.com/vehicles/tesla/model-s/2025/model-s/
+Tesla,Model S,2025,Plaid (19in wheels),590,48766,348,32.4868,104,14,2025-06-25,https://trimindex.com/vehicles/tesla/model-s/2025/plaid-19in-wheels/
+Tesla,Model S,2025,Plaid (21in wheels),593,48767,312,36.1407,93,14,2025-06-25,https://trimindex.com/vehicles/tesla/model-s/2025/plaid-19in-wheels/
+Tesla,Model S,2026,Model S,887,49741,410,27.1309,124,9.7,2026-02-18,https://trimindex.com/vehicles/tesla/model-s/2026/model-s/
+Tesla,Model S,2026,Plaid,888,49742,368,30.587,110,12,2026-02-18,https://trimindex.com/vehicles/tesla/model-s/2026/plaid/
+Tesla,Model S,2026,Plaid (21in wheels),889,50252,309,36.2115,93,12,2026-02-18,https://trimindex.com/vehicles/tesla/model-s/2026/plaid/
+Tesla,Model X,2020,Long Range,15,42286,328,35.0319,96,12,2022-02-02,https://trimindex.com/vehicles/tesla/model-x/2020/long-range/
+Tesla,Model X,2020,Long Range Plus,16,43413,351,32.1566,105,12,2023-06-23,https://trimindex.com/vehicles/tesla/model-x/2020/long-range-plus/
+Tesla,Model X,2020,Performance (20in Wheels),17,42287,305,37.569,90,12,2022-02-02,https://trimindex.com/vehicles/tesla/model-x/2020/performance-20in-wheels/
+Tesla,Model X,2020,Performance (22in Wheels),18,42288,272,42.8103,79,12,2022-02-02,https://trimindex.com/vehicles/tesla/model-x/2020/performance-20in-wheels/
+Tesla,Model X,2020,Standard Range,19,42289,258,33.2624,101,9.2,2022-02-02,https://trimindex.com/vehicles/tesla/model-x/2020/standard-range/
+Tesla,Model X,2021,Long Range Plus,74,43403,371,32.0033,105,15,2023-10-19,https://trimindex.com/vehicles/tesla/model-x/2021/long-range-plus/
+Tesla,Model X,2021,Performance (20in Wheels),75,43404,341,34.5954,97,15,2023-10-19,https://trimindex.com/vehicles/tesla/model-x/2021/performance-20in-wheels/
+Tesla,Model X,2021,Performance (22in Wheels),76,43405,300,39.2815,86,15,2023-10-19,https://trimindex.com/vehicles/tesla/model-x/2021/performance-20in-wheels/
+Tesla,Model X,2022,Model X,124,45020,348,33.0836,102,14,2022-01-04,https://trimindex.com/vehicles/tesla/model-x/2022/model-x/
+Tesla,Model X,2022,Plaid (20 inch wheels),123,45021,333,34.3629,98,14,2022-10-26,https://trimindex.com/vehicles/tesla/model-x/2022/plaid-20-inch-wheels/
+Tesla,Model X,2022,Plaid (22 inch wheels),125,45022,311,36.916,91,14,2022-10-26,https://trimindex.com/vehicles/tesla/model-x/2022/plaid-20-inch-wheels/
+Tesla,Model X,2023,Model X,209,46208,348,33.0836,102,14,2022-11-30,https://trimindex.com/vehicles/tesla/model-x/2023/model-x/
+Tesla,Model X,2023,Plaid (20 inch wheels),211,46209,333,34.3629,98,14,2022-11-30,https://trimindex.com/vehicles/tesla/model-x/2023/plaid-20-inch-wheels/
+Tesla,Model X,2023,Plaid (22 inch wheels),212,46210,311,36.916,91,14,2022-11-30,https://trimindex.com/vehicles/tesla/model-x/2023/plaid-20-inch-wheels/
+Tesla,Model X,2024,Model X,350,47915,335,33.6127,100,14,2024-08-25,https://trimindex.com/vehicles/tesla/model-x/2024/model-x/
+Tesla,Model X,2024,Plaid (20in wheels),351,47916,326,34.5286,98,14,2024-08-25,https://trimindex.com/vehicles/tesla/model-x/2024/plaid-20in-wheels/
+Tesla,Model X,2024,Plaid (22in wheels),352,47917,300,37.2621,90,14,2024-08-25,https://trimindex.com/vehicles/tesla/model-x/2024/plaid-20in-wheels/
+Tesla,Model X,2025,Model X,595,49125,329,34.2466,98,14,2025-06-11,https://trimindex.com/vehicles/tesla/model-x/2025/model-x/
+Tesla,Model X,2025,Plaid (20in wheels),594,48768,314,35.8667,94,14,2025-06-25,https://trimindex.com/vehicles/tesla/model-x/2025/plaid-20in-wheels/
+Tesla,Model X,2025,Plaid (22in wheels),597,48769,294,38.1191,88,14,2025-06-25,https://trimindex.com/vehicles/tesla/model-x/2025/plaid-20in-wheels/
+Tesla,Model X,2026,Model X,890,49745,352,32.2022,105,14,2026-02-18,https://trimindex.com/vehicles/tesla/model-x/2026/model-x/
+Tesla,Model X,2026,Plaid,891,49746,335,33.6949,100,12,2026-02-18,https://trimindex.com/vehicles/tesla/model-x/2026/plaid/
+Tesla,Model Y,2020,Long Range AWD,20,42916,316,27.8558,121,10,2023-10-19,https://trimindex.com/vehicles/tesla/model-y/2020/long-range-awd/
+Tesla,Model Y,2020,Performance AWD,21,42474,315,27.9706,121,10,2023-10-19,https://trimindex.com/vehicles/tesla/model-y/2020/performance-awd/
+Tesla,Model Y,2020,Performance AWD (21in Wheels),22,42816,291,30.3534,111,10,2023-10-19,https://trimindex.com/vehicles/tesla/model-y/2020/performance-awd/
+Tesla,Model Y,2021,Long Range AWD,77,43406,326,27.0455,125,10,2023-10-19,https://trimindex.com/vehicles/tesla/model-y/2021/long-range-awd/
+Tesla,Model Y,2021,Performance AWD,78,43407,303,30.4938,111,11.8,2023-10-19,https://trimindex.com/vehicles/tesla/model-y/2021/performance-awd/
+Tesla,Model Y,2021,Standard Range RWD,79,43880,244,26.0277,129,8,2023-10-19,https://trimindex.com/vehicles/tesla/model-y/2021/standard-range-rwd/
+Tesla,Model Y,2022,AWD,126,45196,279,27.5117,123,9.4,2023-10-19,https://trimindex.com/vehicles/tesla/model-y/2022/awd/
+Tesla,Model Y,2022,Long Range AWD,127,45018,330,27.6273,122,11.5,2023-10-19,https://trimindex.com/vehicles/tesla/model-y/2022/long-range-awd/
+Tesla,Model Y,2022,Performance AWD,128,45019,303,30.4938,111,11.8,2023-10-19,https://trimindex.com/vehicles/tesla/model-y/2022/performance-awd/
+Tesla,Model Y,2022,RWD,129,45017,244,26.0277,129,8,2023-10-19,https://trimindex.com/vehicles/tesla/model-y/2022/rwd/
+Tesla,Model Y,2023,AWD,213,46211,279,27.5117,123,9.4,2023-10-19,https://trimindex.com/vehicles/tesla/model-y/2023/awd/
+Tesla,Model Y,2023,Long Range AWD,214,46212,330,27.6273,122,11.5,2023-10-19,https://trimindex.com/vehicles/tesla/model-y/2023/long-range-awd/
+Tesla,Model Y,2023,Performance AWD,215,46213,303,30.4938,111,11.8,2023-10-19,https://trimindex.com/vehicles/tesla/model-y/2023/performance-awd/
+Tesla,Model Y,2024,Long Range AWD,353,47913,310,28.6981,117,9,2024-08-25,https://trimindex.com/vehicles/tesla/model-y/2024/long-range-awd/
+Tesla,Model Y,2024,Long Range AWD-I,354,48474,308,28.6357,118,9,2024-08-25,https://trimindex.com/vehicles/tesla/model-y/2024/long-range-awd-i/
+Tesla,Model Y,2024,Long Range RWD,355,48475,320,28.0611,120,11,2024-08-25,https://trimindex.com/vehicles/tesla/model-y/2024/long-range-rwd/
+Tesla,Model Y,2024,Performance AWD,356,47914,279,32.2142,105,9.8,2024-08-25,https://trimindex.com/vehicles/tesla/model-y/2024/performance-awd/
+Tesla,Model Y,2024,RWD,357,48476,260,28.0056,120,9,2024-08-25,https://trimindex.com/vehicles/tesla/model-y/2024/rwd/
+Tesla,Model Y,2025,Long Range AWD,596,48770,311,28.7946,117,12,2025-06-25,https://trimindex.com/vehicles/tesla/model-y/2025/long-range-awd/
+Tesla,Model Y,2025,Long Range RWD,598,48771,337,26.8631,125,12,2025-06-25,https://trimindex.com/vehicles/tesla/model-y/2025/long-range-rwd/
+Tesla,Model Y,2025,Performance AWD,599,48772,277,32.4121,104,11.8,2025-06-25,https://trimindex.com/vehicles/tesla/model-y/2025/performance-awd/
+Tesla,Model Y,2026,Long Range AWD,892,49744,327,27.4959,123,8,2026-02-18,https://trimindex.com/vehicles/tesla/model-y/2026/long-range-awd/
+Tesla,Model Y,2026,Long Range RWD,893,49743,357,25.2252,134,10,2026-02-18,https://trimindex.com/vehicles/tesla/model-y/2026/long-range-rwd/
+Tesla,Model Y,2026,Performance AWD,894,50253,306,31.977,105,12.2,2026-02-18,https://trimindex.com/vehicles/tesla/model-y/2026/performance-awd/
+Tesla,Model Y,2026,Standard AWD,896,50304,294,26.499,127,8,2026-03-18,https://trimindex.com/vehicles/tesla/model-y/2026/standard-awd/
+Tesla,Model Y,2026,Standard RWD (18in Wheels),897,50040,321,24.3451,138,10,2026-02-18,https://trimindex.com/vehicles/tesla/model-y/2026/standard-rwd-18in-wheels/
+Tesla,Model Y,2026,Standard RWD (19in Wheels),895,50041,303,25.6907,131,10,2026-03-18,https://trimindex.com/vehicles/tesla/model-y/2026/standard-rwd-18in-wheels/
+Toyota,bZ,2026,(energy capacity 191 Ah),1119,50042,314,25.5044,131,8,2025-10-28,https://trimindex.com/vehicles/toyota/bz/2026/energy-capacity-191-ah/
+Toyota,bZ,2026,(energy capacity 200 Ah),1120,49983,236,25.8352,130,6,2025-10-03,https://trimindex.com/vehicles/toyota/bz/2026/energy-capacity-200-ah/
+Toyota,bZ,2026,AWD,1121,49985,288,27.9956,120,8,2025-10-03,https://trimindex.com/vehicles/toyota/bz/2026/awd/
+Toyota,bZ,2026,AWD Limited,1122,49986,278,28.9223,117,8,2025-10-03,https://trimindex.com/vehicles/toyota/bz/2026/awd-limited/
+Toyota,bZ,2026,Limited (energy capacity 191 Ah),1123,50043,299,26.8632,125,8,2025-10-28,https://trimindex.com/vehicles/toyota/bz/2026/limited-energy-capacity-191-ah/
+Toyota,bZ,2026,Limited (energy capacity 200 Ah),1124,49984,296,27.488,123,8,2025-10-03,https://trimindex.com/vehicles/toyota/bz/2026/limited-energy-capacity-200-ah/
+Toyota,bZ,2026,Woodland AWD 235/60R18,1125,50305,281,29,117,8,2026-03-18,https://trimindex.com/vehicles/toyota/bz/2026/woodland-awd-235-60r18/
+Toyota,bZ,2026,Woodland AWD 235/65R18,1126,50306,260,30.5844,109,8,2026-03-18,https://trimindex.com/vehicles/toyota/bz/2026/woodland-awd-235-60r18/
+Toyota,bZ4X,2023,AWD,332,45758,228,32,104,11,2023-10-19,https://trimindex.com/vehicles/toyota/bz4x/2023/awd/
+Toyota,bZ4X,2023,bZ4X,329,45756,252,28.317,119,11,2023-10-19,https://trimindex.com/vehicles/toyota/bz4x/2023/bz4x/
+Toyota,bZ4X,2023,Limited,331,45757,242,30,114,11,2023-10-19,https://trimindex.com/vehicles/toyota/bz4x/2023/limited/
+Toyota,bZ4X,2023,Limited AWD,330,45759,222,33,102,11,2023-10-19,https://trimindex.com/vehicles/toyota/bz4x/2023/limited-awd/
+Toyota,bZ4X,2024,AWD,561,47920,228,32,104,11,2024-08-25,https://trimindex.com/vehicles/toyota/bz4x/2024/awd/
+Toyota,bZ4X,2024,bZ4X,560,47918,252,28.317,119,11,2024-08-25,https://trimindex.com/vehicles/toyota/bz4x/2024/bz4x/
+Toyota,bZ4X,2024,Limited,563,47919,236,30.1384,112,11,2024-08-25,https://trimindex.com/vehicles/toyota/bz4x/2024/limited/
+Toyota,bZ4X,2024,Limited AWD,562,47921,222,33,102,11,2024-08-25,https://trimindex.com/vehicles/toyota/bz4x/2024/limited-awd/
+Toyota,bZ4X,2025,AWD (18inch Wheels),850,49127,228,31,104,11,2025-06-11,https://trimindex.com/vehicles/toyota/bz4x/2025/awd-18inch-wheels/
+Toyota,bZ4X,2025,AWD (20inch Wheels),851,49128,222,32,102,11,2025-06-11,https://trimindex.com/vehicles/toyota/bz4x/2025/awd-18inch-wheels/
+Toyota,bZ4X,2025,bZ4X,852,49126,252,28.317,119,11,2025-06-11,https://trimindex.com/vehicles/toyota/bz4x/2025/bz4x/
+Toyota,bZ4X,2025,Limited,853,48997,236,30.1384,112,11,2025-04-08,https://trimindex.com/vehicles/toyota/bz4x/2025/limited/
+Toyota,bZ4X,2025,Limited AWD,854,49129,222,32,102,11,2025-06-11,https://trimindex.com/vehicles/toyota/bz4x/2025/limited-awd/
+Toyota,C-HR,2026,SE AWD (18-inch wheels),1127,50307,287,29,117,8,2026-03-18,https://trimindex.com/vehicles/toyota/c-hr/2026/awd-18inch/
+Toyota,C-HR,2026,XSE AWD (20-inch wheels),1128,50308,273,29.5837,112,8,2026-03-18,https://trimindex.com/vehicles/toyota/c-hr/2026/awd-20inch/
+Volkswagen,ID. Buzz,2025,4motion,834,48445,231,41.9661,80,9,2024-10-17,https://trimindex.com/vehicles/volkswagen/id-buzz/2025/4motion/
+Volkswagen,ID. Buzz,2025,ID. Buzz,835,48444,234,40.7703,83,9,2024-10-17,https://trimindex.com/vehicles/volkswagen/id-buzz/2025/id-buzz/
+Volkswagen,ID.4,2021,1st,106,43557,250,35,97,7.5,2022-02-02,https://trimindex.com/vehicles/volkswagen/id-4/2021/1st/
+Volkswagen,ID.4,2021,AWD Pro,109,44725,249,34.9117,97,7.5,2022-02-02,https://trimindex.com/vehicles/volkswagen/id-4/2021/awd-pro/
+Volkswagen,ID.4,2021,AWD Pro S,108,44726,240,36.2762,93,7.5,2022-02-02,https://trimindex.com/vehicles/volkswagen/id-4/2021/awd-pro-s/
+Volkswagen,ID.4,2021,Pro,107,44052,260,34,99,7.5,2022-02-02,https://trimindex.com/vehicles/volkswagen/id-4/2021/pro/
+Volkswagen,ID.4,2021,Pro S,110,43558,250,35,97,7.5,2022-02-02,https://trimindex.com/vehicles/volkswagen/id-4/2021/pro-s/
+Volkswagen,ID.4,2022,AWD Pro,195,45257,251,33.3655,101,7.5,2023-10-19,https://trimindex.com/vehicles/volkswagen/id-4/2022/awd-pro/
+Volkswagen,ID.4,2022,AWD Pro S,196,45258,245,35.4722,95,7.5,2023-10-19,https://trimindex.com/vehicles/volkswagen/id-4/2022/awd-pro-s/
+Volkswagen,ID.4,2022,Pro,197,45259,275,32,107,7.5,2023-10-19,https://trimindex.com/vehicles/volkswagen/id-4/2022/pro/
+Volkswagen,ID.4,2022,Pro S,198,45413,262,33,102,7.5,2023-10-19,https://trimindex.com/vehicles/volkswagen/id-4/2022/pro-s/
+Volkswagen,ID.4,2023,AWD Pro,314,46033,255,34.1754,99,7.5,2023-10-19,https://trimindex.com/vehicles/volkswagen/id-4/2023/awd-pro/
+Volkswagen,ID.4,2023,AWD Pro S,318,46034,255,34.1754,99,7.5,2023-10-19,https://trimindex.com/vehicles/volkswagen/id-4/2023/awd-pro-s/
+Volkswagen,ID.4,2023,ID.4,315,46032,209,31.4767,107,6,2023-10-19,https://trimindex.com/vehicles/volkswagen/id-4/2023/id-4/
+Volkswagen,ID.4,2023,Pro,316,46035,275,31.5315,107,7.5,2023-10-19,https://trimindex.com/vehicles/volkswagen/id-4/2023/pro/
+Volkswagen,ID.4,2023,Pro S,317,46036,275,31.5315,107,7.5,2023-10-19,https://trimindex.com/vehicles/volkswagen/id-4/2023/pro-s/
+Volkswagen,ID.4,2023,S,328,46037,209,31.4767,107,6,2023-10-19,https://trimindex.com/vehicles/volkswagen/id-4/2023/s/
+Volkswagen,ID.4,2024,AWD Pro,546,47485,263,32.9685,102,8,2024-08-25,https://trimindex.com/vehicles/volkswagen/id-4/2024/awd-pro/
+Volkswagen,ID.4,2024,AWD Pro S,548,47486,263,32.9685,102,8,2024-08-25,https://trimindex.com/vehicles/volkswagen/id-4/2024/awd-pro-s/
+Volkswagen,ID.4,2024,ID.4,545,47922,206,31.5624,107,6,2024-08-25,https://trimindex.com/vehicles/volkswagen/id-4/2024/id-4/
+Volkswagen,ID.4,2024,Pro,549,47484,291,29.783,113,8,2024-08-25,https://trimindex.com/vehicles/volkswagen/id-4/2024/pro/
+Volkswagen,ID.4,2024,Pro S,547,47923,291,29.783,113,8,2024-08-25,https://trimindex.com/vehicles/volkswagen/id-4/2024/pro-s/
+Volkswagen,ID.4,2024,S,550,47924,206,31.5624,107,6,2024-08-25,https://trimindex.com/vehicles/volkswagen/id-4/2024/s/
+Volkswagen,ID.4,2025,AWD Pro,837,48773,263,32.9685,102,8,2025-05-07,https://trimindex.com/vehicles/volkswagen/id-4/2025/awd-pro/
+Volkswagen,ID.4,2025,AWD Pro S,838,48774,263,32.9685,102,8,2025-05-07,https://trimindex.com/vehicles/volkswagen/id-4/2025/awd-pro-s/
+Volkswagen,ID.4,2025,ID.4,836,49155,206,31.5973,107,6,2025-08-21,https://trimindex.com/vehicles/volkswagen/id-4/2025/id-4/
+Volkswagen,ID.4,2025,Pro,839,49156,291,29.783,113,8,2025-08-21,https://trimindex.com/vehicles/volkswagen/id-4/2025/pro/
+Volkswagen,ID.4,2025,Pro S,840,49157,291,29.783,113,8,2025-08-21,https://trimindex.com/vehicles/volkswagen/id-4/2025/pro-s/
+Volkswagen,ID.4,2025,S,841,49158,206,31.5973,107,6,2025-08-21,https://trimindex.com/vehicles/volkswagen/id-4/2025/s/
+Volkswagen,ID.4,2026,AWD,1110,49988,263,32.9685,102,8,2025-12-11,https://trimindex.com/vehicles/volkswagen/id-4/2026/awd/
+Volkswagen,ID.4,2026,ID.4,1109,49987,291,29.783,113,8,2025-12-11,https://trimindex.com/vehicles/volkswagen/id-4/2026/id-4/
+Volvo,C40,2022,Recharge twin,204,44929,226,38.5224,87,8,2023-06-23,https://trimindex.com/vehicles/volvo/c40/2022/recharge-twin/
+Volvo,C40,2023,Recharge twin,338,45760,226,38.5224,87,8,2024-01-18,https://trimindex.com/vehicles/volvo/c40/2023/recharge-twin/
+Volvo,C40,2024,Recharge,574,46980,297,31.4965,107,8,2024-08-25,https://trimindex.com/vehicles/volvo/c40/2024/recharge/
+Volvo,C40,2024,Recharge twin,575,46982,257,34.169,99,8,2024-08-25,https://trimindex.com/vehicles/volvo/c40/2024/recharge-twin/
+Volvo,EC40,2025,EC40,867,48448,298,31.6837,106,8,2024-08-25,https://trimindex.com/vehicles/volvo/ec40/2025/ec40/
+Volvo,EC40,2025,Twin,866,48446,268,34.8397,97,8,2024-08-25,https://trimindex.com/vehicles/volvo/ec40/2025/twin/
+Volvo,EC40,2026,EC40,1140,49748,298,31.6837,106,8,2025-09-25,https://trimindex.com/vehicles/volvo/ec40/2026/ec40/
+Volvo,EC40,2026,Twin,1141,49750,268,34.8397,97,8,2025-09-25,https://trimindex.com/vehicles/volvo/ec40/2026/twin/
+Volvo,EX30,2025,Single Motor extended range (18 Inch Wheels),868,48449,257,29.678,114,8,2024-10-17,https://trimindex.com/vehicles/volvo/ex30/2025/single-motor-extended-range-19-20-inch-wheels/
+Volvo,EX30,2025,Single Motor extended range (19/20 Inch Wheels),869,48450,261,29.1651,116,8,2024-10-17,https://trimindex.com/vehicles/volvo/ex30/2025/single-motor-extended-range-19-20-inch-wheels/
+Volvo,EX30,2025,Twin Performance (19 Inch Wheels),870,48775,253,31.0632,109,8,2024-12-16,https://trimindex.com/vehicles/volvo/ex30/2025/twin-performance-19-inch-wheels/
+Volvo,EX30,2025,Twin Performance (20 Inch Wheels),871,48776,250,31.0437,109,8,2024-12-16,https://trimindex.com/vehicles/volvo/ex30/2025/twin-performance-19-inch-wheels/
+Volvo,EX30,2026,Cross Country (18 Inch Wheels),1143,49990,203,37.8118,89,8,2025-12-11,https://trimindex.com/vehicles/volvo/ex30/2026/cross-country-19-inch-wheels/
+Volvo,EX30,2026,Cross Country (19 Inch Wheels),1142,49991,227,34.0919,99,8,2025-12-11,https://trimindex.com/vehicles/volvo/ex30/2026/cross-country-19-inch-wheels/
+Volvo,EX30,2026,Single motor extended range,1144,49989,261,29.1651,116,8,2025-12-11,https://trimindex.com/vehicles/volvo/ex30/2026/single-motor-extended-range/
+Volvo,EX30,2026,Twin Performance,1145,49992,253,31.0632,109,8,2025-12-11,https://trimindex.com/vehicles/volvo/ex30/2026/twin-performance/
+Volvo,EX40,2025,EX40,872,48451,296,31.7016,106,8,2025-02-19,https://trimindex.com/vehicles/volvo/ex40/2025/ex40/
+Volvo,EX40,2025,Twin,873,48447,260,35.9765,94,8,2025-02-19,https://trimindex.com/vehicles/volvo/ex40/2025/twin/
+Volvo,EX40,2026,EX40,1146,49747,296,31.7016,106,8,2025-12-11,https://trimindex.com/vehicles/volvo/ex40/2026/ex40/
+Volvo,EX40,2026,Twin,1147,49749,260,35.9765,94,8,2025-12-11,https://trimindex.com/vehicles/volvo/ex40/2026/twin/
+Volvo,EX90,2025,Twin Motor (20 and 22 Inch Wheels),874,48777,300,42,81,10,2024-12-16,https://trimindex.com/vehicles/volvo/ex90/2025/twin-motor-21-inch-wheels/
+Volvo,EX90,2025,Twin Motor (21 Inch Wheels),875,48778,310,40.0261,84,10,2024-12-16,https://trimindex.com/vehicles/volvo/ex90/2025/twin-motor-21-inch-wheels/
+Volvo,EX90,2025,Twin Motor Performance (20 and 22 Inch Wheels),876,48780,300,42,81,10,2024-12-16,https://trimindex.com/vehicles/volvo/ex90/2025/twin-motor-performance-21-inch-wheels/
+Volvo,EX90,2025,Twin Motor Performance (21 Inch Wheels),884,48779,310,40.0261,84,10,2024-12-16,https://trimindex.com/vehicles/volvo/ex90/2025/twin-motor-performance-21-inch-wheels/
+Volvo,EX90,2026,(21 Inch Wheels),1149,50255,291,34.4647,98,10,2026-02-18,https://trimindex.com/vehicles/volvo/ex90/2026/ex90/
+Volvo,EX90,2026,EX90,1148,50254,276,36.8057,92,10,2026-02-18,https://trimindex.com/vehicles/volvo/ex90/2026/ex90/
+Volvo,EX90,2026,Twin Motor,1150,50256,298,39.1609,86,11,2026-02-18,https://trimindex.com/vehicles/volvo/ex90/2026/twin-motor/
+Volvo,EX90,2026,Twin Motor (21 Inch Wheels),1151,50257,305,38.3164,88,11,2026-02-18,https://trimindex.com/vehicles/volvo/ex90/2026/twin-motor/
+Volvo,EX90,2026,Twin Motor Performance,1152,50258,298,39.1609,86,11,2026-02-18,https://trimindex.com/vehicles/volvo/ex90/2026/twin-motor-performance/
+Volvo,EX90,2026,Twin Motor Performance (21 Inch Wheels),1153,50259,305,38.3164,88,11,2026-02-18,https://trimindex.com/vehicles/volvo/ex90/2026/twin-motor-performance/
+Volvo,XC40 Recharge,2021,Twin Motor,115,43295,208,42.8076,79,8,2022-02-02,https://trimindex.com/vehicles/volvo/xc40/2021/awd-bev/
+Volvo,XC40 Recharge,2022,Twin Motor,205,44450,223,39.4392,85,8,2023-06-23,https://trimindex.com/vehicles/volvo/xc40/2022/recharge-twin/
+Volvo,XC40 Recharge,2023,Twin Motor,339,45761,223,39.4392,85,8,2023-10-19,https://trimindex.com/vehicles/volvo/xc40/2023/recharge-twin/
+Volvo,XC40 Recharge,2024,Single Motor,577,46981,293,31.6937,106,8,2024-08-25,https://trimindex.com/vehicles/volvo/xc40/2024/recharge/
+Volvo,XC40 Recharge,2024,Twin Motor,576,46983,254,34.4839,98,8,2024-08-25,https://trimindex.com/vehicles/volvo/xc40/2024/recharge-twin/

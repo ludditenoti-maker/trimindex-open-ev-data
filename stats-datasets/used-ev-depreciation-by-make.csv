@@ -1,0 +1,17 @@
+make,tracked_trims,median_discount_pct,max_discount_pct,median_guide_price_usd,steepest_trim,price_sources
+Polestar,4,60.7,68.8,19025,2021 2 Base,KBB Fair Purchase
+Volvo,2,59.1,61.5,23000,2022 C40 Recharge twin,KBB Fair Purchase
+Tesla,20,57.7,63,38950,2020 Model S Performance (19in Wheels),KBB Fair Purchase
+Volkswagen,3,57.3,57.6,19350,2021 ID.4 1st,KBB Fair Purchase
+Mercedes-Benz,21,54.2,63.9,38900,2023 EQS SUV 450 Plus,KBB Fair Purchase
+Mazda,2,54,60,15575,2022 MX-30 Base,KBB Fair Purchase
+Nissan,15,52.6,69.6,18600,2020 LEAF (40 kWh battery pack),KBB Fair Purchase
+Subaru,2,51.7,55.1,21750,2023 Solterra AWD,KBB Fair Purchase
+Honda,2,51.1,51.5,27500,2024 Prologue AWD Elite,KBB Fair Purchase
+Audi,13,48.8,61.3,30400,2022 RS e-tron GT Base,KBB Fair Purchase
+BMW,20,47,65.3,38700,2020 i3 s,KBB Fair Purchase
+Hyundai,5,46.4,57.9,21400,2022 Ioniq 5 RWD (Standard Range),KBB Fair Purchase
+Genesis,6,45.2,56,35450,2023 Electrified G80 Base,KBB Fair Purchase
+Kia,8,43.1,54.3,33100,2022 EV6 RWD (Standard Range),KBB Fair Purchase
+Ford,5,40.3,54.2,34000,2021 Mustang Mach-E RWD California Route 1,KBB Fair Purchase
+Porsche,27,39.5,60.6,84700,2020 Taycan Turbo S,KBB Fair Purchase

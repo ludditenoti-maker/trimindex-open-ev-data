@@ -1,0 +1,69 @@
+{
+  "manifest_version": 1,
+  "files": [
+    {
+      "id": "complaints-by-component",
+      "csv": "complaints-by-component.csv",
+      "readme": "complaints-by-component.README.txt",
+      "rows": 3913,
+      "bytes": 490473,
+      "sha256": "ae5e4664ff4785793bad0060b52ebdec516693b585eb6ce0e8d0c149f4e9db4b",
+      "data_through": "2026-11-22"
+    },
+    {
+      "id": "complaint-themes",
+      "csv": "complaint-themes.csv",
+      "readme": "complaint-themes.README.txt",
+      "rows": 1223,
+      "bytes": 324006,
+      "sha256": "27e867397735752156523d4e25d1eba5dd91135eddd0ce975223b8f118ebd57e",
+      "data_through": "2026-11-22"
+    },
+    {
+      "id": "recalls",
+      "csv": "recalls.csv",
+      "readme": "recalls.README.txt",
+      "rows": 1320,
+      "bytes": 276281,
+      "sha256": "2a85194a0600690c014a40230bed7bf096c41be07e4ebad45834ee240ebff008",
+      "data_through": "2026-11-22"
+    },
+    {
+      "id": "investigations",
+      "csv": "investigations.csv",
+      "readme": "investigations.README.txt",
+      "rows": 360,
+      "bytes": 87555,
+      "sha256": "ef8441300a419549f525fab2c101606754d5ec52565ee9dda3dc8ae4a068ac74",
+      "data_through": "2026-11-19"
+    },
+    {
+      "id": "epa-range-efficiency",
+      "csv": "epa-range-efficiency.csv",
+      "readme": "epa-range-efficiency.README.txt",
+      "rows": 1131,
+      "bytes": 167633,
+      "sha256": "16296a7c745bf36f604e2c7b0f4ad4d24bf564163d7e52759f6719ff7a6744ac",
+      "data_through": "2026-11-25"
+    },
+    {
+      "id": "crash-test-ratings",
+      "csv": "crash-test-ratings.csv",
+      "readme": "crash-test-ratings.README.txt",
+      "rows": 1141,
+      "bytes": 195853,
+      "sha256": "91d2f99ec388c7b26dd5e038da463e75af0a951f8d2a80044d79ed5424a9ce09",
+      "data_through": "2026-11-25"
+    },
+    {
+      "id": "trimindex-scores",
+      "csv": "trimindex-scores.csv",
+      "readme": "trimindex-scores.README.txt",
+      "rows": 1141,
+      "bytes": 167805,
+      "sha256": "277e55545b5377a321755d9357b1bc7c65cda04461bc4fbc790a5a3b64711c1a",
+      "data_through": "2026-11-25"
+    }
+  ],
+  "skipped": []
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "TrimIndex Open US Electric Vehicle Reliability, Recall, Battery Health & Depreciation Dataset"
+message: "If you use these datasets or charts in research, journalism, or software, please cite TrimIndex (https://trimindex.com)."
+type: dataset
+authors:
+  - name: "TrimIndex"
+    website: "https://trimindex.com"
+url: "https://trimindex.com/data/"
+repository-code: "https://github.com/ludditenoti-maker/trimindex-open-ev-data"
+license: CC-BY-4.0
+version: "2026.12.01"
+date-released: "2026-12-01"
+keywords:
+  - electric-vehicles
+  - nhtsa-recalls
+  - nhtsa-complaints
+  - epa-range
+  - ev-battery-degradation
+  - ev-depreciation
+  - nacs-supercharger
+  - open-data

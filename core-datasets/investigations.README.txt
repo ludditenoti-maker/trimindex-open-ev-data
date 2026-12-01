@@ -1,0 +1,29 @@
+NHTSA defect investigations by model year
+https://trimindex.com/data/investigations.csv
+
+One row per NHTSA Office of Defects Investigation action and model year: preliminary evaluations, engineering analyses, recall queries, audit queries and defect petitions. Open or closed as of the investigation file's date. An open investigation is not a finding of a defect.
+
+Data through: 2026-11-19 (status as of this date in NHTSA's investigation file).
+Rows: 360, plus one header row. UTF-8, comma-separated, RFC 4180 quoting, CRLF line ends.
+A text value that starts with =, +, -, @ or a tab (after any leading spaces) carries a leading apostrophe so spreadsheets do not run it as a formula; numbers are written plainly.
+
+Licence and sources
+- TrimIndex licenses this file under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): its selection, the matching of records to model years and trims, the counts. Credit "TrimIndex (trimindex.com)" and link to https://trimindex.com/data/.
+- The underlying records come from the U.S. National Highway Traffic Safety Administration (NHTSA). NHTSA's terms of use (https://www.nhtsa.gov/about-nhtsa/terms-use) say information on its site is "considered public information and may be distributed or copied". NHTSA's own text (investigation subjects, crash-test ratings) is a U.S. government work (17 U.S.C. 105). Complaints are filed by vehicle owners and recall reports by manufacturers: NHTSA publishes them but did not write them, and it does not verify owner complaints. NHTSA has not reviewed or endorsed TrimIndex.
+
+Columns
+- make: Manufacturer as TrimIndex names it.
+- model: Model as TrimIndex pages name it (EQS Sedan and EQS SUV are separate models).
+- model_year: Model year.
+- action_number: NHTSA action number (PE, EA, RQ, AQ or DP followed by the number).
+- action_type: NHTSA's name for the kind of action.
+- status: open or closed.
+- status_as_of: Date of the NHTSA file the status is read from.
+- opened_on: Date NHTSA opened the action.
+- closed_on: Date NHTSA closed it (empty while open).
+- subject: NHTSA's subject line.
+- components: Components NHTSA lists for this model year's lines, separated by " | ".
+- page_url: The TrimIndex model-year page that shows these records.
+
+How the figures are built: https://trimindex.com/methodology/
+Report an error: https://trimindex.com/corrections/

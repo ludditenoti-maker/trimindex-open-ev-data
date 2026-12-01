@@ -1,0 +1,29 @@
+NHTSA recalls by model year
+https://trimindex.com/data/recalls.csv
+
+One row per recall campaign and model year, from NHTSA's recall file. The remedy column is the remedy as the filing states it: NHTSA does not rewrite a filing when the fix ships, so a VIN lookup at nhtsa.gov is the current answer for one car.
+
+Data through: 2026-11-22 (records in the NHTSA recall file through this date).
+Rows: 1,320, plus one header row. UTF-8, comma-separated, RFC 4180 quoting, CRLF line ends.
+A text value that starts with =, +, -, @ or a tab (after any leading spaces) carries a leading apostrophe so spreadsheets do not run it as a formula; numbers are written plainly.
+
+Licence and sources
+- TrimIndex licenses this file under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): its selection, the matching of records to model years and trims, the counts. Credit "TrimIndex (trimindex.com)" and link to https://trimindex.com/data/.
+- The underlying records come from the U.S. National Highway Traffic Safety Administration (NHTSA). NHTSA's terms of use (https://www.nhtsa.gov/about-nhtsa/terms-use) say information on its site is "considered public information and may be distributed or copied". NHTSA's own text (investigation subjects, crash-test ratings) is a U.S. government work (17 U.S.C. 105). Complaints are filed by vehicle owners and recall reports by manufacturers: NHTSA publishes them but did not write them, and it does not verify owner complaints. NHTSA has not reviewed or endorsed TrimIndex.
+
+Columns
+- make: Manufacturer as TrimIndex names it.
+- model: Model as TrimIndex pages name it (EQS Sedan and EQS SUV are separate models).
+- model_year: Model year.
+- campaign_number: NHTSA recall campaign number.
+- report_date: Date the manufacturer filed the recall report with NHTSA.
+- component: Component as NHTSA records it.
+- remedy_at_filing: available: the filing names the fix; pending: the filing says the final fix is not yet available.
+- park_outside: yes when NHTSA lists a Park Outside advisory for the campaign.
+- do_not_drive: yes when NHTSA lists a Do Not Drive advisory for the campaign.
+- potentially_affected: Vehicles the filing says may be affected (whole campaign, every model it covers).
+- nhtsa_url: The campaign on nhtsa.gov.
+- page_url: The TrimIndex model-year page that shows these records.
+
+How the figures are built: https://trimindex.com/methodology/
+Report an error: https://trimindex.com/corrections/

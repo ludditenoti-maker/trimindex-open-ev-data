@@ -1,0 +1,30 @@
+TrimIndex scores per trim
+https://trimindex.com/data/trimindex-scores.csv
+
+One row per TrimIndex trim page: the TrimIndex Score (0–100) and its five dimension scores, as the page shows them (rounded), with the method version. How each score is built is on the methodology page.
+
+Data through: 2026-11-25 (the last day any score in the file was recomputed; each row's scored_on is that trim's own date).
+Rows: 1,141, plus one header row. UTF-8, comma-separated, RFC 4180 quoting, CRLF line ends.
+A text value that starts with =, +, -, @ or a tab (after any leading spaces) carries a leading apostrophe so spreadsheets do not run it as a formula; numbers are written plainly.
+
+Licence and sources
+- TrimIndex licenses this file under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): its selection, the matching of records to model years and trims, the counts and TrimIndex's own scores and themes. Credit "TrimIndex (trimindex.com)" and link to https://trimindex.com/data/.
+
+Columns
+- make: Manufacturer as TrimIndex names it.
+- model: Model as TrimIndex pages name it (EQS Sedan and EQS SUV are separate models).
+- model_year: Model year.
+- trim: Trim as the TrimIndex page names it.
+- trimindex_vehicle_id: TrimIndex vehicle id: the key that joins the per-trim files.
+- trimindex_score: TrimIndex Score, the weighted composite of the five dimensions (0–100).
+- battery_health: Battery Health dimension (0–100).
+- owner_satisfaction: Owner Satisfaction dimension (0–100).
+- build_quality: Build Quality dimension (0–100).
+- range_efficiency: Range & Efficiency dimension (0–100).
+- software_tech: Software & Tech dimension (0–100).
+- score_method: Version of the scoring formulas (see /methodology/#calibration-notes).
+- scored_on: Date this trim's score was last computed (a rescore leaves a score that did not change at its earlier date).
+- page_url: The TrimIndex trim page that shows these figures.
+
+How the figures are built: https://trimindex.com/methodology/
+Report an error: https://trimindex.com/corrections/

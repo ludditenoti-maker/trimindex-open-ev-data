@@ -1,0 +1,1142 @@
+make,model,model_year,trim,trimindex_vehicle_id,status,nhtsa_vehicle_id,tested_variant,overall_stars,frontal_stars,side_stars,rollover_stars,rollover_risk_pct,retrieved_on,page_url
+Audi,e-tron,2020,Sportback,58,rated,14802,2020 Audi e-tron Sportback SUV AWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron/2020/sportback/
+Audi,e-tron,2021,e-tron,94,rated,15607,2021 Audi e-tron SUV AWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron/2021/e-tron/
+Audi,e-tron,2021,Sportback,95,rated,15608,2021 Audi e-tron Sportback SUV AWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron/2021/sportback/
+Audi,e-tron,2022,quattro,174,rated,16563,2022 Audi Audi e-tron SUV AWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron/2022/quattro/
+Audi,e-tron,2022,Sportback quattro,179,rated,16565,2022 Audi Audi e-tron Sportback SUV AWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron/2022/sportback-quattro/
+Audi,e-tron,2023,quattro,291,rated,18518,2023 Audi Audi e-tron SUV AWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron/2023/quattro/
+Audi,e-tron,2023,Sportback quattro,297,rated,18520,2023 Audi Audi e-tron Sportback SUV AWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron/2023/sportback-quattro/
+Audi,e-tron GT,2022,e-tron GT,173,not_rated,16567,2022 Audi Audi e-tron GT 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/audi/e-tron-gt/2022/e-tron-gt/
+Audi,e-tron GT,2023,e-tron GT,292,not_rated,18522,2023 Audi Audi e-tron GT 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/audi/e-tron-gt/2023/e-tron-gt/
+Audi,e-tron GT,2024,e-tron GT,517,not_rated,19499,2024 Audi e-tron GT 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/audi/e-tron-gt/2024/e-tron-gt/
+Audi,e-tron S,2022,(20in wheels),175,rated,16564,2022 Audi Audi e-tron S SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron-s/2022/20in-wheels/
+Audi,e-tron S,2022,(21/22 inch wheels),177,rated,16564,2022 Audi Audi e-tron S SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron-s/2022/20in-wheels/
+Audi,e-tron S,2022,Sportback (20 inch wheels),176,rated,16566,2022 Audi Audi e-tron S Sportback SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron-s/2022/sportback-20-inch-wheels/
+Audi,e-tron S,2022,Sportback (21/22 inch wheels),178,rated,16566,2022 Audi Audi e-tron S Sportback SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron-s/2022/sportback-20-inch-wheels/
+Audi,e-tron S,2023,(20 inch wheels),293,rated,18519,2023 Audi Audi e-tron S SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron-s/2023/20-inch-wheels/
+Audi,e-tron S,2023,(21/22 inch wheels),295,rated,18519,2023 Audi Audi e-tron S SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron-s/2023/20-inch-wheels/
+Audi,e-tron S,2023,Sportback (20 inch wheels),294,rated,18521,2023 Audi Audi e-tron S Sportback SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron-s/2023/sportback-20-inch-wheels/
+Audi,e-tron S,2023,Sportback (21/22 inch wheels),296,rated,18521,2023 Audi Audi e-tron S Sportback SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/e-tron-s/2023/sportback-20-inch-wheels/
+Audi,Q4 e-tron,2022,quattro,180,rated,16589,2022 Audi Audi Q4 e-tron SUV AWD,5,4,5,4,11.3,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2022/quattro/
+Audi,Q4 e-tron,2022,Sportback quattro,181,rated,16571,2022 Audi Audi Q4 Sportback e-tron SUV AWD,5,4,5,4,11.3,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2022/sportback-quattro/
+Audi,Q4 e-tron,2023,Q4 e-tron,298,rated,18526,2023 Audi Audi Q4 e-tron SUV RWD,,4,5,,,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2023/q4-e-tron/
+Audi,Q4 e-tron,2023,quattro,299,rated,18525,2023 Audi Audi Q4 e-tron SUV AWD,5,4,5,4,11.3,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2023/quattro/
+Audi,Q4 e-tron,2023,Sportback,300,rated,18527,2023 Audi Audi Q4 Sportback e-tron SUV AWD,5,4,5,4,11.3,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2023/sportback/
+Audi,Q4 e-tron,2024,Q4 40 e-tron,518,rated,19503,2024 Audi Q4 e-tron SUV RWD,,4,5,,,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2024/q4-40-e-tron/
+Audi,Q4 e-tron,2024,Q4 50 e-tron quattro,520,rated,19502,2024 Audi Q4 e-tron SUV AWD,5,4,5,4,11.3,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2024/q4-50-e-tron-quattro/
+Audi,Q4 e-tron,2024,Q4 55 e-tron quattro,519,rated,19502,2024 Audi Q4 e-tron SUV AWD,5,4,5,4,11.3,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2024/q4-55-e-tron-quattro/
+Audi,Q4 e-tron,2024,Q4 Sportback 50 e-tron quattro,521,rated,19504,2024 Audi Q4 Sportback e-tron SUV AWD,5,4,5,4,11.3,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2024/q4-sportback-50-e-tron-quattro/
+Audi,Q4 e-tron,2024,Q4 Sportback 55 e-tron quattro,522,rated,19504,2024 Audi Q4 Sportback e-tron SUV AWD,5,4,5,4,11.3,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2024/q4-sportback-55-e-tron-quattro/
+Audi,Q4 e-tron,2025,Q4 45 e-tron,789,rated,20609,2025 Audi Q4 e-tron SUV RWD,,4,5,,,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2025/q4-45-e-tron/
+Audi,Q4 e-tron,2025,Q4 55 e-tron quattro,790,rated,20608,2025 Audi Q4 e-tron SUV AWD,5,4,5,4,11.3,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2025/q4-55-e-tron-quattro/
+Audi,Q4 e-tron,2025,Q4 Sportback 55 e-tron quattro,791,rated,20610,2025 Audi Q4 Sportback e-tron SUV AWD,5,4,5,4,11.3,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2025/q4-sportback-55-e-tron-quattro/
+Audi,Q4 e-tron,2026,Q4 45 e-tron,1084,rated,21014,2026 AUDI Q4 E-TRON SUV BEV RWD,,4,5,,,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2026/q4-45-e-tron/
+Audi,Q4 e-tron,2026,Q4 55 e-tron quattro,1083,rated,21013,2026 AUDI Q4 E-TRON SUV BEV AWD,5,4,5,4,11.3,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2026/q4-55-e-tron-quattro/
+Audi,Q4 e-tron,2026,Q4 Sportback 55 e-tron quattro,1085,rated,21015,2026 AUDI Q4 SPORTBACK E-TRON SUV BEV AWD,5,4,5,4,11.3,2026-11-25,https://trimindex.com/vehicles/audi/q4-e-tron/2026/q4-sportback-55-e-tron-quattro/
+Audi,Q6 e-tron,2025,(19 inch wheels),793,rated,20617,2025 Audi Q6 e-tron SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/audi/q6-e-tron/2025/19-inch-wheels/
+Audi,Q6 e-tron,2025,(20 inch wheels),792,rated,20617,2025 Audi Q6 e-tron SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/audi/q6-e-tron/2025/19-inch-wheels/
+Audi,Q6 e-tron,2025,Q6 Sportback e-tron quattro (19 inch wheels),797,rated,20619,2025 Audi Q6 Sportback e-tron SUV AWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/audi/q6-e-tron/2025/q6-sportback-e-tron-quattro-19-inch-wheels/
+Audi,Q6 e-tron,2025,Q6 Sportback e-tron quattro (20 inch wheels),798,rated,20619,2025 Audi Q6 Sportback e-tron SUV AWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/audi/q6-e-tron/2025/q6-sportback-e-tron-quattro-19-inch-wheels/
+Audi,Q6 e-tron,2025,quattro (19 inch wheels),794,rated,20616,2025 Audi Q6 e-tron SUV AWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/audi/q6-e-tron/2025/quattro-19-inch-wheels/
+Audi,Q6 e-tron,2025,quattro (20 inch wheels),795,rated,20616,2025 Audi Q6 e-tron SUV AWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/audi/q6-e-tron/2025/quattro-19-inch-wheels/
+Audi,Q6 e-tron,2025,ultra,796,rated,20617,2025 Audi Q6 e-tron SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/audi/q6-e-tron/2025/ultra/
+Audi,Q8 e-tron,2024,Q8 Sportback e-tron quattro,524,rated,19517,2024 Audi Q8 Sportback e-tron SUV AWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/q8-e-tron/2024/q8-sportback-e-tron-quattro/
+Audi,Q8 e-tron,2024,Q8 Sportback e-tron ultra quattro,525,rated,19517,2024 Audi Q8 Sportback e-tron SUV AWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/q8-e-tron/2024/q8-sportback-e-tron-ultra-quattro/
+Audi,Q8 e-tron,2024,quattro,523,rated,19515,2024 Audi Q8 e-tron SUV AWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/q8-e-tron/2024/quattro/
+Audi,Q8 e-tron,2025,Q8 Sportback e-tron quattro (20 inch wheels),801,rated,20625,2025 Audi Q8 Sportback e-tron SUV AWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/q8-e-tron/2025/q8-sportback-e-tron-quattro-20-inch-wheels/
+Audi,Q8 e-tron,2025,Q8 Sportback e-tron quattro (21 inch wheels),802,rated,20625,2025 Audi Q8 Sportback e-tron SUV AWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/q8-e-tron/2025/q8-sportback-e-tron-quattro-20-inch-wheels/
+Audi,Q8 e-tron,2025,quattro (20 inch wheels),799,rated,20623,2025 Audi Q8 e-tron SUV AWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/q8-e-tron/2025/quattro-20-inch-wheels/
+Audi,Q8 e-tron,2025,quattro (21 inch wheels),800,rated,20623,2025 Audi Q8 e-tron SUV AWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/q8-e-tron/2025/quattro-20-inch-wheels/
+Audi,RS e-tron GT,2022,RS e-tron GT,182,not_rated,16568,2022 Audi Audi RS e-tron GT 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/audi/rs-e-tron-gt/2022/rs-e-tron-gt/
+Audi,RS e-tron GT,2023,RS e-tron GT,301,not_rated,18523,2023 Audi Audi RS e-tron GT 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/audi/rs-e-tron-gt/2023/rs-e-tron-gt/
+Audi,RS e-tron GT,2024,RS e-tron GT,526,not_rated,19500,2024 Audi RS e-tron GT 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/audi/rs-e-tron-gt/2024/rs-e-tron-gt/
+Audi,RS e-tron GT,2025,Performance,803,not_rated,20850,2025 Audi RS e-tron GT Performance 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/audi/rs-e-tron/2025/gt-performance/
+Audi,RS e-tron GT,2026,Performance,1087,not_rated,21011,2026 AUDI RS E-TRON GT PERFORMANCE 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/audi/rs-e-tron/2026/gt-performance/
+Audi,S e-tron GT,2025,(20 inch wheels),804,not_rated,20849,2025 Audi S e-tron GT 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/audi/s-e-tron/2025/gt-20-inch-wheels/
+Audi,S e-tron GT,2025,(21 inch wheels),805,not_rated,20849,2025 Audi S e-tron GT 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/audi/s-e-tron/2025/gt-20-inch-wheels/
+Audi,S e-tron GT,2026,(20 inch wheels),1088,not_rated,21010,2026 AUDI S E-TRON GT 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/audi/s-e-tron/2026/gt-20-inch-wheels/
+Audi,S e-tron GT,2026,(21 inch wheels),1086,not_rated,21010,2026 AUDI S E-TRON GT 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/audi/s-e-tron/2026/gt-20-inch-wheels/
+Audi,SQ6 e-tron,2025,SQ6 e-tron,806,rated,20618,2025 Audi SQ6 e-tron SUV AWD,,5,,4,10.3,2026-11-25,https://trimindex.com/vehicles/audi/sq6-e-tron/2025/sq6-e-tron/
+Audi,SQ6 e-tron,2025,SQ6 Sportback e-tron,807,rated,20620,2025 Audi SQ6 Sportback e-tron SUV AWD,,5,,5,6.9,2026-11-25,https://trimindex.com/vehicles/audi/sq6-e-tron/2025/sq6-sportback-e-tron/
+Audi,SQ8 e-tron,2024,(20 inch wheels),527,rated,19516,2024 Audi SQ8 e-tron SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2024/20-inch-wheels/
+Audi,SQ8 e-tron,2024,(21/22 inch wheels),528,rated,19516,2024 Audi SQ8 e-tron SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2024/20-inch-wheels/
+Audi,SQ8 e-tron,2024,SQ8 Sportback e-tron (20 inch wheels),529,rated,19518,2024 Audi SQ8 Sportback e-tron SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2024/sq8-sportback-e-tron-20-inch-wheels/
+Audi,SQ8 e-tron,2024,SQ8 Sportback e-tron (21/22 inch wheels),530,rated,19518,2024 Audi SQ8 Sportback e-tron SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2024/sq8-sportback-e-tron-20-inch-wheels/
+Audi,SQ8 e-tron,2025,(20 inch wheels),808,rated,20624,2025 Audi SQ8 e-tron SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2025/20-inch-wheels/
+Audi,SQ8 e-tron,2025,(21/22 inch wheels),810,rated,20624,2025 Audi SQ8 e-tron SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2025/20-inch-wheels/
+Audi,SQ8 e-tron,2025,SQ8 Sportback e-tron (20 inch wheels),809,rated,20626,2025 Audi SQ8 Sportback e-tron SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2025/sq8-sportback-e-tron-20-inch-wheels/
+Audi,SQ8 e-tron,2025,SQ8 Sportback e-tron (21/22 inch wheels),811,rated,20626,2025 Audi SQ8 Sportback e-tron SUV AWD,,4,,5,9.2,2026-11-25,https://trimindex.com/vehicles/audi/sq8-e-tron/2025/sq8-sportback-e-tron-20-inch-wheels/
+BMW,i3,2020,i3,28,not_rated,14448,2020 BMW i3 BEV 5 HB RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i3/2020/i3/
+BMW,i3,2020,s,29,not_rated,14448,2020 BMW i3 BEV 5 HB RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i3/2020/s/
+BMW,i3,2021,i3,92,not_rated,15259,2021 BMW i3 BEV 5 HB RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i3/2021/i3/
+BMW,i3,2021,s,93,not_rated,15259,2021 BMW i3 BEV 5 HB RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i3/2021/s/
+BMW,i4,2022,eDrive40 Gran Coupe (18 inch wheels),161,not_rated,17019,2022 BMW i4 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2022/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2022,eDrive40 Gran Coupe (19 inch wheels),163,not_rated,17019,2022 BMW i4 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2022/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2022,M50 Gran Coupe (19 inch wheels),165,not_rated,17023,2022 BMW i4 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2022/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2022,M50 Gran Coupe (20 inch wheels),162,not_rated,17023,2022 BMW i4 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2022/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2023,eDrive35 Gran Coupe (18 inch Wheels),275,not_rated,18332,2023 BMW i4 Gran Coupe 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2023/edrive35-gran-coupe-18-inch-wheels/
+BMW,i4,2023,eDrive35 Gran Coupe (19 inch Wheels),276,not_rated,18332,2023 BMW i4 Gran Coupe 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2023/edrive35-gran-coupe-18-inch-wheels/
+BMW,i4,2023,eDrive40 Gran Coupe (18 inch wheels),273,not_rated,18332,2023 BMW i4 Gran Coupe 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2023/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2023,eDrive40 Gran Coupe (19 inch Wheels),274,not_rated,18332,2023 BMW i4 Gran Coupe 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2023/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2023,M50 Gran Coupe (19 inch wheels),277,not_rated,18333,2023 BMW i4 Gran Coupe 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2023/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2023,M50 Gran Coupe (20 inch wheels),278,not_rated,18333,2023 BMW i4 Gran Coupe 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2023/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2024,eDrive35 Gran Coupe (18 inch Wheels),468,not_rated,19201,2024 BMW i4 Gran Coupe 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2024/edrive35-gran-coupe-18-inch-wheels/
+BMW,i4,2024,eDrive35 Gran Coupe (19 inch Wheels),469,not_rated,19201,2024 BMW i4 Gran Coupe 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2024/edrive35-gran-coupe-18-inch-wheels/
+BMW,i4,2024,eDrive40 Gran Coupe (18 inch Wheels),470,not_rated,19201,2024 BMW i4 Gran Coupe 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2024/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2024,eDrive40 Gran Coupe (19 inch Wheels),471,not_rated,19201,2024 BMW i4 Gran Coupe 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2024/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2024,M50 Gran Coupe (19 inch wheels),472,not_rated,19202,2024 BMW i4 Gran Coupe 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2024/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2024,M50 Gran Coupe (20 inch wheels),473,not_rated,19202,2024 BMW i4 Gran Coupe 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2024/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2024,xDrive40 Gran Coupe (18 inch Wheels),474,not_rated,19202,2024 BMW i4 Gran Coupe 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2024/xdrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2024,xDrive40 Gran Coupe (19 inch Wheels),475,not_rated,19202,2024 BMW i4 Gran Coupe 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2024/xdrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2025,eDrive35 Gran Coupe (18 inch Wheels),736,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2025/edrive35-gran-coupe-18-inch-wheels/
+BMW,i4,2025,eDrive35 Gran Coupe (19 inch Wheels),739,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2025/edrive35-gran-coupe-18-inch-wheels/
+BMW,i4,2025,eDrive40 Gran Coupe (18 inch wheels),737,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2025/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2025,eDrive40 Gran Coupe (19 inch Wheels),738,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2025/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2025,M50 Gran Coupe (19 inch wheels),740,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2025/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2025,M50 Gran Coupe (20 inch wheels),741,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2025/m50-gran-coupe-19-inch-wheels/
+BMW,i4,2025,xDrive40 Gran Coupe (18 inch Wheels),742,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2025/xdrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2025,xDrive40 Gran Coupe (19 inch Wheels),743,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2025/xdrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2026,eDrive35 Gran Coupe (19 inch Wheels),1032,not_rated,21342,2026 BMW I4 GRAN COUPE 4 DR BEV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2026/edrive35-gran-coupe-19-inch-wheels/
+BMW,i4,2026,eDrive40 Gran Coupe (18 inch wheels),1031,not_rated,21342,2026 BMW I4 GRAN COUPE 4 DR BEV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2026/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2026,eDrive40 Gran Coupe (19 inch Wheels),1033,not_rated,21342,2026 BMW I4 GRAN COUPE 4 DR BEV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2026/edrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2026,M60 xDrive Gran Coupe (19 inch Wheels),1035,not_rated,21343,2026 BMW I4 GRAN COUPE 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2026/m60-xdrive-gran-coupe-19-inch-wheels/
+BMW,i4,2026,M60 xDrive Gran Coupe (20 inch Wheels),1036,not_rated,21343,2026 BMW I4 GRAN COUPE 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2026/m60-xdrive-gran-coupe-19-inch-wheels/
+BMW,i4,2026,xDrive40 Gran Coupe (18 inch Wheels),1037,not_rated,21343,2026 BMW I4 GRAN COUPE 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2026/xdrive40-gran-coupe-18-inch-wheels/
+BMW,i4,2026,xDrive40 Gran Coupe (19 inch Wheels),1038,not_rated,21343,2026 BMW I4 GRAN COUPE 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i4/2026/xdrive40-gran-coupe-18-inch-wheels/
+BMW,i5,2024,eDrive40 Sedan (19 inch Wheels),476,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2024/edrive40-sedan-19-inch-wheels/
+BMW,i5,2024,eDrive40 Sedan (20 inch Wheels),477,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2024/edrive40-sedan-19-inch-wheels/
+BMW,i5,2024,eDrive40 Sedan (21 inch Wheels),478,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2024/edrive40-sedan-19-inch-wheels/
+BMW,i5,2024,M60 xDrive Sedan (19 inch Wheels),479,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2024/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2024,M60 xDrive Sedan (20 inch Wheels),480,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2024/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2024,M60 xDrive Sedan (21 inch Wheels),481,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2024/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2025,eDrive40 Sedan (19 inch Wheels),744,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2025/edrive40-sedan-19-inch-wheels/
+BMW,i5,2025,eDrive40 Sedan (20 inch Wheels),745,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2025/edrive40-sedan-19-inch-wheels/
+BMW,i5,2025,eDrive40 Sedan (21 inch Wheels),746,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2025/edrive40-sedan-19-inch-wheels/
+BMW,i5,2025,M60 xDrive Sedan (19 inch Wheels),747,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2025/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2025,M60 xDrive Sedan (20 inch Wheels),748,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2025/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2025,M60 xDrive Sedan (21 inch Wheels),749,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2025/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2025,xDrive40 Sedan (19 inch Wheels),750,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2025/xdrive40-sedan-19-inch-wheels/
+BMW,i5,2025,xDrive40 Sedan (20 inch Wheels),751,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2025/xdrive40-sedan-19-inch-wheels/
+BMW,i5,2025,xDrive40 Sedan (21 inch Wheels),752,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2025/xdrive40-sedan-19-inch-wheels/
+BMW,i5,2026,eDrive40 Sedan (19 inch Wheels),1039,not_rated,21351,2026 BMW I5 SEDAN 4 DR BEV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2026/edrive40-sedan-19-inch-wheels/
+BMW,i5,2026,eDrive40 Sedan (20 inch Wheels),1040,not_rated,21351,2026 BMW I5 SEDAN 4 DR BEV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2026/edrive40-sedan-19-inch-wheels/
+BMW,i5,2026,eDrive40 Sedan (21 inch Wheels),1041,not_rated,21351,2026 BMW I5 SEDAN 4 DR BEV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2026/edrive40-sedan-19-inch-wheels/
+BMW,i5,2026,M60 xDrive Sedan (19 inch Wheels),1042,not_rated,21352,2026 BMW I5 SEDAN 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2026/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2026,M60 xDrive Sedan (20 inch Wheels),1043,not_rated,21352,2026 BMW I5 SEDAN 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2026/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2026,M60 xDrive Sedan (21 inch Wheels),1044,not_rated,21352,2026 BMW I5 SEDAN 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2026/m60-xdrive-sedan-19-inch-wheels/
+BMW,i5,2026,xDrive40 Sedan (19 inch Wheels),1045,not_rated,21352,2026 BMW I5 SEDAN 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2026/xdrive40-sedan-19-inch-wheels/
+BMW,i5,2026,xDrive40 Sedan (20 inch Wheels),1046,not_rated,21352,2026 BMW I5 SEDAN 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2026/xdrive40-sedan-19-inch-wheels/
+BMW,i5,2026,xDrive40 Sedan (21 inch Wheels),1047,not_rated,21352,2026 BMW I5 SEDAN 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i5/2026/xdrive40-sedan-19-inch-wheels/
+BMW,i7,2023,xDrive60 Sedan (19 inch wheels),279,not_rated,18343,2023 BMW i7 Sedan 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2023/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2023,xDrive60 Sedan (20 inch wheels),280,not_rated,18343,2023 BMW i7 Sedan 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2023/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2023,xDrive60 Sedan (21 inch wheels),281,not_rated,18343,2023 BMW i7 Sedan 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2023/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2024,eDrive50 Sedan (19 inch Wheels),482,not_rated,19209,2024 BMW i7 Sedan 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2024/edrive50-sedan-19-inch-wheels/
+BMW,i7,2024,eDrive50 Sedan (20 inch Wheels),483,not_rated,19209,2024 BMW i7 Sedan 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2024/edrive50-sedan-19-inch-wheels/
+BMW,i7,2024,eDrive50 Sedan (21 inch Wheels),484,not_rated,19209,2024 BMW i7 Sedan 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2024/edrive50-sedan-19-inch-wheels/
+BMW,i7,2024,M70 xDrive Sedan (20 inch Wheels),485,not_rated,19210,2024 BMW i7 Sedan 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2024/m70-xdrive-sedan-21-inch-wheels/
+BMW,i7,2024,M70 xDrive Sedan (21 inch Wheels),486,not_rated,19210,2024 BMW i7 Sedan 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2024/m70-xdrive-sedan-21-inch-wheels/
+BMW,i7,2024,xDrive60 Sedan (19 inch wheels),487,not_rated,19210,2024 BMW i7 Sedan 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2024/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2024,xDrive60 Sedan (20 inch wheels),488,not_rated,19210,2024 BMW i7 Sedan 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2024/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2024,xDrive60 Sedan (21 inch wheels),489,not_rated,19210,2024 BMW i7 Sedan 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2024/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2025,eDrive50 Sedan (19 inch Wheels),753,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2025/edrive50-sedan-19-inch-wheels/
+BMW,i7,2025,eDrive50 Sedan (20 inch Wheels),754,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2025/edrive50-sedan-19-inch-wheels/
+BMW,i7,2025,eDrive50 Sedan (21 inch Wheels),755,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2025/edrive50-sedan-19-inch-wheels/
+BMW,i7,2025,M70 xDrive Sedan (20 inch Wheels),756,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2025/m70-xdrive-sedan-21-inch-wheels/
+BMW,i7,2025,M70 xDrive Sedan (21 inch Wheels),757,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2025/m70-xdrive-sedan-21-inch-wheels/
+BMW,i7,2025,xDrive60 Sedan (19 inch wheels),758,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2025/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2025,xDrive60 Sedan (20 inch wheels),759,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2025/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2025,xDrive60 Sedan (21inch wheels),760,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2025/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2026,eDrive50 Sedan (19 inch Wheels),1048,not_rated,21358,2026 BMW I7 SEDAN 4 DR BEV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2026/edrive50-sedan-19-inch-wheels/
+BMW,i7,2026,eDrive50 Sedan (20 inch Wheels),1049,not_rated,21358,2026 BMW I7 SEDAN 4 DR BEV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2026/edrive50-sedan-19-inch-wheels/
+BMW,i7,2026,eDrive50 Sedan (21 inch Wheels),1050,not_rated,21358,2026 BMW I7 SEDAN 4 DR BEV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2026/edrive50-sedan-19-inch-wheels/
+BMW,i7,2026,M70 xDrive Sedan (20 inch Wheels),1052,not_rated,21359,2026 BMW I7 SEDAN 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2026/m70-xdrive-sedan-21-inch-wheels/
+BMW,i7,2026,M70 xDrive Sedan (21 inch Wheels),1051,not_rated,21359,2026 BMW I7 SEDAN 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2026/m70-xdrive-sedan-21-inch-wheels/
+BMW,i7,2026,xDrive60 Sedan (19 inch Wheels),1054,not_rated,21359,2026 BMW I7 SEDAN 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2026/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2026,xDrive60 Sedan (20 inch Wheels),1053,not_rated,21359,2026 BMW I7 SEDAN 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2026/xdrive60-sedan-19-inch-wheels/
+BMW,i7,2026,xDrive60 Sedan (21 inch Wheels),1055,not_rated,21359,2026 BMW I7 SEDAN 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/i7/2026/xdrive60-sedan-19-inch-wheels/
+BMW,iX,2022,xDrive50 (20 inch wheels),164,not_rated,17039,2022 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2022/xdrive50-20-inch-wheels/
+BMW,iX,2022,xDrive50 (21 inch wheels),166,not_rated,17039,2022 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2022/xdrive50-20-inch-wheels/
+BMW,iX,2022,xDrive50 (22 inch wheels),167,not_rated,17039,2022 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2022/xdrive50-20-inch-wheels/
+BMW,iX,2023,M60 (21 inch wheels),286,not_rated,18372,2023 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2023/m60-21-inch-wheels/
+BMW,iX,2023,M60 (22 inch wheels),282,not_rated,18372,2023 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2023/m60-21-inch-wheels/
+BMW,iX,2023,xDrive50 (20 inch wheels),283,not_rated,18372,2023 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2023/xdrive50-20-inch-wheels/
+BMW,iX,2023,xDrive50 (21 inch wheels),284,not_rated,18372,2023 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2023/xdrive50-20-inch-wheels/
+BMW,iX,2023,xDrive50 (22 inch wheels),285,not_rated,18372,2023 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2023/xdrive50-20-inch-wheels/
+BMW,iX,2024,M60 (21 inch Wheels),490,not_rated,19234,2024 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2024/m60-21-inch-wheels/
+BMW,iX,2024,M60 (22 inch Wheels),491,not_rated,19234,2024 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2024/m60-21-inch-wheels/
+BMW,iX,2024,xDrive40 (20 inch Wheels),492,not_rated,19234,2024 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2024/xdrive40-20-inch-wheels/
+BMW,iX,2024,xDrive40 (21 inch Wheels),493,not_rated,19234,2024 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2024/xdrive40-20-inch-wheels/
+BMW,iX,2024,xDrive40 (22 inch Wheels),494,not_rated,19234,2024 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2024/xdrive40-20-inch-wheels/
+BMW,iX,2024,xDrive50 (20 inch wheels),495,not_rated,19234,2024 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2024/xdrive50-20-inch-wheels/
+BMW,iX,2024,xDrive50 (21 inch wheels),496,not_rated,19234,2024 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2024/xdrive50-20-inch-wheels/
+BMW,iX,2024,xDrive50 (22 inch wheels),497,not_rated,19234,2024 BMW iX SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2024/xdrive50-20-inch-wheels/
+BMW,iX,2025,M60 (21 inch Wheels),761,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2025/m60-22-inch-wheels/
+BMW,iX,2025,M60 (22 inch Wheels),762,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2025/m60-22-inch-wheels/
+BMW,iX,2025,xDrive40 (20 inch Wheels),763,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2025/xdrive40-22-inch-wheels/
+BMW,iX,2025,xDrive40 (21 inch Wheels),764,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2025/xdrive40-22-inch-wheels/
+BMW,iX,2025,xDrive40 (22 inch Wheels),765,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2025/xdrive40-22-inch-wheels/
+BMW,iX,2025,xDrive50 (20 inch wheels),766,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2025/xdrive50-20-inch-wheels/
+BMW,iX,2025,xDrive50 (21 inch wheels),767,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2025/xdrive50-20-inch-wheels/
+BMW,iX,2025,xDrive50 (22 inch wheels),768,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2025/xdrive50-20-inch-wheels/
+BMW,iX,2026,M70 (21 inch Wheels),1056,not_rated,21377,2026 BMW IX SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2026/m70-21-inch-wheels/
+BMW,iX,2026,M70 (22 inch Wheels),1057,not_rated,21377,2026 BMW IX SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2026/m70-21-inch-wheels/
+BMW,iX,2026,M70 (23 inch Wheels),1058,not_rated,21377,2026 BMW IX SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2026/m70-21-inch-wheels/
+BMW,iX,2026,xDrive45 (20 inch Wheels),1059,not_rated,21377,2026 BMW IX SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2026/xdrive45-20-inch-wheels/
+BMW,iX,2026,xDrive45 (21 inch Wheels),1060,not_rated,21377,2026 BMW IX SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2026/xdrive45-20-inch-wheels/
+BMW,iX,2026,xDrive45 (22 inch Wheels),1061,not_rated,21377,2026 BMW IX SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2026/xdrive45-20-inch-wheels/
+BMW,iX,2026,xDrive45 (23 inch Wheels),1062,not_rated,21377,2026 BMW IX SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2026/xdrive45-20-inch-wheels/
+BMW,iX,2026,xDrive60 (20 inch Wheels),1063,not_rated,21377,2026 BMW IX SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2026/xdrive60-20-inch-wheels/
+BMW,iX,2026,xDrive60 (21 inch Wheels),1064,not_rated,21377,2026 BMW IX SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2026/xdrive60-20-inch-wheels/
+BMW,iX,2026,xDrive60 (22 inch Wheels),1065,not_rated,21377,2026 BMW IX SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2026/xdrive60-20-inch-wheels/
+BMW,iX,2026,xDrive60 (23 inch Wheels),1066,not_rated,21377,2026 BMW IX SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/bmw/ix/2026/xdrive60-20-inch-wheels/
+Cadillac,CELESTIQ,2025,CELESTIQ,732,not_rated,20538,2025 Cadillac CELESTIQ 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/cadillac/celestiq/2025/celestiq/
+Cadillac,CELESTIQ,2026,CELESTIQ,1017,not_rated,21798,2026 CADILLAC CELESTIQ 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/cadillac/celestiq/2026/celestiq/
+Cadillac,LYRIQ,2023,AWD,271,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/cadillac/lyriq/2023/awd/
+Cadillac,LYRIQ,2023,LYRIQ,272,not_rated,17066,2023 Cadillac LYRIQ SUV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/cadillac/lyriq/2023/lyriq/
+Cadillac,LYRIQ,2024,AWD,466,rated,19025,2024 Cadillac LYRIQ SUV AWD,5,5,5,5,8.9,2026-11-25,https://trimindex.com/vehicles/cadillac/lyriq/2024/awd/
+Cadillac,LYRIQ,2024,LYRIQ,465,rated,19024,2024 Cadillac LYRIQ SUV RWD,5,5,5,5,8.9,2026-11-25,https://trimindex.com/vehicles/cadillac/lyriq/2024/lyriq/
+Cadillac,LYRIQ,2025,AWD (11 kW Charger),734,rated,20432,2025 Cadillac LYRIQ SUV AWD,5,5,5,5,8.9,2026-11-25,https://trimindex.com/vehicles/cadillac/lyriq/2025/awd-11-kw-charger/
+Cadillac,LYRIQ,2025,AWD (19 kW Charger),735,rated,20432,2025 Cadillac LYRIQ SUV AWD,5,5,5,5,8.9,2026-11-25,https://trimindex.com/vehicles/cadillac/lyriq/2025/awd-11-kw-charger/
+Cadillac,LYRIQ,2025,LYRIQ,733,rated,20431,2025 Cadillac LYRIQ SUV RWD,5,5,5,5,8.9,2026-11-25,https://trimindex.com/vehicles/cadillac/lyriq/2025/lyriq/
+Cadillac,LYRIQ,2026,(11 kW Charger),1018,rated,21834,2026 CADILLAC LYRIQ SUV BEV RWD,5,5,5,5,8.9,2026-11-25,https://trimindex.com/vehicles/cadillac/lyriq/2026/11-kw-charger/
+Cadillac,LYRIQ,2026,(19 kW Charger),1029,rated,21834,2026 CADILLAC LYRIQ SUV BEV RWD,5,5,5,5,8.9,2026-11-25,https://trimindex.com/vehicles/cadillac/lyriq/2026/11-kw-charger/
+Cadillac,LYRIQ,2026,AWD,1019,rated,21835,2026 CADILLAC LYRIQ SUV BEV AWD,5,5,5,5,8.9,2026-11-25,https://trimindex.com/vehicles/cadillac/lyriq/2026/awd/
+Cadillac,LYRIQ,2026,PAWD,1020,rated,21835,2026 CADILLAC LYRIQ SUV BEV AWD,5,5,5,5,8.9,2026-11-25,https://trimindex.com/vehicles/cadillac/lyriq/2026/pawd/
+Cadillac,LYRIQ,2026,PAWD V Series (11 kW Charger),1021,rated,21836,2026 CADILLAC LYRIQ-V SUV BEV AWD,5,5,5,5,8.9,2026-11-25,https://trimindex.com/vehicles/cadillac/lyriq/2026/pawd-v-series-11-kw-charger/
+Cadillac,LYRIQ,2026,PAWD V Series (19 kW Charger),1022,rated,21836,2026 CADILLAC LYRIQ-V SUV BEV AWD,5,5,5,5,8.9,2026-11-25,https://trimindex.com/vehicles/cadillac/lyriq/2026/pawd-v-series-11-kw-charger/
+Cadillac,OPTIQ,2025,AWD (11 kW Charger),3437,not_rated,20544,2025 Cadillac OPTIQ SUV,,,,,,2026-11-25,https://trimindex.com/vehicles/cadillac/optiq/2025/awd-11-kw-charger/
+Cadillac,OPTIQ,2026,AWD (11 kW Charger),1023,not_rated,21837,2026 CADILLAC OPTIQ SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/cadillac/optiq/2026/awd-11-kw-charger/
+Cadillac,OPTIQ,2026,AWD (19 kW Charger),1030,not_rated,21837,2026 CADILLAC OPTIQ SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/cadillac/optiq/2026/awd-11-kw-charger/
+Cadillac,OPTIQ,2026,AWD V Series 11 kW Charger 15 modes,1024,not_rated,21839,2026 CADILLAC OPTIQ-V SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/cadillac/optiq/2026/awd-v-series-11-kw-charger-15-modes/
+Cadillac,OPTIQ,2026,AWD V Series 19 kW charger 15 modes,1025,not_rated,21839,2026 CADILLAC OPTIQ-V SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/cadillac/optiq/2026/awd-v-series-11-kw-charger-15-modes/
+Cadillac,OPTIQ,2026,RWD (11 kW Charger),1026,not_rated,21838,2026 CADILLAC OPTIQ SUV BEV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/cadillac/optiq/2026/rwd-11-kw-charger/
+Cadillac,OPTIQ,2026,RWD (19 kW Charger),1027,not_rated,21838,2026 CADILLAC OPTIQ SUV BEV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/cadillac/optiq/2026/rwd-11-kw-charger/
+Cadillac,VISTIQ,2026,(11 kW Charger),1028,not_rated,21871,2026 CADILLAC VISTIQ SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/cadillac/vistiq/2026/11-kw-charger/
+Cadillac,VISTIQ,2026,(19 kW Charger),1034,not_rated,21871,2026 CADILLAC VISTIQ SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/cadillac/vistiq/2026/11-kw-charger/
+Chevrolet,Blazer EV,2024,AWD,453,rated,19088,2024 Chevrolet Blazer EV SUV AWD,5,5,5,4,10.5,2026-11-25,https://trimindex.com/vehicles/chevrolet/blazer/2024/ev-awd/
+Chevrolet,Blazer EV,2024,RWD,452,rated,19087,2024 Chevrolet Blazer EV SUV RWD,5,5,5,5,8.9,2026-11-25,https://trimindex.com/vehicles/chevrolet/blazer/2024/ev-rwd/
+Chevrolet,Blazer EV,2025,AWD,709,rated,20543,2025 Chevrolet Blazer EV SUV AWD,5,5,5,4,10.5,2026-11-25,https://trimindex.com/vehicles/chevrolet/blazer/2025/ev-awd/
+Chevrolet,Blazer EV,2025,AWD SS,710,rated,20543,2025 Chevrolet Blazer EV SUV AWD,5,5,5,4,10.5,2026-11-25,https://trimindex.com/vehicles/chevrolet/blazer/2025/ev-awd-ss/
+Chevrolet,Blazer EV,2025,FWD,712,rated,20541,2025 Chevrolet Blazer EV SUV FWD,,5,5,,,2026-11-25,https://trimindex.com/vehicles/chevrolet/blazer/2025/ev-fwd/
+Chevrolet,Blazer EV,2025,FWD 22 inch tire,713,rated,20541,2025 Chevrolet Blazer EV SUV FWD,,5,5,,,2026-11-25,https://trimindex.com/vehicles/chevrolet/blazer/2025/ev-fwd/
+Chevrolet,Blazer EV,2025,RWD,711,rated,20542,2025 Chevrolet Blazer EV SUV RWD,5,5,5,5,8.9,2026-11-25,https://trimindex.com/vehicles/chevrolet/blazer/2025/ev-rwd/
+Chevrolet,Blazer EV,2026,AWD,1002,rated,21792,2026 CHEVROLET BLAZER EV SUV BEV AWD,5,5,5,4,10.5,2026-11-25,https://trimindex.com/vehicles/chevrolet/blazer/2026/ev-awd/
+Chevrolet,Blazer EV,2026,AWD SS,1001,rated,21792,2026 CHEVROLET BLAZER EV SUV BEV AWD,5,5,5,4,10.5,2026-11-25,https://trimindex.com/vehicles/chevrolet/blazer/2026/ev-awd-ss/
+Chevrolet,Blazer EV,2026,FWD,1003,rated,21790,2026 CHEVROLET BLAZER EV SUV BEV FWD,,5,5,,,2026-11-25,https://trimindex.com/vehicles/chevrolet/blazer/2026/ev-fwd/
+Chevrolet,Blazer EV,2026,FWD 22 inch tire,1004,rated,21790,2026 CHEVROLET BLAZER EV SUV BEV FWD,,5,5,,,2026-11-25,https://trimindex.com/vehicles/chevrolet/blazer/2026/ev-fwd/
+Chevrolet,Bolt EUV,2022,Bolt EUV,159,rated,16009,2022 Chevrolet Bolt EUV SUV FWD,5,5,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/chevrolet/bolt-euv/2022/bolt-euv/
+Chevrolet,Bolt EUV,2023,Bolt EUV,270,rated,17108,2023 Chevrolet Bolt EUV SUV FWD,5,5,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/chevrolet/bolt-euv/2023/bolt-euv/
+Chevrolet,Bolt EV,2020,Bolt EV,27,rated,14316,2020 Chevrolet Bolt EV 5 HB FWD,5,4,5,5,9.7,2026-11-25,https://trimindex.com/vehicles/chevrolet/bolt-ev/2020/bolt-ev/
+Chevrolet,Bolt EV,2021,Bolt EV,91,rated,15291,2021 Chevrolet Bolt EV 5 HB FWD,5,4,5,5,9.7,2026-11-25,https://trimindex.com/vehicles/chevrolet/bolt-ev/2021/bolt-ev/
+Chevrolet,Bolt EV,2022,Bolt EV,160,rated,16008,2022 Chevrolet Bolt EV 5 HB FWD,5,5,5,5,9.7,2026-11-25,https://trimindex.com/vehicles/chevrolet/bolt-ev/2022/bolt-ev/
+Chevrolet,Bolt EV,2023,Bolt EV,269,rated,17107,2023 Chevrolet Bolt EV 5 HB FWD,5,5,5,5,9.7,2026-11-25,https://trimindex.com/vehicles/chevrolet/bolt-ev/2023/bolt-ev/
+Chevrolet,Equinox EV,2024,AWD,455,rated,19085,2024 Chevrolet Equinox EV SUV AWD,5,5,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/chevrolet/equinox/2024/ev-awd/
+Chevrolet,Equinox EV,2024,FWD,456,rated,19084,2024 Chevrolet Equinox EV SUV FWD,5,5,5,5,9.7,2026-11-25,https://trimindex.com/vehicles/chevrolet/equinox/2024/ev-fwd/
+Chevrolet,Equinox EV,2025,AWD (11 kW Charger),714,rated,20540,2025 Chevrolet Equinox EV SUV AWD,5,5,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/chevrolet/equinox/2025/ev-awd-11-kw-charger/
+Chevrolet,Equinox EV,2025,AWD (19 kW Charger),715,rated,20540,2025 Chevrolet Equinox EV SUV AWD,5,5,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/chevrolet/equinox/2025/ev-awd-11-kw-charger/
+Chevrolet,Equinox EV,2025,FWD,716,rated,20539,2025 Chevrolet Equinox EV SUV FWD,5,5,5,5,9.7,2026-11-25,https://trimindex.com/vehicles/chevrolet/equinox/2025/ev-fwd/
+Chevrolet,Equinox EV,2026,AWD (11 kW Charger),1005,rated,21825,2026 CHEVROLET EQUINOX EV SUV BEV AWD,5,5,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/chevrolet/equinox/2026/ev-awd-11-kw-charger/
+Chevrolet,Equinox EV,2026,AWD (19 kW Charger),1006,rated,21825,2026 CHEVROLET EQUINOX EV SUV BEV AWD,5,5,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/chevrolet/equinox/2026/ev-awd-11-kw-charger/
+Chevrolet,Equinox EV,2026,FWD,1007,rated,21824,2026 CHEVROLET EQUINOX EV SUV BEV FWD,5,5,5,5,9.7,2026-11-25,https://trimindex.com/vehicles/chevrolet/equinox/2026/ev-fwd/
+Chevrolet,Silverado EV,2024,EV,457,not_rated,19082,2024 Chevrolet Silverado EV PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/chevrolet/silverado/2024/ev/
+Chevrolet,Silverado EV,2025,(11 kW Charger),717,rated,20536,2025 Chevrolet Silverado EV PU/CC AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/chevrolet/silverado/2025/ev-11-kw-charger/
+Chevrolet,Silverado EV,2025,(19 kW Charger),718,rated,20536,2025 Chevrolet Silverado EV PU/CC AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/chevrolet/silverado/2025/ev-11-kw-charger/
+Chevrolet,Silverado EV,2025,2WT,719,rated,20536,2025 Chevrolet Silverado EV PU/CC AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/chevrolet/silverado/2025/ev-2wt/
+Chevrolet,Silverado EV,2025,5WT (11 kW Charger),720,rated,20536,2025 Chevrolet Silverado EV PU/CC AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/chevrolet/silverado/2025/ev-5wt-11-kw-charger/
+Chevrolet,Silverado EV,2025,5WT (19 kW Charger),721,rated,20536,2025 Chevrolet Silverado EV PU/CC AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/chevrolet/silverado/2025/ev-5wt-11-kw-charger/
+Chevrolet,Silverado EV,2025,8WT,722,rated,20536,2025 Chevrolet Silverado EV PU/CC AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/chevrolet/silverado/2025/ev-8wt/
+Chevrolet,Silverado EV,2026,"14-mod battery, 11kW 15-mode charger",1008,rated,21858,2026 CHEVROLET SILVERADO EV PU/CC BEV AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/chevrolet/silverado/2026/ev-14-mod-battery-11kw-6-mode-charger/
+Chevrolet,Silverado EV,2026,"14-mod battery, 11kW 6-mode charger",1009,rated,21858,2026 CHEVROLET SILVERADO EV PU/CC BEV AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/chevrolet/silverado/2026/ev-14-mod-battery-11kw-6-mode-charger/
+Chevrolet,Silverado EV,2026,"20-mod battery, 11kW 15-mode charger",1011,rated,21858,2026 CHEVROLET SILVERADO EV PU/CC BEV AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/chevrolet/silverado/2026/ev-20-mod-battery-19kw-6-mode-charger/
+Chevrolet,Silverado EV,2026,"20-mod battery, 19kW 15-mode charger",1010,rated,21858,2026 CHEVROLET SILVERADO EV PU/CC BEV AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/chevrolet/silverado/2026/ev-20-mod-battery-19kw-6-mode-charger/
+Chevrolet,Silverado EV,2026,"20-mod battery, 19kW 6-mode charger",1012,rated,21858,2026 CHEVROLET SILVERADO EV PU/CC BEV AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/chevrolet/silverado/2026/ev-20-mod-battery-19kw-6-mode-charger/
+Chevrolet,Silverado EV,2026,"24-mod battery, 19kW 6-mode charger",1013,rated,21858,2026 CHEVROLET SILVERADO EV PU/CC BEV AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/chevrolet/silverado/2026/ev-24-mod-battery-19kw-6-mode-charger/
+Fisker,Ocean,2023,Extreme One,2615,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/fisker/ocean/2023/extreme-one/
+Fisker,Ocean,2024,Extreme,2299,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/fisker/ocean/2024/extreme/
+Fisker,Ocean,2024,Sport 20in,2852,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/fisker/ocean/2024/sport-20in/
+Fisker,Ocean,2024,Sport 22in,2856,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/fisker/ocean/2024/sport-20in/
+Ford,F-150 Lightning,2022,4WD,150,rated,16348,2022 Ford F-150 (Super Crew) Lightning BEV 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2022/4wd/
+Ford,F-150 Lightning,2022,4WD Extended Range,149,rated,16348,2022 Ford F-150 (Super Crew) Lightning BEV 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2022/4wd-extended-range/
+Ford,F-150 Lightning,2022,Platinum 4WD,148,rated,16348,2022 Ford F-150 (Super Crew) Lightning BEV 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2022/platinum-4wd/
+Ford,F-150 Lightning,2023,4WD,258,rated,17309,2023 Ford F-150 (Super Crew) Lightning BEV PU/CC 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2023/4wd/
+Ford,F-150 Lightning,2023,4WD Extended Range,259,rated,17309,2023 Ford F-150 (Super Crew) Lightning BEV PU/CC 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2023/4wd-extended-range/
+Ford,F-150 Lightning,2023,Platinum 4WD,260,rated,17309,2023 Ford F-150 (Super Crew) Lightning BEV PU/CC 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2023/platinum-4wd/
+Ford,F-150 Lightning,2024,4WD,443,rated,19132,2024 Ford F-150 (Super Crew) Lightning BEV PU/CC 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2024/4wd/
+Ford,F-150 Lightning,2024,4WD Extended Range,454,rated,19132,2024 Ford F-150 (Super Crew) Lightning BEV PU/CC 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2024/4wd-extended-range/
+Ford,F-150 Lightning,2024,Platinum 4WD,445,rated,19132,2024 Ford F-150 (Super Crew) Lightning BEV PU/CC 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2024/platinum-4wd/
+Ford,F-150 Lightning,2024,PRO 4WD Extended Range,444,rated,19132,2024 Ford F-150 (Super Crew) Lightning BEV PU/CC 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2024/pro-4wd-extended-range/
+Ford,F-150 Lightning,2025,4WD ER1,698,rated,20316,2025 Ford F-150 (Super Crew) Lightning BEV PU/CC 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2025/4wd-er1/
+Ford,F-150 Lightning,2025,4WD ER2,700,rated,20316,2025 Ford F-150 (Super Crew) Lightning BEV PU/CC 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2025/4wd-er2/
+Ford,F-150 Lightning,2025,4WD PRO ER1,701,rated,20316,2025 Ford F-150 (Super Crew) Lightning BEV PU/CC 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2025/4wd-pro-er1/
+Ford,F-150 Lightning,2025,4WD SR,699,rated,20316,2025 Ford F-150 (Super Crew) Lightning BEV PU/CC 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2025/4wd-sr/
+Ford,F-150 Lightning,2025,Platinum 4WD,702,rated,20316,2025 Ford F-150 (Super Crew) Lightning BEV PU/CC 4WD,5,4,5,4,12.7,2026-11-25,https://trimindex.com/vehicles/ford/f-150-lightning/2025/platinum-4wd/
+Ford,Mustang Mach-E,2021,AWD,84,rated,15438,2021 Ford Mustang Mach-E SUV AWD,,,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2021/awd/
+Ford,Mustang Mach-E,2021,AWD Extended,86,rated,15438,2021 Ford Mustang Mach-E SUV AWD,,,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2021/awd-extended/
+Ford,Mustang Mach-E,2021,GT,85,rated,15438,2021 Ford Mustang Mach-E SUV AWD,,,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2021/gt/
+Ford,Mustang Mach-E,2021,GT Performance,87,rated,15438,2021 Ford Mustang Mach-E SUV AWD,,,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2021/gt-performance/
+Ford,Mustang Mach-E,2021,RWD,88,rated,15399,2021 Ford Mustang Mach-E SUV RWD,,,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2021/rwd/
+Ford,Mustang Mach-E,2021,RWD California Route 1,89,rated,15399,2021 Ford Mustang Mach-E SUV RWD,,,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2021/rwd-california-route-1/
+Ford,Mustang Mach-E,2021,RWD Extended,90,rated,15399,2021 Ford Mustang Mach-E SUV RWD,,,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2021/rwd-extended/
+Ford,Mustang Mach-E,2022,AWD,151,rated,16398,2022 Ford Mustang Mach-E SUV AWD,,,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/awd/
+Ford,Mustang Mach-E,2022,AWD Extended,152,rated,16398,2022 Ford Mustang Mach-E SUV AWD,,,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/awd-extended/
+Ford,Mustang Mach-E,2022,California Route 1 Extended Range AWD,153,rated,16398,2022 Ford Mustang Mach-E SUV AWD,,,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/cal-rt-1-er-awd/
+Ford,Mustang Mach-E,2022,California Route 1 Extended Range RWD,154,rated,16362,2022 Ford Mustang Mach-E SUV RWD,,,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/cal-rt-1-er-rwd/
+Ford,Mustang Mach-E,2022,GT,155,rated,16398,2022 Ford Mustang Mach-E SUV AWD,,,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/gt/
+Ford,Mustang Mach-E,2022,GT Performance,156,rated,16398,2022 Ford Mustang Mach-E SUV AWD,,,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/gt-performance/
+Ford,Mustang Mach-E,2022,RWD,157,rated,16362,2022 Ford Mustang Mach-E SUV RWD,,,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/rwd/
+Ford,Mustang Mach-E,2022,RWD Extended,158,rated,16362,2022 Ford Mustang Mach-E SUV RWD,,,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2022/rwd-extended/
+Ford,Mustang Mach-E,2023,AWD,261,rated,17331,2023 Ford Mustang Mach-E BEV SUV AWD,,,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/awd/
+Ford,Mustang Mach-E,2023,AWD Extended,262,rated,17331,2023 Ford Mustang Mach-E BEV SUV AWD,,,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/awd-extended/
+Ford,Mustang Mach-E,2023,California Route 1 Extended Range AWD,263,rated,17331,2023 Ford Mustang Mach-E BEV SUV AWD,,,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/mustang-mach-e-cal-rt-1-er-awd/
+Ford,Mustang Mach-E,2023,GT,265,rated,17331,2023 Ford Mustang Mach-E BEV SUV AWD,,,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/gt/
+Ford,Mustang Mach-E,2023,GT Performance,264,rated,17331,2023 Ford Mustang Mach-E BEV SUV AWD,,,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/gt-performance/
+Ford,Mustang Mach-E,2023,RWD,266,rated,17330,2023 Ford Mustang Mach-E BEV SUV RWD,,,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/rwd/
+Ford,Mustang Mach-E,2023,RWD Extended,267,rated,17330,2023 Ford Mustang Mach-E BEV SUV RWD,,,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/rwd-extended/
+Ford,Mustang Mach-E,2023,RWD LFP,268,rated,17330,2023 Ford Mustang Mach-E BEV SUV RWD,,,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2023/rwd-lfp/
+Ford,Mustang Mach-E,2024,AWD,446,rated,19152,2024 Ford Mustang Mach-E BEV SUV AWD,5,4,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2024/awd/
+Ford,Mustang Mach-E,2024,AWD Extended,447,rated,19152,2024 Ford Mustang Mach-E BEV SUV AWD,5,4,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2024/awd-extended/
+Ford,Mustang Mach-E,2024,GT,448,rated,19152,2024 Ford Mustang Mach-E BEV SUV AWD,5,4,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2024/gt/
+Ford,Mustang Mach-E,2024,Rally,449,rated,19152,2024 Ford Mustang Mach-E BEV SUV AWD,5,4,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2024/rally/
+Ford,Mustang Mach-E,2024,RWD,450,rated,19151,2024 Ford Mustang Mach-E BEV SUV RWD,5,4,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2024/rwd/
+Ford,Mustang Mach-E,2024,RWD Extended,451,rated,19151,2024 Ford Mustang Mach-E BEV SUV RWD,5,4,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2024/rwd-extended/
+Ford,Mustang Mach-E,2025,AWD,703,rated,20342,2025 Ford Mustang Mach-E BEV SUV AWD,5,4,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2025/awd/
+Ford,Mustang Mach-E,2025,AWD Extended,704,rated,20342,2025 Ford Mustang Mach-E BEV SUV AWD,5,4,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2025/awd-extended/
+Ford,Mustang Mach-E,2025,GT,705,rated,20342,2025 Ford Mustang Mach-E BEV SUV AWD,5,4,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2025/gt/
+Ford,Mustang Mach-E,2025,Rally,706,rated,20342,2025 Ford Mustang Mach-E BEV SUV AWD,5,4,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2025/rally/
+Ford,Mustang Mach-E,2025,RWD,707,rated,20341,2025 Ford Mustang Mach-E BEV SUV RWD,5,4,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2025/rwd/
+Ford,Mustang Mach-E,2025,RWD Extended,708,rated,20341,2025 Ford Mustang Mach-E BEV SUV RWD,5,4,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2025/rwd-extended/
+Ford,Mustang Mach-E,2026,AWD,996,rated,21429,2026 FORD MUSTANG MACH-E BEV SUV BEV AWD,5,4,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2026/awd/
+Ford,Mustang Mach-E,2026,AWD Extended,995,rated,21429,2026 FORD MUSTANG MACH-E BEV SUV BEV AWD,5,4,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2026/awd-extended/
+Ford,Mustang Mach-E,2026,GT,999,rated,21429,2026 FORD MUSTANG MACH-E BEV SUV BEV AWD,5,4,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2026/gt/
+Ford,Mustang Mach-E,2026,Rally,997,rated,21429,2026 FORD MUSTANG MACH-E BEV SUV BEV AWD,5,4,5,5,8.6,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2026/rally/
+Ford,Mustang Mach-E,2026,RWD,998,rated,21428,2026 FORD MUSTANG MACH-E BEV SUV BEV RWD,5,4,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2026/rwd/
+Ford,Mustang Mach-E,2026,RWD Extended,1000,rated,21428,2026 FORD MUSTANG MACH-E BEV SUV BEV RWD,5,4,5,5,9.5,2026-11-25,https://trimindex.com/vehicles/ford/mustang-mach-e/2026/rwd-extended/
+Genesis,Electrified G80,2023,Electrified G80,334,not_rated,17081,2023 Genesis Electrified G80 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/genesis/g80/2023/electrified-g80/
+Genesis,Electrified G80,2024,Electrified G80,567,not_rated,19523,2024 Genesis Electrified G80 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/genesis/g80/2024/electrified-g80/
+Genesis,Electrified G80,2025,Electrified G80,859,not_rated,20551,2025 Genesis Electrified G80 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/genesis/g80/2025/electrified-g80/
+Genesis,Electrified G80,2026,Electrified G80,1131,not_rated,21123,2026 GENESIS ELECTRIFIED G80 4 DR BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/genesis/g80/2026/electrified-g80/
+Genesis,Electrified GV70,2023,Electrified GV70,3438,not_rated,18642,2023 Genesis Electrified GV70 SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/genesis/gv70/2023/electrified-gv70/
+Genesis,Electrified GV70,2024,Electrified GV70,568,not_rated,19529,2024 Genesis Electrified GV70 SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/genesis/gv70/2024/electrified-gv70/
+Genesis,Electrified GV70,2025,Electrified GV70,858,not_rated,20557,2025 Genesis Electrified GV70 SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/genesis/gv70/2025/electrified-gv70/
+Genesis,Electrified GV70,2026,AWD (19 inch Wheels),1132,not_rated,21125,2026 GENESIS ELECTRIFIED GV70 SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/genesis/gv70/2026/electrified-gv70-awd-19-inch-wheels/
+Genesis,Electrified GV70,2026,AWD (20 inch Wheels),1133,not_rated,21125,2026 GENESIS ELECTRIFIED GV70 SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/genesis/gv70/2026/electrified-gv70-awd-19-inch-wheels/
+Genesis,GV60,2023,Advance,335,not_rated,17083,2023 Genesis GV60 SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/genesis/gv60/2023/advance/
+Genesis,GV60,2023,Performance,336,not_rated,17083,2023 Genesis GV60 SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/genesis/gv60/2023/performance/
+Genesis,GV60,2024,Advanced (19 inch Wheels),569,rated,19527,2024 Genesis GV60 SUV AWD,5,4,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/genesis/gv60/2024/advanced-19-inch-wheels/
+Genesis,GV60,2024,Advanced (20 inch Wheels),572,rated,19527,2024 Genesis GV60 SUV AWD,5,4,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/genesis/gv60/2024/advanced-19-inch-wheels/
+Genesis,GV60,2024,Performance,570,rated,19527,2024 Genesis GV60 SUV AWD,5,4,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/genesis/gv60/2024/performance/
+Genesis,GV60,2024,Standard,571,rated,19526,2024 Genesis GV60 SUV RWD,5,4,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/genesis/gv60/2024/standard/
+Genesis,GV60,2025,AWD (19 inch Wheels),860,rated,20555,2025 Genesis GV60 SUV AWD,5,4,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/genesis/gv60/2025/awd-19-inch-wheels/
+Genesis,GV60,2025,AWD Advanced (20 inch Wheels),861,rated,20555,2025 Genesis GV60 SUV AWD,5,4,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/genesis/gv60/2025/awd-advanced-20-inch-wheels/
+Genesis,GV60,2025,AWD Performance,862,rated,20555,2025 Genesis GV60 SUV AWD,5,4,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/genesis/gv60/2025/awd-performance/
+Genesis,GV60,2025,RWD,863,rated,20554,2025 Genesis GV60 SUV RWD,5,4,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/genesis/gv60/2025/rwd/
+Genesis,GV60,2026,AWD (19 inch Wheels),1137,rated,21131,2026 GENESIS GV60 SUV BEV AWD,5,4,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/genesis/gv60/2026/awd-19-inch-wheels/
+Genesis,GV60,2026,AWD Advanced (20 inch Wheels),1135,rated,21131,2026 GENESIS GV60 SUV BEV AWD,5,4,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/genesis/gv60/2026/awd-advanced-20-inch-wheels/
+Genesis,GV60,2026,AWD Performance,1134,rated,21131,2026 GENESIS GV60 SUV BEV AWD,5,4,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/genesis/gv60/2026/awd-performance/
+Genesis,GV60,2026,RWD,1136,rated,21130,2026 GENESIS GV60 SUV BEV RWD,5,4,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/genesis/gv60/2026/rwd/
+GMC,Hummer EV Pickup,2024,2M20,458,not_rated,19081,2024 GMC HUMMER EV PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2024/pickup-2m20/
+GMC,Hummer EV Pickup,2024,MT Tires,460,not_rated,19081,2024 GMC HUMMER EV PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2024/pickup/
+GMC,Hummer EV Pickup,2024,MT Tires 2M20,461,not_rated,19081,2024 GMC HUMMER EV PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2024/pickup-2m20/
+GMC,Hummer EV Pickup,2024,Pickup,459,not_rated,19081,2024 GMC HUMMER EV PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2024/pickup/
+GMC,Hummer EV Pickup,2025,2X,724,not_rated,20535,2025 GMC HUMMER EV PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2025/pickup-2x/
+GMC,Hummer EV Pickup,2025,3X,723,not_rated,20535,2025 GMC HUMMER EV PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2025/pickup-3x/
+GMC,Hummer EV Pickup,2025,MT Tires 2X,726,not_rated,20535,2025 GMC HUMMER EV PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2025/pickup-2x/
+GMC,Hummer EV Pickup,2025,MT Tires 3X,727,not_rated,20535,2025 GMC HUMMER EV PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2025/pickup-3x/
+GMC,Hummer EV SUV,2024,2M20,463,not_rated,19080,2024 GMC HUMMER EV SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2024/suv-2m20/
+GMC,Hummer EV SUV,2024,MT Tires,467,not_rated,19080,2024 GMC HUMMER EV SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2024/suv/
+GMC,Hummer EV SUV,2024,MT Tires 2M20,464,not_rated,19080,2024 GMC HUMMER EV SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2024/suv-2m20/
+GMC,Hummer EV SUV,2024,SUV,462,not_rated,19080,2024 GMC HUMMER EV SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2024/suv/
+GMC,Hummer EV SUV,2025,2X,725,not_rated,20534,2025 GMC HUMMER EV SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2025/suv-2x/
+GMC,Hummer EV SUV,2025,3X,728,not_rated,20534,2025 GMC HUMMER EV SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2025/suv-3x/
+GMC,Hummer EV SUV,2025,MT Tires 2X,729,not_rated,20534,2025 GMC HUMMER EV SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2025/suv-2x/
+GMC,Hummer EV SUV,2025,MT Tires 3X,730,not_rated,20534,2025 GMC HUMMER EV SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/gmc/hummer-ev/2025/suv-3x/
+GMC,Sierra EV,2025,EV,731,rated,20537,2025 GMC Sierra EV PU/CC AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/gmc/sierra/2025/ev/
+GMC,Sierra EV,2026,"14-mod battery, 11kW 15-mode charger",1014,rated,21850,2026 GMC SIERRA EV PU/CC BEV AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/gmc/sierra/2026/ev-14-mod-battery-11kw-15-mode-charger/
+GMC,Sierra EV,2026,"20-mod battery, 11kW 15-mode charger",1015,rated,21850,2026 GMC SIERRA EV PU/CC BEV AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/gmc/sierra/2026/ev-20-mod-battery-11kw-15-mode-charger/
+GMC,Sierra EV,2026,"20-mod battery, 19kW 15-mode charger",1016,rated,21850,2026 GMC SIERRA EV PU/CC BEV AWD,5,5,5,4,11.1,2026-11-25,https://trimindex.com/vehicles/gmc/sierra/2026/ev-20-mod-battery-11kw-15-mode-charger/
+Honda,Prologue,2024,AWD Elite,564,rated,19995,2024 Honda Prologue EV SUV AWD,5,5,5,4,10.5,2026-11-25,https://trimindex.com/vehicles/honda/prologue/2024/awd-elite/
+Honda,Prologue,2024,AWD Touring,566,rated,19995,2024 Honda Prologue EV SUV AWD,5,5,5,4,10.5,2026-11-25,https://trimindex.com/vehicles/honda/prologue/2024/awd-touring/
+Honda,Prologue,2024,FWD,565,rated,19994,2024 Honda Prologue EV SUV FWD,5,5,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/honda/prologue/2024/fwd/
+Honda,Prologue,2025,AWD Elite,855,rated,20781,2025 Honda Prologue EV SUV AWD,5,5,5,4,10.5,2026-11-25,https://trimindex.com/vehicles/honda/prologue/2025/awd-elite/
+Honda,Prologue,2025,AWD Touring,857,rated,20781,2025 Honda Prologue EV SUV AWD,5,5,5,4,10.5,2026-11-25,https://trimindex.com/vehicles/honda/prologue/2025/awd-touring/
+Honda,Prologue,2025,FWD,856,rated,20780,2025 Honda Prologue EV SUV FWD,5,5,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/honda/prologue/2025/fwd/
+Honda,Prologue,2026,AWD,1130,rated,20907,2026 HONDA PROLOGUE SUV BEV AWD,5,5,5,4,10.5,2026-11-25,https://trimindex.com/vehicles/honda/prologue/2026/awd/
+Honda,Prologue,2026,FWD,1129,rated,20906,2026 HONDA PROLOGUE SUV BEV FWD,5,5,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/honda/prologue/2026/fwd/
+Hyundai,Ioniq 5,2022,AWD (Long Range),140,rated,16597,2022 Hyundai Ioniq 5 SUV AWD,5,4,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2022/awd-long-range/
+Hyundai,Ioniq 5,2022,RWD (Long Range),141,rated,16595,2022 Hyundai Ioniq 5 SUV RWD,,4,5,,,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2022/rwd-long-range/
+Hyundai,Ioniq 5,2022,RWD (Standard Range),142,rated,16595,2022 Hyundai Ioniq 5 SUV RWD,,4,5,,,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2022/rwd-standard-range/
+Hyundai,Ioniq 5,2023,AWD (Long Range),3431,rated,18657,2023 Hyundai Ioniq 5 SUV AWD,5,4,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2023/awd-long-range/
+Hyundai,Ioniq 5,2023,RWD (Long Range),3432,rated,18656,2023 Hyundai Ioniq 5 SUV RWD,,4,5,,,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2023/rwd-long-range/
+Hyundai,Ioniq 5,2023,RWD (Standard Range),3433,rated,18656,2023 Hyundai Ioniq 5 SUV RWD,,4,5,,,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2023/rwd-standard-range/
+Hyundai,Ioniq 5,2024,Long range AWD,424,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2024/long-range-awd/
+Hyundai,Ioniq 5,2024,Long range RWD,423,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2024/long-range-rwd/
+Hyundai,Ioniq 5,2024,Standard range RWD,426,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2024/standard-range-rwd/
+Hyundai,Ioniq 5,2025,AWD (19 inch Wheels),673,rated,20577,2025 Hyundai Ioniq 5 SUV AWD,,,,5,8.3,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2025/awd-19-inch-wheels/
+Hyundai,Ioniq 5,2025,AWD (20 inch Wheels),674,rated,20577,2025 Hyundai Ioniq 5 SUV AWD,,,,5,8.3,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2025/awd-19-inch-wheels/
+Hyundai,Ioniq 5,2025,AWD XRT,676,rated,20577,2025 Hyundai Ioniq 5 SUV AWD,,,,5,8.3,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2025/awd-xrt/
+Hyundai,Ioniq 5,2025,N,675,not_rated,20578,2025 Hyundai Ioniq 5 N SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2025/n/
+Hyundai,Ioniq 5,2025,Robo taxi,677,rated,20576,2025 Hyundai Ioniq 5 SUV RWD,,,,5,8.4,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2025/robo-taxi/
+Hyundai,Ioniq 5,2025,RWD,678,rated,20576,2025 Hyundai Ioniq 5 SUV RWD,,,,5,8.4,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2025/rwd/
+Hyundai,Ioniq 5,2025,Standard range,679,rated,20576,2025 Hyundai Ioniq 5 SUV RWD,,,,5,8.4,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2025/standard-range/
+Hyundai,Ioniq 5,2026,AWD (19inch Wheels),977,rated,21153,2026 HYUNDAI IONIQ 5 SUV BEV AWD,5,4,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2026/awd-19inch-wheels/
+Hyundai,Ioniq 5,2026,AWD (20inch Wheels),975,rated,21153,2026 HYUNDAI IONIQ 5 SUV BEV AWD,5,4,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2026/awd-19inch-wheels/
+Hyundai,Ioniq 5,2026,AWD XRT,974,rated,21153,2026 HYUNDAI IONIQ 5 SUV BEV AWD,5,4,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2026/awd-xrt/
+Hyundai,Ioniq 5,2026,N,976,not_rated,21154,2026 HYUNDAI IONIQ 5 N SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2026/n/
+Hyundai,Ioniq 5,2026,Robo taxi,978,rated,21152,2026 HYUNDAI IONIQ 5 SUV BEV RWD,5,4,5,5,8.4,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2026/robo-taxi/
+Hyundai,Ioniq 5,2026,RWD,979,rated,21152,2026 HYUNDAI IONIQ 5 SUV BEV RWD,5,4,5,5,8.4,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2026/rwd/
+Hyundai,Ioniq 5,2026,Standard range,981,rated,21152,2026 HYUNDAI IONIQ 5 SUV BEV RWD,5,4,5,5,8.4,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-5/2026/standard-range/
+Hyundai,Ioniq 6,2023,Long range AWD (18 inch Wheels),246,rated,18927,2023 Hyundai Ioniq 6 4 DR AWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2023/long-range-awd-18-inch-wheels/
+Hyundai,Ioniq 6,2023,Long range AWD (20 inch Wheels),247,rated,18927,2023 Hyundai Ioniq 6 4 DR AWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2023/long-range-awd-18-inch-wheels/
+Hyundai,Ioniq 6,2023,Long range RWD (18 inch Wheels),248,rated,18926,2023 Hyundai Ioniq 6 4 DR RWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2023/long-range-rwd-18-inch-wheels/
+Hyundai,Ioniq 6,2023,Long range RWD (20 inch Wheels),250,rated,18926,2023 Hyundai Ioniq 6 4 DR RWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2023/long-range-rwd-18-inch-wheels/
+Hyundai,Ioniq 6,2023,Standard Range RWD,249,rated,18926,2023 Hyundai Ioniq 6 4 DR RWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2023/standard-range-rwd/
+Hyundai,Ioniq 6,2024,Long range AWD (18 inch Wheels),425,rated,19549,2024 Hyundai Ioniq 6 4 DR AWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2024/long-range-awd-18-inch-wheels/
+Hyundai,Ioniq 6,2024,Long range AWD (20 inch Wheels),427,rated,19549,2024 Hyundai Ioniq 6 4 DR AWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2024/long-range-awd-18-inch-wheels/
+Hyundai,Ioniq 6,2024,Long range RWD (18 inch Wheels),428,rated,19548,2024 Hyundai Ioniq 6 4 DR RWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2024/long-range-rwd-18-inch-wheels/
+Hyundai,Ioniq 6,2024,Long range RWD (20 inch Wheels),429,rated,19548,2024 Hyundai Ioniq 6 4 DR RWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2024/long-range-rwd-18-inch-wheels/
+Hyundai,Ioniq 6,2024,Standard Range RWD,430,rated,19548,2024 Hyundai Ioniq 6 4 DR RWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2024/standard-range-rwd/
+Hyundai,Ioniq 6,2025,AWD (18 inch Wheels),680,rated,20580,2025 Hyundai Ioniq 6 4 DR AWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2025/awd-18-inch-wheels/
+Hyundai,Ioniq 6,2025,AWD (20 inch Wheels),681,rated,20580,2025 Hyundai Ioniq 6 4 DR AWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2025/awd-18-inch-wheels/
+Hyundai,Ioniq 6,2025,RWD (18 inch Wheels),682,rated,20579,2025 Hyundai Ioniq 6 4 DR RWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2025/rwd-18-inch-wheels/
+Hyundai,Ioniq 6,2025,RWD (20 inch Wheels),683,rated,20579,2025 Hyundai Ioniq 6 4 DR RWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2025/rwd-18-inch-wheels/
+Hyundai,Ioniq 6,2025,Standard Range,684,rated,20579,2025 Hyundai Ioniq 6 4 DR RWD,5,4,5,5,6.7,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-6/2025/standard-range/
+Hyundai,Ioniq 9,2026,AWD,980,rated,21159,2026 HYUNDAI IONIQ 9 SUV BEV AWD,5,5,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-9/2026/awd/
+Hyundai,Ioniq 9,2026,AWD Performance,982,rated,21159,2026 HYUNDAI IONIQ 9 SUV BEV AWD,5,5,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-9/2026/awd-performance/
+Hyundai,Ioniq 9,2026,RWD,983,rated,21158,2026 HYUNDAI IONIQ 9 SUV BEV RWD,5,5,5,5,10.1,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq-9/2026/rwd/
+Hyundai,Ioniq Electric,2020,Electric,23,not_rated,14407,2020 Hyundai Ioniq Electric 4 DR FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq/2020/electric/
+Hyundai,Ioniq Electric,2021,Electric,81,not_rated,15702,2021 Hyundai Ioniq EV 4 DR FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/ioniq/2021/electric/
+Hyundai,Kona Electric,2020,Electric,24,not_rated,14412,2020 Hyundai Kona Electric SUV FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/kona/2020/electric/
+Hyundai,Kona Electric,2021,Electric,82,not_rated,15691,2021 Hyundai Kona EV SUV FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/kona/2021/electric/
+Hyundai,Kona Electric,2022,Electric,143,not_rated,15968,2022 Hyundai Kona Electric SUV FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/kona/2022/electric/
+Hyundai,Kona Electric,2023,Electric,251,rated,18648,2023 Hyundai Kona Electric SUV FWD,,4,5,,,2026-11-25,https://trimindex.com/vehicles/hyundai/kona/2023/electric/
+Hyundai,Kona Electric,2024,Long Range,431,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/kona/2024/electric-long-range/
+Hyundai,Kona Electric,2024,Standard Range,432,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/kona/2024/electric-standard-range/
+Hyundai,Kona Electric,2025,(17 inch Wheels),686,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/kona/2025/electric-17-inch-wheels/
+Hyundai,Kona Electric,2025,(19 inch Wheels),685,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/kona/2025/electric-17-inch-wheels/
+Hyundai,Kona Electric,2025,Standard Range,687,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/hyundai/kona/2025/electric-standard-range/
+Jaguar,I-Pace,2020,I-Pace,66,not_rated,14209,2020 Jaguar I-PACE SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/jaguar/i-pace/2020/i-pace/
+Jaguar,I-Pace,2021,EV400,116,not_rated,15208,2021 Jaguar I-PACE SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/jaguar/i-pace/2021/ev400/
+Jaguar,I-Pace,2022,EV400,3439,not_rated,16965,2022 Jaguar I-PACE SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/jaguar/i-pace/2022/ev400/
+Jaguar,I-Pace,2023,EV400 (20 inch tires),340,not_rated,18935,2023 Jaguar I-PACE SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/jaguar/i-pace/2023/ev400-20-inch-tires/
+Jaguar,I-Pace,2023,EV400 (22 inch tires),341,not_rated,18935,2023 Jaguar I-PACE SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/jaguar/i-pace/2023/ev400-20-inch-tires/
+Jaguar,I-Pace,2024,EV400 (20 inch tires),578,not_rated,19962,2024 Jaguar I-PACE SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/jaguar/i-pace/2024/ev400-20-inch-tires/
+Jaguar,I-Pace,2024,EV400 (22 inch tires),579,not_rated,19962,2024 Jaguar I-PACE SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/jaguar/i-pace/2024/ev400-20-inch-tires/
+Kia,EV6,2022,AWD (Long Range),144,rated,16606,2022 Kia EV6 SUV AWD,,5,5,,,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2022/awd-long-range/
+Kia,EV6,2022,RWD (Long Range),146,rated,16603,2022 Kia EV6 SUV RWD,,5,5,,,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2022/rwd-long-range/
+Kia,EV6,2022,RWD (Standard Range),145,rated,16603,2022 Kia EV6 SUV RWD,,5,5,,,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2022/rwd-standard-range/
+Kia,EV6,2023,AWD GT,252,rated,18804,2023 Kia EV6 SUV AWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2023/awd-gt/
+Kia,EV6,2023,Long Range AWD (19 inch tires),253,rated,18804,2023 Kia EV6 SUV AWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2023/long-range-awd-19-inch-tires/
+Kia,EV6,2023,Long Range AWD (20 inch tires),254,rated,18804,2023 Kia EV6 SUV AWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2023/long-range-awd-19-inch-tires/
+Kia,EV6,2023,Long Range RWD,255,rated,18803,2023 Kia EV6 SUV RWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2023/long-range-rwd/
+Kia,EV6,2023,Standard Range RWD,256,rated,18803,2023 Kia EV6 SUV RWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2023/standard-range-rwd/
+Kia,EV6,2024,AWD GT,433,rated,19258,2024 Kia EV6 SUV AWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2024/awd-gt/
+Kia,EV6,2024,Long Range AWD (19 inch Wheels),434,rated,19258,2024 Kia EV6 SUV AWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2024/long-range-awd-19-inch-wheels/
+Kia,EV6,2024,Long Range AWD (20 inch Wheels),436,rated,19258,2024 Kia EV6 SUV AWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2024/long-range-awd-19-inch-wheels/
+Kia,EV6,2024,Long Range RWD,435,rated,19257,2024 Kia EV6 SUV RWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2024/long-range-rwd/
+Kia,EV6,2024,Standard Range RWD,437,rated,19257,2024 Kia EV6 SUV RWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2024/standard-range-rwd/
+Kia,EV6,2025,AWD GT,688,rated,20736,2025 Kia EV6 SUV AWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2025/awd-gt/
+Kia,EV6,2025,Long Range AWD (19 inch Wheels),689,rated,20736,2025 Kia EV6 SUV AWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2025/long-range-awd-19-inch-wheels/
+Kia,EV6,2025,Long Range AWD (20 inch Wheels),691,rated,20736,2025 Kia EV6 SUV AWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2025/long-range-awd-19-inch-wheels/
+Kia,EV6,2025,Long Range RWD,690,rated,20735,2025 Kia EV6 SUV RWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2025/long-range-rwd/
+Kia,EV6,2025,Standard Range RWD,692,rated,20735,2025 Kia EV6 SUV RWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2025/standard-range-rwd/
+Kia,EV6,2026,AWD GT,984,rated,21168,2026 KIA EV6 SUV BEV AWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2026/awd-gt/
+Kia,EV6,2026,Long Range AWD (19 inch Wheels),985,rated,21168,2026 KIA EV6 SUV BEV AWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2026/long-range-awd-19-inch-wheels/
+Kia,EV6,2026,Long Range AWD (20 inch Wheels),987,rated,21168,2026 KIA EV6 SUV BEV AWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2026/long-range-awd-19-inch-wheels/
+Kia,EV6,2026,Long Range RWD,986,rated,21169,2026 KIA EV6 SUV BEV RWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2026/long-range-rwd/
+Kia,EV6,2026,Standard Range RWD,988,rated,21169,2026 KIA EV6 SUV BEV RWD,5,5,5,5,8.2,2026-11-25,https://trimindex.com/vehicles/kia/ev6/2026/standard-range-rwd/
+Kia,EV9,2024,Long Range AWD,442,rated,19274,2024 Kia EV9 SUV AWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/kia/ev9/2024/long-range-awd/
+Kia,EV9,2024,Long Range AWD GT-Line,438,rated,19274,2024 Kia EV9 SUV AWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/kia/ev9/2024/long-range-awd-gt-line/
+Kia,EV9,2024,Long Range RWD,440,rated,19273,2024 Kia EV9 SUV RWD,5,4,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/kia/ev9/2024/long-range-rwd/
+Kia,EV9,2024,Standard Range RWD,439,rated,19273,2024 Kia EV9 SUV RWD,5,4,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/kia/ev9/2024/standard-range-rwd/
+Kia,EV9,2025,Long Range AWD,693,rated,20738,2025 Kia EV9 SUV AWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/kia/ev9/2025/long-range-awd/
+Kia,EV9,2025,Long Range AWD GT-Line,694,rated,20738,2025 Kia EV9 SUV AWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/kia/ev9/2025/long-range-awd-gt-line/
+Kia,EV9,2025,Long Range RWD,695,rated,20737,2025 Kia EV9 SUV RWD,5,4,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/kia/ev9/2025/long-range-rwd/
+Kia,EV9,2025,Standard Range RWD,696,rated,20737,2025 Kia EV9 SUV RWD,5,4,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/kia/ev9/2025/standard-range-rwd/
+Kia,EV9,2026,GT,989,rated,21170,2026 KIA EV9 SUV BEV AWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/kia/ev9/2026/gt/
+Kia,EV9,2026,Long Range AWD,990,rated,21170,2026 KIA EV9 SUV BEV AWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/kia/ev9/2026/long-range-awd/
+Kia,EV9,2026,Long Range AWD GT-Line,991,rated,21170,2026 KIA EV9 SUV BEV AWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/kia/ev9/2026/long-range-awd-gt-line/
+Kia,EV9,2026,Long Range RWD,992,rated,21171,2026 KIA EV9 SUV BEV RWD,5,4,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/kia/ev9/2026/long-range-rwd/
+Kia,EV9,2026,Standard Range RWD,993,rated,21171,2026 KIA EV9 SUV BEV RWD,5,4,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/kia/ev9/2026/standard-range-rwd/
+Kia,Niro EV,2020,Electric,25,not_rated,14395,2020 Kia Niro Electric SUV FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/kia/niro/2020/electric/
+Kia,Niro EV,2021,Electric,83,not_rated,15644,2021 Kia Niro Electric SUV FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/kia/niro/2021/electric/
+Kia,Niro EV,2022,Electric,147,rated,16602,2022 Kia Niro Electric SUV FWD,5,4,5,5,10.1,2026-11-25,https://trimindex.com/vehicles/kia/niro/2022/electric/
+Kia,Niro EV,2023,Electric,257,not_rated,18802,2023 Kia Niro EV SUV FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/kia/niro/2023/electric/
+Kia,Niro EV,2024,Electric,441,not_rated,19256,2024 Kia Niro EV SUV FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/kia/niro/2024/electric/
+Kia,Niro EV,2025,Electric,697,not_rated,20734,2025 Kia Niro EV SUV FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/kia/niro/2025/electric/
+Kia,Niro EV,2026,Electric,994,not_rated,21176,2026 KIA NIRO ELECTRIC SUV BEV FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/kia/niro/2026/electric/
+Kia,Soul EV,2020,Electric,26,not_rated,14123,2020 Kia Soul Electric SUV FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/kia/soul/2020/electric/
+Lucid,Air,2022,Dream P AWD w/19 inch wheels,132,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/air/2022/dream-p-awd-w-19-inch-wheels/
+Lucid,Air,2022,Dream P AWD w/21 inch wheels,134,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/air/2022/dream-p-awd-w-19-inch-wheels/
+Lucid,Air,2022,Dream R AWD w/19 inch wheels,133,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/air/2022/dream-r-awd-w-19-inch-wheels/
+Lucid,Air,2022,Dream R AWD w/21 inch wheels,136,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/air/2022/dream-r-awd-w-19-inch-wheels/
+Lucid,Air,2022,G Touring AWD w/19 inch wheels,135,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/air/2022/g-touring-awd-w-19-inch-wheels/
+Lucid,Air,2022,G Touring AWD w/21 inch wheels,137,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/air/2022/g-touring-awd-w-19-inch-wheels/
+Lucid,Air,2023,G Touring XR AWD with 19 inch wheels,233,rated,18816,2023 Lucid Air 4 DR 4WD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2023/g-touring-xr-awd-with-19-inch-wheels/
+Lucid,Air,2023,G Touring XR AWD with 20 inch wheels,234,rated,18816,2023 Lucid Air 4 DR 4WD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2023/g-touring-xr-awd-with-19-inch-wheels/
+Lucid,Air,2023,G Touring XR AWD with 21 inch wheels,235,rated,18816,2023 Lucid Air 4 DR 4WD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2023/g-touring-xr-awd-with-19-inch-wheels/
+Lucid,Air,2023,GT P AWD with 21 inch wheels,236,rated,18816,2023 Lucid Air 4 DR 4WD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2023/gt-p-awd-with-21-inch-wheels/
+Lucid,Air,2023,Pure AWD with 19 inch wheels,237,rated,18816,2023 Lucid Air 4 DR 4WD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2023/pure-awd-with-19-inch-wheels/
+Lucid,Air,2023,Pure AWD with 20 inch wheels,238,rated,18816,2023 Lucid Air 4 DR 4WD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2023/pure-awd-with-19-inch-wheels/
+Lucid,Air,2023,Touring AWD with 19 inch wheels,239,rated,18816,2023 Lucid Air 4 DR 4WD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2023/touring-awd-with-19-inch-wheels/
+Lucid,Air,2023,Touring AWD with 20 inch wheels,240,rated,18816,2023 Lucid Air 4 DR 4WD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2023/touring-awd-with-19-inch-wheels/
+Lucid,Air,2023,Touring AWD with 21 inch wheels,241,rated,18816,2023 Lucid Air 4 DR 4WD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2023/touring-awd-with-19-inch-wheels/
+Lucid,Air,2024,G Touring XR AWD with 19 inch wheels,410,rated,19982,2024 Lucid Air 4 DR AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2024/g-touring-xr-awd-with19-inch-wheels/
+Lucid,Air,2024,G Touring XR AWD with 20 inch wheels,411,rated,19982,2024 Lucid Air 4 DR AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2024/g-touring-xr-awd-with19-inch-wheels/
+Lucid,Air,2024,G Touring XR AWD with 21 inch wheels,409,rated,19982,2024 Lucid Air 4 DR AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2024/g-touring-xr-awd-with19-inch-wheels/
+Lucid,Air,2024,Pure RWD with 19 inch wheels,413,rated,19981,2024 Lucid Air 4 DR RWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2024/pure-rwd-with-19-inch-wheels/
+Lucid,Air,2024,Pure RWD with 20 inch wheels,412,rated,19981,2024 Lucid Air 4 DR RWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2024/pure-rwd-with-19-inch-wheels/
+Lucid,Air,2024,Sapphire AWD,414,rated,19982,2024 Lucid Air 4 DR AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2024/sapphire-awd/
+Lucid,Air,2024,Touring AWD with 19 inch wheels,415,rated,19982,2024 Lucid Air 4 DR AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2024/touring-awd-with-19-inch-wheels/
+Lucid,Air,2024,Touring AWD with 20 inch wheels,416,rated,19982,2024 Lucid Air 4 DR AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2024/touring-awd-with-19-inch-wheels/
+Lucid,Air,2024,Touring AWD with 21inch wheels,421,rated,19982,2024 Lucid Air 4 DR AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2024/touring-awd-with-19-inch-wheels/
+Lucid,Air,2025,G Touring XR AWD with 19 inch wheels,644,rated,20714,2025 Lucid Air 4 DR AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2025/g-touring-xr-awd-with-19-inch-wheels/
+Lucid,Air,2025,G Touring XR AWD with 20 inch wheels,645,rated,20714,2025 Lucid Air 4 DR AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2025/g-touring-xr-awd-with-19-inch-wheels/
+Lucid,Air,2025,G Touring XR AWD with 21 inch wheels,646,rated,20714,2025 Lucid Air 4 DR AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2025/g-touring-xr-awd-with-19-inch-wheels/
+Lucid,Air,2025,Pure RWD with 19 inch wheels,647,rated,20713,2025 Lucid Air 4 DR RWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2025/pure-rwd-with-19-inch-wheels/
+Lucid,Air,2025,Pure RWD with 20 inch wheels,648,rated,20713,2025 Lucid Air 4 DR RWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2025/pure-rwd-with-19-inch-wheels/
+Lucid,Air,2025,Sapphire AWD,670,rated,20714,2025 Lucid Air 4 DR AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2025/sapphire-awd/
+Lucid,Air,2025,Touring AWD with 19 inch wheels,669,rated,20714,2025 Lucid Air 4 DR AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2025/touring-awd-with-19-inch-wheels/
+Lucid,Air,2025,Touring AWD with 20 inch wheels,649,rated,20714,2025 Lucid Air 4 DR AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2025/touring-awd-with-19-inch-wheels/
+Lucid,Air,2025,Touring AWD with 21 inch wheels,650,rated,20714,2025 Lucid Air 4 DR AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2025/touring-awd-with-19-inch-wheels/
+Lucid,Air,2026,G Touring XR AWD with 19 inch wheels,950,rated,21106,2026 LUCID AIR 4 DR BEV AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2026/g-touring-xr-awd-with19-inch-wheels/
+Lucid,Air,2026,G Touring XR AWD with 20 inch wheels,948,rated,21106,2026 LUCID AIR 4 DR BEV AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2026/g-touring-xr-awd-with19-inch-wheels/
+Lucid,Air,2026,G Touring XR AWD with 21 inch wheels,949,rated,21106,2026 LUCID AIR 4 DR BEV AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2026/g-touring-xr-awd-with19-inch-wheels/
+Lucid,Air,2026,Pure RWD with 19 inch wheels,951,rated,21105,2026 LUCID AIR 4 DR BEV RWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2026/pure-rwd-with-19-inch-wheels/
+Lucid,Air,2026,Pure RWD with 20 inch wheels,952,rated,21105,2026 LUCID AIR 4 DR BEV RWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2026/pure-rwd-with-19-inch-wheels/
+Lucid,Air,2026,Sapphire AWD,953,rated,21106,2026 LUCID AIR 4 DR BEV AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2026/sapphire-awd/
+Lucid,Air,2026,Touring AWD with 19 inch wheels,954,rated,21106,2026 LUCID AIR 4 DR BEV AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2026/touring-awd-with-19-inch-wheels/
+Lucid,Air,2026,Touring AWD with 20 inch wheels,956,rated,21106,2026 LUCID AIR 4 DR BEV AWD,5,5,5,5,5.2,2026-11-25,https://trimindex.com/vehicles/lucid/air/2026/touring-awd-with-19-inch-wheels/
+Lucid,Gravity,2025,GT w/20F21R wheels (2R),651,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2025/gt-w-20f21r-wheels-2r/
+Lucid,Gravity,2025,GT w/20F21R wheels (3R),652,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2025/gt-w-20f21r-wheels-3r/
+Lucid,Gravity,2025,GT w/21F22R wheels (2R),653,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2025/gt-w-20f21r-wheels-2r/
+Lucid,Gravity,2025,GT w/21F22R wheels (3R),654,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2025/gt-w-20f21r-wheels-3r/
+Lucid,Gravity,2025,GT w/22F23R wheels (2R),655,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2025/gt-w-20f21r-wheels-2r/
+Lucid,Gravity,2025,GT w/22F23R wheels (3R),656,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2025/gt-w-20f21r-wheels-3r/
+Lucid,Gravity,2026,Dream w/20F21R wheels (3R),955,not_rated,21107,2026 LUCID GRAVITY SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2026/dream-w-20f21r-wheels-3r/
+Lucid,Gravity,2026,Dream w/21F22R wheels (3R),957,not_rated,21107,2026 LUCID GRAVITY SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2026/dream-w-20f21r-wheels-3r/
+Lucid,Gravity,2026,Dream w/22F23R wheels (3R),958,not_rated,21107,2026 LUCID GRAVITY SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2026/dream-w-20f21r-wheels-3r/
+Lucid,Gravity,2026,GT w/20F21R wheels (2R),959,not_rated,21107,2026 LUCID GRAVITY SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2026/gt-w-20f21r-wheels-2r/
+Lucid,Gravity,2026,GT w/20F21R wheels (3R),960,not_rated,21107,2026 LUCID GRAVITY SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2026/gt-w-20f21r-wheels-3r/
+Lucid,Gravity,2026,GT w/21F22R wheels (2R),961,not_rated,21107,2026 LUCID GRAVITY SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2026/gt-w-20f21r-wheels-2r/
+Lucid,Gravity,2026,GT w/21F22R wheels (3R),962,not_rated,21107,2026 LUCID GRAVITY SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2026/gt-w-20f21r-wheels-3r/
+Lucid,Gravity,2026,GT w/22F23R wheels (2R),965,not_rated,21107,2026 LUCID GRAVITY SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2026/gt-w-20f21r-wheels-2r/
+Lucid,Gravity,2026,GT w/22F23R wheels (3R),964,not_rated,21107,2026 LUCID GRAVITY SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2026/gt-w-20f21r-wheels-3r/
+Lucid,Gravity,2026,Touring w/20F21R wheels,963,not_rated,21107,2026 LUCID GRAVITY SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/lucid/gravity/2026/touring-w-20f21r-wheels/
+Mazda,MX-30,2022,MX-30,202,rated,17024,2022 Mazda MX-30 5 HB FWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/mazda/mx-30/2022/mx-30/
+Mazda,MX-30,2023,MX-30,333,rated,17239,2023 Mazda MX-30 5 HB FWD,,5,,4,11.6,2026-11-25,https://trimindex.com/vehicles/mazda/mx-30/2023/mx-30/
+Mercedes-Benz,CLA,2026,250 Plus with EQ Tech,1070,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/cla-class/2026/cla250-plus-with-eq-tech/
+Mercedes-Benz,CLA,2026,250 Plus with EQ Tech (R22),1069,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/cla-class/2026/cla250-plus-with-eq-tech-r22/
+Mercedes-Benz,CLA,2026,350 4matic with EQ Tech,1071,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/cla-class/2026/cla350-4matic-with-eq-tech/
+Mercedes-Benz,EQB,2022,300 4matic,169,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqb/2022/300-4matic/
+Mercedes-Benz,EQB,2022,350 4matic,171,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqb/2022/350-4matic/
+Mercedes-Benz,EQB,2023,250 Plus,3434,not_rated,18477,2023 Mercedes-Benz EQB SUV FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqb/2023/250-plus/
+Mercedes-Benz,EQB,2023,300 4matic,3435,not_rated,18478,2023 Mercedes-Benz EQB SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqb/2023/300-4matic/
+Mercedes-Benz,EQB,2023,350 4matic,3436,not_rated,18478,2023 Mercedes-Benz EQB SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqb/2023/350-4matic/
+Mercedes-Benz,EQB,2024,250 Plus,501,not_rated,19615,2024 Mercedes-Benz EQB SUV FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqb/2024/250-plus/
+Mercedes-Benz,EQB,2024,300 4matic,502,not_rated,19616,2024 Mercedes-Benz EQB SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqb/2024/300-4matic/
+Mercedes-Benz,EQB,2024,350 4matic,503,not_rated,19616,2024 Mercedes-Benz EQB SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqb/2024/350-4matic/
+Mercedes-Benz,EQB,2025,250 Plus,772,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqb/2025/250-plus/
+Mercedes-Benz,EQB,2025,300 4matic,773,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqb/2025/300-4matic/
+Mercedes-Benz,EQB,2025,350 4matic,776,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqb/2025/350-4matic/
+Mercedes-Benz,EQE Sedan,2024,350 4matic,504,not_rated,19618,2024 Mercedes-Benz EQE 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/350-4matic/
+Mercedes-Benz,EQE Sedan,2024,350 Plus,506,not_rated,19617,2024 Mercedes-Benz EQE 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/350-plus/
+Mercedes-Benz,EQE Sedan,2024,500 4matic,508,not_rated,19618,2024 Mercedes-Benz EQE 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/500-4matic/
+Mercedes-Benz,EQE Sedan,2024,AMG EQE 4matic Plus,500,not_rated,19618,2024 Mercedes-Benz EQE 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/amg-eqe-4matic-plus/
+Mercedes-Benz,EQE Sedan,2025,350 4matic,775,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/350-4matic/
+Mercedes-Benz,EQE Sedan,2025,350 Plus,777,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/350-plus/
+Mercedes-Benz,EQE Sedan,2025,500 4matic,779,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/500-4matic/
+Mercedes-Benz,EQE Sedan,2025,AMG EQE 4matic Plus,770,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/amg-eqe-4matic-plus/
+Mercedes-Benz,EQE Sedan,2026,320 4matic,1072,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2026/320-4matic/
+Mercedes-Benz,EQE Sedan,2026,320 Plus,1075,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2026/320-plus/
+Mercedes-Benz,EQE Sedan,2026,AMG EQE 4matic Plus,1067,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2026/amg-eqe-4matic-plus/
+Mercedes-Benz,EQE SUV,2024,350 4matic,505,not_rated,19641,2024 Mercedes-Benz EQE SUV SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/350-4matic-suv/
+Mercedes-Benz,EQE SUV,2024,350 Plus,507,not_rated,19640,2024 Mercedes-Benz EQE SUV SUV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/350-plus-suv/
+Mercedes-Benz,EQE SUV,2024,500 4matic,509,not_rated,19641,2024 Mercedes-Benz EQE SUV SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/500-4matic-suv/
+Mercedes-Benz,EQE SUV,2024,AMG EQE 4matic Plus,498,not_rated,19641,2024 Mercedes-Benz EQE SUV SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2024/amg-eqe-4matic-plus-suv/
+Mercedes-Benz,EQE SUV,2025,350 4matic,774,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/350-4matic-suv/
+Mercedes-Benz,EQE SUV,2025,350 Plus,778,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/350-plus-suv/
+Mercedes-Benz,EQE SUV,2025,500 4matic,780,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/500-4matic-suv/
+Mercedes-Benz,EQE SUV,2025,AMG EQE 4matic Plus,769,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2025/amg-eqe-4matic-plus-suv/
+Mercedes-Benz,EQE SUV,2026,320 4matic,1073,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2026/320-4matic-suv/
+Mercedes-Benz,EQE SUV,2026,320 Plus,1074,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2026/320-plus-suv/
+Mercedes-Benz,EQE SUV,2026,AMG EQE 4matic Plus,1068,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqe/2026/amg-eqe-4matic-plus-suv/
+Mercedes-Benz,EQS Sedan,2022,450 Plus,170,not_rated,16770,2022 Mercedes-Benz EQS 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2022/450-plus/
+Mercedes-Benz,EQS Sedan,2022,580 4matic,172,not_rated,16793,2022 Mercedes-Benz EQS 4 DR 4WD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2022/580-4matic/
+Mercedes-Benz,EQS Sedan,2022,AMG EQS 4matic Plus,168,not_rated,16793,2022 Mercedes-Benz EQS 4 DR 4WD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2022/amg-eqs-4matic-plus/
+Mercedes-Benz,EQS Sedan,2023,450 4matic,287,not_rated,18454,2023 Mercedes-Benz EQS 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2023/450-4matic/
+Mercedes-Benz,EQS Sedan,2024,450 4matic,511,not_rated,19624,2024 Mercedes-Benz EQS 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/450-4matic/
+Mercedes-Benz,EQS Sedan,2024,450 Plus,512,not_rated,19623,2024 Mercedes-Benz EQS 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/450-plus/
+Mercedes-Benz,EQS Sedan,2024,580 4matic,514,not_rated,19624,2024 Mercedes-Benz EQS 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/580-4matic/
+Mercedes-Benz,EQS Sedan,2024,AMG EQS 4matic Plus,499,not_rated,19624,2024 Mercedes-Benz EQS 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/amg-eqs-4matic-plus/
+Mercedes-Benz,EQS Sedan,2025,450 4matic,781,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/450-4matic/
+Mercedes-Benz,EQS Sedan,2025,450 Plus,783,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/450-plus/
+Mercedes-Benz,EQS Sedan,2025,580 4matic,785,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/580-4matic/
+Mercedes-Benz,EQS Sedan,2025,AMG EQS 4matic Plus,771,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/amg-eqs-4matic-plus/
+Mercedes-Benz,EQS Sedan,2026,450 4matic,1077,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2026/450-4matic/
+Mercedes-Benz,EQS Sedan,2026,450 Plus,1078,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2026/450-plus/
+Mercedes-Benz,EQS Sedan,2026,580 4matic,1080,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2026/580-4matic/
+Mercedes-Benz,EQS SUV,2023,450 4matic,288,not_rated,18456,2023 Mercedes-Benz EQS SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2023/450-4matic-suv/
+Mercedes-Benz,EQS SUV,2023,450 Plus,289,not_rated,18455,2023 Mercedes-Benz EQS SUV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2023/450-plus-suv/
+Mercedes-Benz,EQS SUV,2023,580 4matic,290,not_rated,18456,2023 Mercedes-Benz EQS SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2023/580-4matic-suv/
+Mercedes-Benz,EQS SUV,2024,450 4matic,510,not_rated,19646,2024 Mercedes-Benz EQS SUV SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/450-4matic-suv/
+Mercedes-Benz,EQS SUV,2024,450 Plus,513,not_rated,19645,2024 Mercedes-Benz EQS SUV SUV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/450-plus-suv/
+Mercedes-Benz,EQS SUV,2024,580 4matic,515,not_rated,19646,2024 Mercedes-Benz EQS SUV SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/580-4matic-suv/
+Mercedes-Benz,EQS SUV,2024,680 4matic Maybach,516,not_rated,19646,2024 Mercedes-Benz EQS SUV SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2024/680-4matic-maybach-suv/
+Mercedes-Benz,EQS SUV,2025,450 4matic,782,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/450-4matic-suv/
+Mercedes-Benz,EQS SUV,2025,450 Plus,784,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/450-plus-suv/
+Mercedes-Benz,EQS SUV,2025,580 4matic,786,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/580-4matic-suv/
+Mercedes-Benz,EQS SUV,2025,680 4matic Maybach,787,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2025/680-4matic-maybach-suv/
+Mercedes-Benz,EQS SUV,2026,400 4matic,1076,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2026/400-4matic-suv/
+Mercedes-Benz,EQS SUV,2026,550 4matic,1079,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2026/550-4matic-suv/
+Mercedes-Benz,EQS SUV,2026,680 4matic Maybach,1082,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/eqs/2026/680-4matic-maybach-suv/
+Mercedes-Benz,G 580 with EQ Technology,2025,G 580 with EQ Technology,788,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/g-class/2025/g-580-with-eq-technology/
+Mercedes-Benz,G 580 with EQ Technology,2026,G 580 with EQ Technology,1081,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/mercedes-benz/g-class/2026/g-580-with-eq-technology/
+MINI,Cooper SE,2020,Hardtop 2 door,65,not_rated,15188,2020 Mini Cooper SE 3 HB FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mini/cooper/2020/se-hardtop-2-door/
+MINI,Cooper SE,2021,Hardtop 2 door,114,not_rated,15262,2021 Mini Cooper SE 3 HB FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mini/cooper/2021/se-hardtop-2-door/
+MINI,Cooper SE,2022,Hardtop 2 door,203,not_rated,16137,2022 Mini Cooper SE 3 HB FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mini/cooper/2022/se-hardtop-2-door/
+MINI,Cooper SE,2023,Hardtop 2 door,337,not_rated,18374,2023 Mini Cooper SE 3 HB FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mini/cooper/2023/se-hardtop-2-door/
+MINI,Cooper SE,2024,Hardtop 2 door,573,not_rated,19237,2024 Mini Cooper SE 3 HB FWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mini/cooper/2024/se-hardtop-2-door/
+MINI,Countryman SE,2025,ALL4 (18 inch Wheels),864,not_rated,20812,2025 MINI Countryman SE 5 HB AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mini/countryman/2025/se-all4-18-inch-wheels/
+MINI,Countryman SE,2025,ALL4 (19 inch Wheels),865,not_rated,20812,2025 MINI Countryman SE 5 HB AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mini/countryman/2025/se-all4-18-inch-wheels/
+MINI,Countryman SE,2026,ALL4 (18 inch Wheels),1138,not_rated,21383,2026 MINI COUNTRYMAN SE 5 HB BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mini/countryman/2026/se-all4-18-inch-wheels/
+MINI,Countryman SE,2026,ALL4 (19 inch Wheels),1139,not_rated,21383,2026 MINI COUNTRYMAN SE 5 HB BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/mini/countryman/2026/se-all4-18-inch-wheels/
+Nissan,ARIYA,2023,ENG Plus/EVO Plus e-4ORCE 87kWh,319,rated,18416,2023 Nissan ARIYA SUV 4WD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2023/eng-plus-evo-plus-e-4orce-87kwh/
+Nissan,ARIYA,2023,Engage e-4ORCE 63kWh,320,rated,18416,2023 Nissan ARIYA SUV 4WD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2023/engage-e-4orce-63kwh/
+Nissan,ARIYA,2023,Engage FWD 63kWh,321,rated,18415,2023 Nissan ARIYA SUV 2WD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2023/engage-fwd-63kwh/
+Nissan,ARIYA,2023,EVO Plus/EMP Plus/PRM FWD 87kWh,322,rated,18415,2023 Nissan ARIYA SUV 2WD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2023/evo-plus-emp-plus-prm-fwd-87kwh/
+Nissan,ARIYA,2023,PLAT Plus e-4ORCE 87kWh 19,323,rated,18416,2023 Nissan ARIYA SUV 4WD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2023/plat-plus-e-4orce-87kwh-19/
+Nissan,ARIYA,2023,PLAT Plus e-4ORCE 87kWh 20,324,rated,18416,2023 Nissan ARIYA SUV 4WD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2023/plat-plus-e-4orce-87kwh-19/
+Nissan,ARIYA,2023,Venture Plus FWD 87kWh,325,rated,18415,2023 Nissan ARIYA SUV 2WD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2023/venture-plus-fwd-87kwh/
+Nissan,ARIYA,2024,Engage e-4ORCE 63kWh,551,rated,19586,2024 Nissan ARIYA SUV 4WD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2024/engage-e-4orce-63kwh/
+Nissan,ARIYA,2024,Engage FWD 63kWh,552,rated,19585,2024 Nissan ARIYA SUV 2WD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2024/engage-fwd-63kwh/
+Nissan,ARIYA,2024,Engage+/Evolve+ e-4ORCE 87kWh,553,rated,19586,2024 Nissan ARIYA SUV 4WD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2024/engage-evolve-e-4orce-87kwh/
+Nissan,ARIYA,2024,Evolve+/Empower+ FWD 87kWh,554,rated,19585,2024 Nissan ARIYA SUV 2WD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2024/evolve-empower-fwd-87kwh/
+Nissan,ARIYA,2024,Platinum+ e-4ORCE 87kWh 19in. Wheels,555,rated,19586,2024 Nissan ARIYA SUV 4WD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2024/platinum-e-4orce-87kwh-19in-wheels/
+Nissan,ARIYA,2024,Platinum+ e-4ORCE 87kWh 20in. Wheels,557,rated,19586,2024 Nissan ARIYA SUV 4WD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2024/platinum-e-4orce-87kwh-19in-wheels/
+Nissan,ARIYA,2024,Venture Plus FWD 87kWh,556,rated,19585,2024 Nissan ARIYA SUV 2WD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2024/venture-plus-fwd-87kwh/
+Nissan,ARIYA,2025,e-4ORCE 63kWh,842,rated,20765,2025 Nissan ARIYA SUV AWD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2025/e-4orce-63kwh/
+Nissan,ARIYA,2025,Engage+/Evolve+ e-4ORCE 87kWh,843,rated,20765,2025 Nissan ARIYA SUV AWD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2025/engage-evolve-e-4orce-87kwh/
+Nissan,ARIYA,2025,Evolve+ FWD 87kWh,845,rated,20764,2025 Nissan ARIYA SUV FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2025/evolve-fwd-87kwh/
+Nissan,ARIYA,2025,FWD 63kWh,844,rated,20764,2025 Nissan ARIYA SUV FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2025/fwd-63kwh/
+Nissan,ARIYA,2025,Platinum+ e-4ORCE 87kWh 19in. Wheels,846,rated,20765,2025 Nissan ARIYA SUV AWD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2025/platinum-e-4orce-87kwh-19in-wheels/
+Nissan,ARIYA,2025,Platinum+ e-4ORCE 87kWh 20in. Wheels,847,rated,20765,2025 Nissan ARIYA SUV AWD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2025/platinum-e-4orce-87kwh-19in-wheels/
+Nissan,ARIYA,2026,e-4ORCE 63kWh,1111,rated,21082,2026 NISSAN ARIYA SUV N/A AWD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2026/e-4orce-63kwh/
+Nissan,ARIYA,2026,e-4ORCE 87kWh,1112,rated,21082,2026 NISSAN ARIYA SUV N/A AWD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2026/e-4orce-87kwh/
+Nissan,ARIYA,2026,FWD 63kWh,1115,rated,21081,2026 NISSAN ARIYA SUV N/A FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2026/fwd-63kwh/
+Nissan,ARIYA,2026,FWD 87kWh,1114,rated,21081,2026 NISSAN ARIYA SUV N/A FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2026/fwd-87kwh/
+Nissan,ARIYA,2026,Platinum+ e-4ORCE 87kWh 19in. Wheels,1113,rated,21082,2026 NISSAN ARIYA SUV N/A AWD,5,4,5,5,9.9,2026-11-25,https://trimindex.com/vehicles/nissan/ariya/2026/platinum-e-4orce-87kwh-19in-wheels/
+Nissan,LEAF,2020,(40 kWh battery pack),64,rated,14506,2020 Nissan LEAF (40 KWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2020/40-kw-hr-battery-pack/
+Nissan,LEAF,2020,(62 kWh battery pack),62,rated,14507,2020 Nissan LEAF PLUS (62 KWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2020/62-kw-hr-battery-pack/
+Nissan,LEAF,2020,SV/SL (62 kWh battery pack),63,rated,14507,2020 Nissan LEAF PLUS (62 KWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2020/sv-sl-62-kw-hr-battery-pack/
+Nissan,LEAF,2021,(40 kWh battery pack),113,rated,15533,2021 Nissan LEAF (40 KWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2021/40-kw-hr-battery-pack/
+Nissan,LEAF,2021,(62 kWh battery pack),112,rated,15534,2021 Nissan LEAF PLUS (62 KWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2021/62-kw-hr-battery-pack/
+Nissan,LEAF,2021,SV/SL (62 kWh battery pack),111,rated,15534,2021 Nissan LEAF PLUS (62 KWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2021/sv-sl-62-kw-hr-battery-pack/
+Nissan,LEAF,2022,(40 kWh battery pack),201,rated,16812,2022 Nissan LEAF (40 KWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2022/40-kw-hr-battery-pack/
+Nissan,LEAF,2022,(62 kWh battery pack),199,rated,16813,2022 Nissan LEAF PLUS (62 KWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2022/62-kw-hr-battery-pack/
+Nissan,LEAF,2022,SV/SL (62 kWh battery pack),200,rated,16813,2022 Nissan LEAF PLUS (62 KWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2022/sv-sl-62-kw-hr-battery-pack/
+Nissan,LEAF,2023,LEAF,326,rated,18405,2023 Nissan LEAF (40 KWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2023/leaf/
+Nissan,LEAF,2023,SV,327,rated,18406,2023 Nissan LEAF PLUS (60 KWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2023/sv/
+Nissan,LEAF,2024,LEAF,559,rated,19575,2024 Nissan LEAF (40 kWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2024/leaf/
+Nissan,LEAF,2024,SV,558,rated,19576,2024 Nissan LEAF PLUS (60 kWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2024/sv/
+Nissan,LEAF,2025,LEAF,848,rated,20753,2025 Nissan LEAF (40 KWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2025/leaf/
+Nissan,LEAF,2025,SV,849,rated,20754,2025 Nissan LEAF PLUS (60 KWh Battery) 5 HB FWD,5,4,5,4,10.7,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2025/sv/
+Nissan,LEAF,2026,75kWh (18 inch alloy Wheels),1118,rated,21080,2026 NISSAN LEAF PLUS (75 KWH BATTERY) 5 HB BEV FWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2026/75kwh-18-inch-steel-wheels/
+Nissan,LEAF,2026,75kWh (18 inch steel Wheels),1117,rated,21080,2026 NISSAN LEAF PLUS (75 KWH BATTERY) 5 HB BEV FWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2026/75kwh-18-inch-steel-wheels/
+Nissan,LEAF,2026,75kWh (19 inch Wheels),1116,rated,21080,2026 NISSAN LEAF PLUS (75 KWH BATTERY) 5 HB BEV FWD,5,4,5,5,9.2,2026-11-25,https://trimindex.com/vehicles/nissan/leaf/2026/75kwh-18-inch-steel-wheels/
+Polestar,2,2021,2,80,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/2/2021/2/
+Polestar,2,2022,Dual Motor,139,rated,17008,2022 Polestar Polestar 2 5 HB AWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2022/dual-motor/
+Polestar,2,2022,Single Motor,138,rated,18928,2022 Polestar Polestar 2 5 HB FWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2022/single-motor/
+Polestar,2,2023,BST edition,242,rated,18930,2023 Polestar Polestar 2 5 HB AWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2023/bst-edition/
+Polestar,2,2023,Dual Motor,243,rated,18930,2023 Polestar Polestar 2 5 HB AWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2023/dual-motor/
+Polestar,2,2023,Dual Motor Perf Pack,244,rated,18930,2023 Polestar Polestar 2 5 HB AWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2023/dual-motor-perf-pack/
+Polestar,2,2023,Single Motor,245,rated,18929,2023 Polestar Polestar 2 5 HB FWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2023/single-motor/
+Polestar,2,2024,Dual Motor (19 Inch Wheels),418,rated,19104,2024 Polestar Polestar 2 5 HB AWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2024/dual-motor-19-inch-wheels/
+Polestar,2,2024,Dual Motor (20 Inch Wheels),417,rated,19104,2024 Polestar Polestar 2 5 HB AWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2024/dual-motor-19-inch-wheels/
+Polestar,2,2024,Dual Motor Performance Pack,419,rated,19104,2024 Polestar Polestar 2 5 HB AWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2024/dual-motor-performance-pack/
+Polestar,2,2024,Single Motor (19 Inch Wheels),420,rated,19105,2024 Polestar Polestar 2 5 HB RWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2024/single-motor-19-inch-wheels/
+Polestar,2,2024,Single Motor (20 Inch Wheels),422,rated,19105,2024 Polestar Polestar 2 5 HB RWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2024/single-motor-19-inch-wheels/
+Polestar,2,2025,Dual Motor (19 Inch Wheels),657,rated,20294,2025 Polestar Polestar 2 5 HB AWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2025/dual-motor-19-inch-wheels/
+Polestar,2,2025,Dual Motor (20 Inch Wheels),658,rated,20294,2025 Polestar Polestar 2 5 HB AWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2025/dual-motor-19-inch-wheels/
+Polestar,2,2025,Dual Motor Performance Pack,659,rated,20294,2025 Polestar Polestar 2 5 HB AWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2025/dual-motor-performance-pack/
+Polestar,2,2025,Single Motor (19 Inch Wheels),660,rated,20293,2025 Polestar Polestar 2 5 HB RWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2025/single-motor-19-inch-wheels/
+Polestar,2,2025,Single Motor (20 Inch Wheels),661,rated,20293,2025 Polestar Polestar 2 5 HB RWD,5,5,5,5,8.3,2026-11-25,https://trimindex.com/vehicles/polestar/2/2025/single-motor-19-inch-wheels/
+Polestar,3,2025,Long Range Dual Motor (20 Inch Wheels),662,not_rated,20295,2025 Polestar Polestar 3 SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/3/2025/long-range-dual-motor-21-inch-wheels/
+Polestar,3,2025,Long Range Dual Motor (21 Inch Wheels),663,not_rated,20295,2025 Polestar Polestar 3 SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/3/2025/long-range-dual-motor-21-inch-wheels/
+Polestar,3,2025,Long Range Dual Motor (22 Inch Wheels),664,not_rated,20295,2025 Polestar Polestar 3 SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/3/2025/long-range-dual-motor-21-inch-wheels/
+Polestar,3,2025,Long Range Dual Motor Performance Pack,665,not_rated,20295,2025 Polestar Polestar 3 SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/3/2025/long-range-dual-motor-performance-pack/
+Polestar,3,2025,Long Range Single Motor (20 Inch Wheels),666,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/3/2025/long-range-single-motor-21-inch-wheels/
+Polestar,3,2025,Long Range Single Motor (21 Inch Wheels),667,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/3/2025/long-range-single-motor-21-inch-wheels/
+Polestar,3,2025,Long Range Single Motor (22 Inch Wheels),668,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/3/2025/long-range-single-motor-21-inch-wheels/
+Polestar,3,2026,Long Range Dual Motor (21 Inch Wheels),966,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/3/2026/long-range-dual-motor-21-inch-wheels/
+Polestar,3,2026,Long Range Dual Motor (22 Inch Wheels),967,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/3/2026/long-range-dual-motor-21-inch-wheels/
+Polestar,3,2026,Long Range Dual Motor Performance Pack,968,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/3/2026/long-range-dual-motor-performance-pack/
+Polestar,3,2026,Long Range Single Motor (20 Inch Wheels),969,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/3/2026/long-range-single-motor-21-inch-wheels/
+Polestar,3,2026,Long Range Single Motor (21 Inch Wheels),971,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/3/2026/long-range-single-motor-21-inch-wheels/
+Polestar,4,2025,Long Range Dual Motor,672,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/4/2025/long-range-dual-motor/
+Polestar,4,2025,Long Range Single Motor,671,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/4/2025/long-range-single-motor/
+Polestar,4,2026,Long Range Dual Motor,970,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/4/2026/long-range-dual-motor/
+Polestar,4,2026,Long Range Dual Motor Performance,972,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/4/2026/long-range-dual-motor-performance/
+Polestar,4,2026,Long Range Single Motor,973,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/polestar/4/2026/long-range-single-motor/
+Porsche,Macan,2024,4 Electric,531,not_rated,19914,2024 Porsche Macan 4 SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/macan/2024/4-electric/
+Porsche,Macan,2024,Turbo Electric,532,not_rated,19918,2024 Porsche Macan turbo SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/macan/2024/turbo-electric/
+Porsche,Macan,2025,4 Electric,812,not_rated,20696,2025 Porsche H2 Macan 4 SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/macan/2025/4-electric/
+Porsche,Macan,2025,4S Electric,813,not_rated,20697,2025 Porsche H2 Macan 4S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/macan/2025/4s-electric/
+Porsche,Macan,2025,Electric,814,not_rated,20695,2025 Porsche H2 Macan SUV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/macan/2025/electric/
+Porsche,Macan,2025,Turbo Electric,815,not_rated,20698,2025 Porsche H2 Macan turbo SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/macan/2025/turbo-electric/
+Porsche,Macan,2026,4 Electric,1089,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/macan/2026/4-electric/
+Porsche,Macan,2026,4S Electric,1090,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/macan/2026/4s-electric/
+Porsche,Macan,2026,Electric,1091,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/macan/2026/electric/
+Porsche,Macan,2026,GTS Electric,1092,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/macan/2026/gts-electric/
+Porsche,Macan,2026,Turbo Electric,1093,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/macan/2026/turbo-electric/
+Porsche,Taycan,2020,4S Perf Battery Plus,59,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2020/4s-perf-battery-plus/
+Porsche,Taycan,2020,Turbo,61,not_rated,15021,2020 Porsche Taycan Turbo 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2020/turbo/
+Porsche,Taycan,2020,Turbo S,60,not_rated,15022,2020 Porsche Taycan Turbo S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2020/turbo-s/
+Porsche,Taycan,2021,4 Cross Turismo,96,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2021/4-cross-turismo/
+Porsche,Taycan,2021,4S Cross Turismo,97,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2021/4s-cross-turismo/
+Porsche,Taycan,2021,4S Perf Battery,99,not_rated,15784,2021 Porsche Taycan 4S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2021/4s-perf-battery/
+Porsche,Taycan,2021,4S Perf Battery Plus,98,not_rated,15784,2021 Porsche Taycan 4S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2021/4s-perf-battery-plus/
+Porsche,Taycan,2021,Perf Battery,100,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2021/perf-battery/
+Porsche,Taycan,2021,Perf Battery Plus,101,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2021/perf-battery-plus/
+Porsche,Taycan,2021,Turbo,102,not_rated,15783,2021 Porsche Taycan Turbo 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2021/turbo/
+Porsche,Taycan,2021,Turbo Cross Turismo,103,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2021/turbo-cross-turismo/
+Porsche,Taycan,2021,Turbo S,104,not_rated,15782,2021 Porsche Taycan Turbo S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2021/turbo-s/
+Porsche,Taycan,2021,Turbo S Cross Turismo,105,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2021/turbo-s-cross-turismo/
+Porsche,Taycan,2022,4 Cross Turismo,184,not_rated,16757,2022 Porsche Taycan 4 Cross Turismo 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2022/4-cross-turismo/
+Porsche,Taycan,2022,4S Cross Turismo,183,not_rated,16758,2022 Porsche Taycan 4S Cross Turismo 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2022/4s-cross-turismo/
+Porsche,Taycan,2022,4S Perf Battery,185,not_rated,16754,2022 Porsche Taycan 4S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2022/4s-perf-battery/
+Porsche,Taycan,2022,4S Perf Battery Plus,187,not_rated,16754,2022 Porsche Taycan 4S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2022/4s-perf-battery-plus/
+Porsche,Taycan,2022,GTS,186,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2022/gts/
+Porsche,Taycan,2022,GTS ST,189,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2022/gts-st/
+Porsche,Taycan,2022,Perf Battery,190,not_rated,16753,2022 Porsche Taycan 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2022/perf-battery/
+Porsche,Taycan,2022,Perf Battery Plus,188,not_rated,16753,2022 Porsche Taycan 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2022/perf-battery-plus/
+Porsche,Taycan,2022,Turbo,191,not_rated,16755,2022 Porsche Taycan Turbo 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2022/turbo/
+Porsche,Taycan,2022,Turbo Cross Turismo,192,not_rated,16759,2022 Porsche Taycan Turbo Cross Turismo 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2022/turbo-cross-turismo/
+Porsche,Taycan,2022,Turbo S,193,not_rated,16756,2022 Porsche Taycan Turbo S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2022/turbo-s/
+Porsche,Taycan,2022,Turbo S Cross Turismo,194,not_rated,16760,2022 Porsche Taycan Turbo S Cross Turismo 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2022/turbo-s-cross-turismo/
+Porsche,Taycan,2023,4 Cross Turismo,302,not_rated,18885,2023 Porsche Taycan 4 Cross Turismo SW AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2023/4-cross-turismo/
+Porsche,Taycan,2023,4S Cross Turismo,303,not_rated,18886,2023 Porsche Taycan 4S Cross Turismo SW AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2023/4s-cross-turismo/
+Porsche,Taycan,2023,4S Perf Battery Plus,304,not_rated,18881,2023 Porsche Taycan 4S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2023/4s-perf-battery-plus/
+Porsche,Taycan,2023,4S Performance Battery,305,not_rated,18881,2023 Porsche Taycan 4S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2023/4s-performance-battery/
+Porsche,Taycan,2023,GTS,306,not_rated,18882,2023 Porsche Taycan GTS 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2023/gts/
+Porsche,Taycan,2023,GTS Sport Turismo,307,not_rated,18889,2023 Porsche Taycan GTS Sport Turismo SW AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2023/gts-sport-turismo/
+Porsche,Taycan,2023,Perf Battery Plus,308,not_rated,18880,2023 Porsche Taycan 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2023/perf-battery-plus/
+Porsche,Taycan,2023,Performance Battery,309,not_rated,18880,2023 Porsche Taycan 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2023/performance-battery/
+Porsche,Taycan,2023,Turbo,310,not_rated,18883,2023 Porsche Taycan Turbo 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2023/turbo/
+Porsche,Taycan,2023,Turbo Cross Turismo,311,not_rated,18887,2023 Porsche Taycan Turbo Cross Turismo SW AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2023/turbo-cross-turismo/
+Porsche,Taycan,2023,Turbo S,312,not_rated,18884,2023 Porsche Taycan Turbo S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2023/turbo-s/
+Porsche,Taycan,2023,Turbo S Cross Turismo,313,not_rated,18888,2023 Porsche Taycan Turbo S Cross Turismo SW AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2023/turbo-s-cross-turismo/
+Porsche,Taycan,2024,4 Cross Turismo,534,not_rated,19922,2024 Porsche Taycan 4 Cross Turismo 5 HB AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2024/4-cross-turismo/
+Porsche,Taycan,2024,4S Cross Turismo,533,not_rated,19924,2024 Porsche Taycan 4S Cross Turismo 5 HB AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2024/4s-cross-turismo/
+Porsche,Taycan,2024,4S Performance Battery,535,not_rated,19923,2024 Porsche Taycan 4S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2024/4s-performance-battery/
+Porsche,Taycan,2024,4S Performance Battery Plus,536,not_rated,19923,2024 Porsche Taycan 4S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2024/4s-performance-battery-plus/
+Porsche,Taycan,2024,GTS,537,not_rated,19925,2024 Porsche Taycan GTS 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2024/gts/
+Porsche,Taycan,2024,GTS Sport Turismo,538,not_rated,19926,2024 Porsche Taycan GTS Sport Turismo 5 HB AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2024/gts-sport-turismo/
+Porsche,Taycan,2024,Performance Battery,539,not_rated,19921,2024 Porsche Taycan 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2024/performance-battery/
+Porsche,Taycan,2024,Performance Battery Plus,540,not_rated,19921,2024 Porsche Taycan 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2024/performance-battery-plus/
+Porsche,Taycan,2024,Turbo,541,not_rated,19927,2024 Porsche Taycan turbo 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2024/turbo/
+Porsche,Taycan,2024,Turbo Cross Turismo,542,not_rated,19928,2024 Porsche Taycan turbo Cross Turismo 5 HB AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2024/turbo-cross-turismo/
+Porsche,Taycan,2024,Turbo S,543,not_rated,19929,2024 Porsche Taycan turbo S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2024/turbo-s/
+Porsche,Taycan,2024,Turbo S Cross Turismo,544,not_rated,19930,2024 Porsche Taycan turbo S Cross Turismo 5 HB AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2024/turbo-s-cross-turismo/
+Porsche,Taycan,2025,4 Cross Turismo,817,not_rated,20673,2025 Porsche J1.2 Taycan 4 Cross Turismo 5 HB AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/4-cross-turismo/
+Porsche,Taycan,2025,4 Perf Battery Plus,816,not_rated,20672,2025 Porsche J1.2 Taycan 4 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/4-perf-battery-plus/
+Porsche,Taycan,2025,4S Cross Turismo,818,not_rated,20675,2025 Porsche J1.2 Taycan 4S Cross Turismo 5 HB AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/4s-cross-turismo/
+Porsche,Taycan,2025,4S Perf Battery Plus,819,not_rated,20674,2025 Porsche J1.2 Taycan 4S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/4s-perf-battery-plus/
+Porsche,Taycan,2025,4S Perf Battery Plus 19 inch Wheels,820,not_rated,20674,2025 Porsche J1.2 Taycan 4S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/4s-perf-battery-plus/
+Porsche,Taycan,2025,4S Performance Battery,821,not_rated,20674,2025 Porsche J1.2 Taycan 4S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/4s-performance-battery/
+Porsche,Taycan,2025,GTS,823,not_rated,20676,2025 Porsche J1.2 Taycan GTS 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/gts/
+Porsche,Taycan,2025,GTS Sport Turismo,822,not_rated,20677,2025 Porsche J1.2 Taycan GTS Sport Turismo 5 HB AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/gts-sport-turismo/
+Porsche,Taycan,2025,Perf Battery Plus,824,not_rated,20671,2025 Porsche J1.2 Taycan 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/perf-battery-plus/
+Porsche,Taycan,2025,Performance Battery,825,not_rated,20671,2025 Porsche J1.2 Taycan 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/performance-battery/
+Porsche,Taycan,2025,Turbo,826,not_rated,20678,2025 Porsche J1.2 Taycan turbo 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo/
+Porsche,Taycan,2025,Turbo 21in Aero-Design wheel (285/35),827,not_rated,20678,2025 Porsche J1.2 Taycan turbo 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo/
+Porsche,Taycan,2025,Turbo Cross Turismo,829,not_rated,20679,2025 Porsche J1.2 Taycan turbo Cross Turismo 5 HB AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo-cross-turismo/
+Porsche,Taycan,2025,Turbo GT,828,not_rated,20682,2025 Porsche J1.2 Taycan turbo GT 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo-gt/
+Porsche,Taycan,2025,Turbo GT with Weissach Package,830,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo-gt-with-weissach-package/
+Porsche,Taycan,2025,Turbo S,831,not_rated,20680,2025 Porsche J1.2 Taycan turbo S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo-s/
+Porsche,Taycan,2025,Turbo S 21in Aero-Design wheel (285/35),832,not_rated,20680,2025 Porsche J1.2 Taycan turbo S 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo-s/
+Porsche,Taycan,2025,Turbo S Cross Turismo,833,not_rated,20681,2025 Porsche J1.2 Taycan turbo S Cross Turismo 5 HB AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2025/turbo-s-cross-turismo/
+Porsche,Taycan,2026,4 Cross Turismo,1094,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/4-cross-turismo/
+Porsche,Taycan,2026,4 Perf Battery Plus,1096,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/4-perf-battery-plus/
+Porsche,Taycan,2026,4S Cross Turismo,1095,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/4s-cross-turismo/
+Porsche,Taycan,2026,4S Perf Battery Plus,1097,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/4s-perf-battery-plus/
+Porsche,Taycan,2026,4S Perf Battery Plus 19in All-Season (M+S),1098,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/4s-perf-battery-plus/
+Porsche,Taycan,2026,4S Performance Battery,1099,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/4s-performance-battery/
+Porsche,Taycan,2026,GTS,1100,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/gts/
+Porsche,Taycan,2026,GTS Sport Turismo,1101,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/gts-sport-turismo/
+Porsche,Taycan,2026,Performance Battery,1102,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/performance-battery/
+Porsche,Taycan,2026,Turbo,1103,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/turbo/
+Porsche,Taycan,2026,Turbo Cross Turismo,1105,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/turbo-cross-turismo/
+Porsche,Taycan,2026,Turbo GT,1104,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/turbo-gt/
+Porsche,Taycan,2026,Turbo GT with Weissach Package,1106,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/turbo-gt-with-weissach-package/
+Porsche,Taycan,2026,Turbo S,1107,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/turbo-s/
+Porsche,Taycan,2026,Turbo S Cross Turismo,1108,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/porsche/taycan/2026/turbo-s-cross-turismo/
+Rivian,R1S,2022,R1S,130,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2022/r1s/
+Rivian,R1S,2023,(20 inch wheels),217,rated,18813,2023 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2023/21-inch-wheels/
+Rivian,R1S,2023,(21 inch wheels),216,rated,18813,2023 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2023/21-inch-wheels/
+Rivian,R1S,2023,(22 inch wheels),218,rated,18813,2023 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2023/21-inch-wheels/
+Rivian,R1S,2023,20 inch All-Terrain,219,rated,18813,2023 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2023/20-inch-all-terrain/
+Rivian,R1S,2023,20 inch All-Terrain Dual Large,220,rated,18813,2023 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2023/20-inch-all-terrain-dual-large/
+Rivian,R1S,2023,20 inch All-Terrain Performance Dual Large,221,rated,18813,2023 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2023/20-inch-all-terrain-performance-dual-large/
+Rivian,R1S,2023,21 inch Dual Large,222,rated,18813,2023 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2023/21-inch-dual-large/
+Rivian,R1S,2023,21 inch Performance Dual Large,223,rated,18813,2023 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2023/21-inch-performance-dual-large/
+Rivian,R1S,2023,22 inch Dual Large,224,rated,18813,2023 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2023/21-inch-dual-large/
+Rivian,R1S,2023,22 inch Performance Dual Large,225,rated,18813,2023 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2023/21-inch-performance-dual-large/
+Rivian,R1S,2024,All-Terrain Dual Large (20in),359,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/all-terrain-dual-large-20in/
+Rivian,R1S,2024,All-Terrain Dual Max (20in),360,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/all-terrain-dual-max-20in/
+Rivian,R1S,2024,All-Terrain Dual Standard Plus (20in),363,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/all-terrain-dual-standard-plus-20in/
+Rivian,R1S,2024,All-Terrain Performance Dual Large (20in),364,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/all-terrain-performance-dual-large-20in/
+Rivian,R1S,2024,All-Terrain Performance Dual Max (20in),365,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/all-terrain-performance-dual-max-20in/
+Rivian,R1S,2024,All-Terrain Quad Large (20 inch),366,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/all-terrain-quad-large-20-inch/
+Rivian,R1S,2024,AT Performance Dual Standard Plus (20in),367,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/at-performance-dual-standard-plus-20in/
+Rivian,R1S,2024,Dual Large (21in),368,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-large-21in/
+Rivian,R1S,2024,Dual Large (22in),369,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-large-21in/
+Rivian,R1S,2024,Dual Max (21in),370,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-max-21in/
+Rivian,R1S,2024,Dual Max (22in),371,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-max-21in/
+Rivian,R1S,2024,Dual Standard (21in),373,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-standard-21in/
+Rivian,R1S,2024,Dual Standard (22in),372,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-standard-21in/
+Rivian,R1S,2024,Dual Standard Plus (21in),374,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-standard-plus-21in/
+Rivian,R1S,2024,Dual Standard Plus (22in),375,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/dual-standard-plus-21in/
+Rivian,R1S,2024,Performance Dual Large (21in),376,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/performance-dual-large-21in/
+Rivian,R1S,2024,Performance Dual Large (22in),377,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/performance-dual-large-21in/
+Rivian,R1S,2024,Performance Dual Max (21in),379,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/performance-dual-max-21in/
+Rivian,R1S,2024,Performance Dual Max (22in),378,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/performance-dual-max-21in/
+Rivian,R1S,2024,Performance Dual Standard (22in),380,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/performance-dual-standard-22in/
+Rivian,R1S,2024,Performance Dual Standard Plus (21in),381,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/performance-dual-standard-plus-21in/
+Rivian,R1S,2024,Quad Large (20in),382,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/quad-large-21in/
+Rivian,R1S,2024,Quad Large (21in),385,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/quad-large-21in/
+Rivian,R1S,2024,Quad Large (22in),383,rated,19959,2024 Rivian R1S SUV AWD,,,,4,12.7,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2024/quad-large-21in/
+Rivian,R1S,2025,All-Terrain Dual Large (20in),600,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/all-terrain-dual-large-20in/
+Rivian,R1S,2025,All-Terrain Dual Large Plus (20in),601,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/all-terrain-dual-large-plus-20in/
+Rivian,R1S,2025,All-Terrain Dual Max (20in),602,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/all-terrain-dual-max-20in/
+Rivian,R1S,2025,All-Terrain Performance Dual Large (20in),604,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/all-terrain-performance-dual-large-20in/
+Rivian,R1S,2025,All-Terrain Performance Dual Large Plus (20in),605,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/all-terrain-performance-dual-large-plus-20in/
+Rivian,R1S,2025,All-Terrain Performance Dual Max (20in),603,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/all-terrain-performance-dual-max-20in/
+Rivian,R1S,2025,All-Terrain Tri Max (20in),631,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/all-terrain-tri-max-20in/
+Rivian,R1S,2025,Dual Large (20in),606,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-large-22in/
+Rivian,R1S,2025,Dual Large (22in),607,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-large-22in/
+Rivian,R1S,2025,Dual Large Plus (20in),608,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-large-plus-22in/
+Rivian,R1S,2025,Dual Large Plus (22in),609,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-large-plus-22in/
+Rivian,R1S,2025,Dual Max (20in),610,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-max-22in/
+Rivian,R1S,2025,Dual Max (22in),611,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-max-22in/
+Rivian,R1S,2025,Dual Standard (20in),613,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-standard-22in/
+Rivian,R1S,2025,Dual Standard (22in),612,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/dual-standard-22in/
+Rivian,R1S,2025,Performance Dual Large (20in),614,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/performance-dual-large-22in/
+Rivian,R1S,2025,Performance Dual Large (22in),615,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/performance-dual-large-22in/
+Rivian,R1S,2025,Performance Dual Large Plus (20in),616,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/performance-dual-large-plus-22in/
+Rivian,R1S,2025,Performance Dual Large Plus (22in),617,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/performance-dual-large-plus-22in/
+Rivian,R1S,2025,Performance Dual Max (20in),618,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/performance-dual-max-22in/
+Rivian,R1S,2025,Performance Dual Max (22in),619,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/performance-dual-max-22in/
+Rivian,R1S,2025,Tri Max (22in),620,not_rated,20772,2025 Rivian R1S SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2025/tri-max-22in/
+Rivian,R1S,2026,All-Terrain Dual Large (20in),898,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/all-terrain-dual-large-20in/
+Rivian,R1S,2026,All-Terrain Dual Large Plus (20in),899,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/all-terrain-dual-large-plus-20in/
+Rivian,R1S,2026,All-Terrain Dual Max (20in),900,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/all-terrain-dual-max-20in/
+Rivian,R1S,2026,All-Terrain Performance Dual Large (20in),902,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/all-terrain-performance-dual-large-20in/
+Rivian,R1S,2026,All-Terrain Performance Dual Large Plus (20in),903,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/all-terrain-performance-dual-large-plus-20in/
+Rivian,R1S,2026,All-Terrain Performance Dual Max (20in),901,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/all-terrain-performance-dual-max-20in/
+Rivian,R1S,2026,All-Terrain Tri Max (20in),904,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/all-terrain-tri-max-20in/
+Rivian,R1S,2026,Dual Large (20in),905,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/dual-large-22in/
+Rivian,R1S,2026,Dual Large (22in),906,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/dual-large-22in/
+Rivian,R1S,2026,Dual Large Plus (20in),907,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/dual-large-plus-22in/
+Rivian,R1S,2026,Dual Large Plus (22in),908,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/dual-large-plus-22in/
+Rivian,R1S,2026,Dual Max (20in),909,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/dual-max-22in/
+Rivian,R1S,2026,Dual Max (22in),910,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/dual-max-22in/
+Rivian,R1S,2026,Dual Standard (20in),911,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/dual-standard-22in/
+Rivian,R1S,2026,Dual Standard (22in),912,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/dual-standard-22in/
+Rivian,R1S,2026,Performance Dual Large (20in),913,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/performance-dual-large-22in/
+Rivian,R1S,2026,Performance Dual Large (22in),914,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/performance-dual-large-22in/
+Rivian,R1S,2026,Performance Dual Large Plus (20in),915,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/performance-dual-large-plus-22in/
+Rivian,R1S,2026,Performance Dual Large Plus (22in),916,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/performance-dual-large-plus-22in/
+Rivian,R1S,2026,Performance Dual Max (20in),918,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/performance-dual-max-22in/
+Rivian,R1S,2026,Performance Dual Max (22in),917,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/performance-dual-max-22in/
+Rivian,R1S,2026,Quad Max (20in AT),919,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/quad-max-20in-at/
+Rivian,R1S,2026,Quad Max (22in UHP),920,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/quad-max-22in/
+Rivian,R1S,2026,Quad Max (22in),921,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/quad-max-22in/
+Rivian,R1S,2026,Tri Max (22in),922,not_rated,21732,2026 RIVIAN R1S SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1s/2026/tri-max-22in/
+Rivian,R1T,2022,R1T,131,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2022/r1t/
+Rivian,R1T,2023,(20 inch wheels),226,not_rated,18812,2023 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2023/21-inch-wheels/
+Rivian,R1T,2023,(21 inch wheels),227,not_rated,18812,2023 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2023/21-inch-wheels/
+Rivian,R1T,2023,(22 inch wheels),228,not_rated,18812,2023 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2023/21-inch-wheels/
+Rivian,R1T,2023,21 inch Dual Large,229,not_rated,18812,2023 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2023/21-inch-dual-large/
+Rivian,R1T,2023,21 inch Performance Dual Large,230,not_rated,18812,2023 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2023/21-inch-performance-dual-large/
+Rivian,R1T,2023,22 inch Dual Large,231,not_rated,18812,2023 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2023/21-inch-dual-large/
+Rivian,R1T,2023,22 inch Performance Dual Large,232,not_rated,18812,2023 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2023/21-inch-performance-dual-large/
+Rivian,R1T,2024,All-Terrain Dual Large (20in),384,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/all-terrain-dual-large-20in/
+Rivian,R1T,2024,All-Terrain Dual Max (20in),386,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/all-terrain-dual-max-20in/
+Rivian,R1T,2024,All-Terrain Dual Standard Plus (20in),387,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/all-terrain-dual-standard-plus-20in/
+Rivian,R1T,2024,All-Terrain Performance Dual Large (20in),388,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/all-terrain-performance-dual-large-20in/
+Rivian,R1T,2024,All-Terrain Performance Dual Max (20in),389,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/all-terrain-performance-dual-max-20in/
+Rivian,R1T,2024,All-Terrain Quad Large (20in),391,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/all-terrain-quad-large-20in/
+Rivian,R1T,2024,AT Performance Dual Standard Plus (20in),390,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/at-performance-dual-standard-plus-20in/
+Rivian,R1T,2024,Dual Large (21in),392,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-large-21in/
+Rivian,R1T,2024,Dual Large (22in),394,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-large-21in/
+Rivian,R1T,2024,Dual Max (21in),393,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-max-21in/
+Rivian,R1T,2024,Dual Max (22in),395,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-max-21in/
+Rivian,R1T,2024,Dual Standard (21in),396,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-standard-21in/
+Rivian,R1T,2024,Dual Standard (22in),398,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-standard-21in/
+Rivian,R1T,2024,Dual Standard Plus (21in),399,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-standard-plus-21in/
+Rivian,R1T,2024,Dual Standard Plus (22in),397,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/dual-standard-plus-21in/
+Rivian,R1T,2024,Performance Dual Large (21in),400,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/performance-dual-large-21in/
+Rivian,R1T,2024,Performance Dual Large (22in),401,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/performance-dual-large-21in/
+Rivian,R1T,2024,Performance Dual Max (21in),402,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/performance-dual-max-21in/
+Rivian,R1T,2024,Performance Dual Max (22in),403,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/performance-dual-max-21in/
+Rivian,R1T,2024,Performance Dual Standard Plus (21in),405,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/performance-dual-standard-plus-21in/
+Rivian,R1T,2024,Performance Dual Standard Plus (22in),404,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/performance-dual-standard-plus-21in/
+Rivian,R1T,2024,Quad Large (20in),406,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/quad-large-21in/
+Rivian,R1T,2024,Quad Large (21in),407,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/quad-large-21in/
+Rivian,R1T,2024,Quad Large (22in),408,not_rated,19958,2024 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2024/quad-large-21in/
+Rivian,R1T,2025,All-Terrain Dual Large (20in),621,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/all-terrain-dual-large-20in/
+Rivian,R1T,2025,All-Terrain Dual Large Plus (20in),622,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/all-terrain-dual-large-plus-20in/
+Rivian,R1T,2025,All-Terrain Dual Max (20in),623,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/all-terrain-dual-max-20in/
+Rivian,R1T,2025,All-Terrain Performance Dual Large (20in),625,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/all-terrain-performance-dual-large-20in/
+Rivian,R1T,2025,All-Terrain Performance Dual Large Plus (20in),624,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/all-terrain-performance-dual-large-plus-20in/
+Rivian,R1T,2025,All-Terrain Performance Dual Max (20in),626,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/all-terrain-performance-dual-max-20in/
+Rivian,R1T,2025,All-Terrain Tri Max (20in),627,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/all-terrain-tri-max-20in/
+Rivian,R1T,2025,Dual Large (20in),628,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-large-22in/
+Rivian,R1T,2025,Dual Large (22in),629,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-large-22in/
+Rivian,R1T,2025,Dual Large Plus (20in),630,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-large-plus-22in/
+Rivian,R1T,2025,Dual Large Plus (22in),633,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-large-plus-22in/
+Rivian,R1T,2025,Dual Max (20in),635,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-max-22in/
+Rivian,R1T,2025,Dual Max (22in),634,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-max-22in/
+Rivian,R1T,2025,Dual Standard (20in),632,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-standard-22in/
+Rivian,R1T,2025,Dual Standard (22in),636,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/dual-standard-22in/
+Rivian,R1T,2025,Performance Dual Large (20in),637,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/performance-dual-large-22in/
+Rivian,R1T,2025,Performance Dual Large (22in),640,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/performance-dual-large-22in/
+Rivian,R1T,2025,Performance Dual Large Plus (20in),639,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/performance-dual-large-plus-22in/
+Rivian,R1T,2025,Performance Dual Large Plus (22in),638,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/performance-dual-large-plus-22in/
+Rivian,R1T,2025,Performance Dual Max (20in),641,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/performance-dual-max-22in/
+Rivian,R1T,2025,Performance Dual Max (22in),642,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/performance-dual-max-22in/
+Rivian,R1T,2025,Tri Max (22in),643,not_rated,20771,2025 Rivian R1T PU/CC AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2025/tri-max-22in/
+Rivian,R1T,2026,All-Terrain Dual Large (20in),923,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/all-terrain-dual-large-20in/
+Rivian,R1T,2026,All-Terrain Dual Large Plus (20in),924,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/all-terrain-dual-large-plus-20in/
+Rivian,R1T,2026,All-Terrain Dual Max (20in),926,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/all-terrain-dual-max-20in/
+Rivian,R1T,2026,All-Terrain Performance Dual Large (20in),925,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/all-terrain-performance-dual-large-20in/
+Rivian,R1T,2026,All-Terrain Performance Dual Large Plus (20in),927,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/all-terrain-performance-dual-large-plus-20in/
+Rivian,R1T,2026,All-Terrain Performance Dual Max (20in),928,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/all-terrain-performance-dual-max-20in/
+Rivian,R1T,2026,All-Terrain Tri Max (20in),929,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/all-terrain-tri-max-20in/
+Rivian,R1T,2026,Dual Large (20in),930,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/dual-large-22in/
+Rivian,R1T,2026,Dual Large (22in),931,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/dual-large-22in/
+Rivian,R1T,2026,Dual Large Plus (20in),933,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/dual-large-plus-22in/
+Rivian,R1T,2026,Dual Large Plus (22in),932,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/dual-large-plus-22in/
+Rivian,R1T,2026,Dual Max (20in),934,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/dual-max-22in/
+Rivian,R1T,2026,Dual Max (22in),935,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/dual-max-22in/
+Rivian,R1T,2026,Dual Standard (20in),936,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/dual-standard-22in/
+Rivian,R1T,2026,Dual Standard (22in),937,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/dual-standard-22in/
+Rivian,R1T,2026,Performance Dual Large (20in),939,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/performance-dual-large-22in/
+Rivian,R1T,2026,Performance Dual Large (22in),938,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/performance-dual-large-22in/
+Rivian,R1T,2026,Performance Dual Large Plus (20in),940,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/performance-dual-large-plus-22in/
+Rivian,R1T,2026,Performance Dual Large Plus (22in),941,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/performance-dual-large-plus-22in/
+Rivian,R1T,2026,Performance Dual Max (20in),943,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/performance-dual-max-22in/
+Rivian,R1T,2026,Performance Dual Max (22in),942,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/performance-dual-max-22in/
+Rivian,R1T,2026,Quad Max (20in AT),944,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/quad-max-20in-at/
+Rivian,R1T,2026,Quad Max (22in UHP),945,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/quad-max-22in/
+Rivian,R1T,2026,Quad Max (22in),946,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/quad-max-22in/
+Rivian,R1T,2026,Tri Max (22in),947,rated,21733,2026 RIVIAN R1T PU/CC BEV AWD,,,5,4,11.8,2026-11-25,https://trimindex.com/vehicles/rivian/r1t/2026/tri-max-22in/
+Subaru,Solterra,2023,AWD,342,rated,18623,2023 Subaru Solterra SUV AWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/subaru/solterra/2023/awd/
+Subaru,Solterra,2023,Limited/Touring AWD,344,rated,18623,2023 Subaru Solterra SUV AWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/subaru/solterra/2023/limited-touring-awd/
+Subaru,Solterra,2024,AWD,580,rated,19465,2024 Subaru Solterra SUV AWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/subaru/solterra/2024/awd/
+Subaru,Solterra,2024,Limited/Touring AWD,581,rated,19465,2024 Subaru Solterra SUV AWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/subaru/solterra/2024/limited-touring-awd/
+Subaru,Solterra,2025,AWD,877,rated,20213,2025 Subaru Solterra SUV AWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/subaru/solterra/2025/awd/
+Subaru,Solterra,2025,Limited/Touring AWD,878,rated,20213,2025 Subaru Solterra SUV AWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/subaru/solterra/2025/limited-touring-awd/
+Subaru,Solterra,2026,20 AWD,1155,rated,21688,2026 SUBARU SOLTERRA SUV BEV AWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/subaru/solterra/2026/20-awd/
+Subaru,Solterra,2026,AWD,1154,rated,21688,2026 SUBARU SOLTERRA SUV BEV AWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/subaru/solterra/2026/awd/
+Subaru,Trailseeker,2026,20 inch AWD,1156,rated,22523,2026 SUBARU TRAILSEEKER SUV BEV AWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/subaru/trailseeker/2026/awd/
+Subaru,Trailseeker,2026,AWD,1157,rated,22523,2026 SUBARU TRAILSEEKER SUV BEV AWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/subaru/trailseeker/2026/awd/
+Subaru,Uncharted,2026,20 inch AWD,1159,rated,22527,2026 SUBARU UNCHARTED SUV BEV AWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/subaru/uncharted/2026/awd/
+Subaru,Uncharted,2026,AWD,1160,rated,22527,2026 SUBARU UNCHARTED SUV BEV AWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/subaru/uncharted/2026/awd/
+Subaru,Uncharted,2026,Uncharted,1158,rated,22526,2026 SUBARU UNCHARTED SUV BEV FWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/subaru/uncharted/2026/uncharted/
+Tesla,Cybertruck,2025,AWD,584,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/cybertruck/2025/awd/
+Tesla,Cybertruck,2025,Long Range,585,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/cybertruck/2025/long-range/
+Tesla,Cybertruck,2025,Long Range (20in Cyber wheels),586,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/cybertruck/2025/long-range/
+Tesla,Cybertruck,2026,AWD,879,rated,22075,2026 TESLA CYBERTRUCK PU/CC BEV AWD,5,5,5,4,12.4,2026-11-25,https://trimindex.com/vehicles/tesla/cybertruck/2026/awd/
+Tesla,Cybertruck,2026,Long Range (20in Cyber wheels),881,rated,22076,2026 TESLA CYBERTRUCK PU/CC BEV RWD,,5,5,,,2026-11-25,https://trimindex.com/vehicles/tesla/cybertruck/2026/long-range-20in-cyber-wheels/
+Tesla,Model 3,2020,Long Range,2,rated,15105,2020 Tesla Model 3 4 DR RWD,5,5,5,5,6.6,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2020/long-range/
+Tesla,Model 3,2020,Long Range AWD,3,rated,15104,2020 Tesla Model 3 4 DR AWD,5,5,5,5,6.6,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2020/long-range-awd/
+Tesla,Model 3,2020,Long Range Performance AWD (18in),4,rated,15104,2020 Tesla Model 3 4 DR AWD,5,5,5,5,6.6,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2020/long-range-performance-awd-18in/
+Tesla,Model 3,2020,Long Range Performance AWD (19in),5,rated,15104,2020 Tesla Model 3 4 DR AWD,5,5,5,5,6.6,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2020/long-range-performance-awd-18in/
+Tesla,Model 3,2020,Long Range Performance AWD (20in),6,rated,15104,2020 Tesla Model 3 4 DR AWD,5,5,5,5,6.6,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2020/long-range-performance-awd-18in/
+Tesla,Model 3,2020,Mid Range,7,rated,15105,2020 Tesla Model 3 4 DR RWD,5,5,5,5,6.6,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2020/mid-range/
+Tesla,Model 3,2020,Standard Range,8,rated,15105,2020 Tesla Model 3 4 DR RWD,5,5,5,5,6.6,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2020/standard-range/
+Tesla,Model 3,2020,Standard Range Plus,9,rated,15105,2020 Tesla Model 3 4 DR RWD,5,5,5,5,6.6,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2020/standard-range-plus/
+Tesla,Model 3,2021,Long Range AWD,67,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2021/long-range-awd/
+Tesla,Model 3,2021,Performance AWD,69,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2021/performance-awd/
+Tesla,Model 3,2021,Standard Range Plus RWD,68,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2021/standard-range-plus-rwd/
+Tesla,Model 3,2022,Long Range AWD,118,rated,16534,2022 Tesla Model 3 4 DR AWD,5,5,5,5,6.6,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2022/long-range-awd/
+Tesla,Model 3,2022,Performance AWD,117,rated,16534,2022 Tesla Model 3 4 DR AWD,5,5,5,5,6.6,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2022/performance-awd/
+Tesla,Model 3,2022,RWD,119,rated,16533,2022 Tesla Model 3 4 DR RWD,5,5,5,5,6.6,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2022/rwd/
+Tesla,Model 3,2023,Long Range AWD,207,rated,19945,2023 Tesla Model 3 4 DR AWD,5,5,5,5,6.6,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2023/long-range-awd/
+Tesla,Model 3,2023,Performance AWD,206,rated,19945,2023 Tesla Model 3 4 DR AWD,5,5,5,5,6.6,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2023/performance-awd/
+Tesla,Model 3,2023,RWD,210,rated,19944,2023 Tesla Model 3 4 DR RWD,5,5,5,5,6.6,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2023/rwd/
+Tesla,Model 3,2024,Long Range AWD,343,not_rated,19950,2024 Tesla Model 3 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2024/long-range-awd/
+Tesla,Model 3,2024,Long Range AWD-E,346,not_rated,19950,2024 Tesla Model 3 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2024/long-range-awd-e/
+Tesla,Model 3,2024,Long Range RWD,347,not_rated,19949,2024 Tesla Model 3 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2024/long-range-rwd/
+Tesla,Model 3,2024,Performance AWD,358,not_rated,19950,2024 Tesla Model 3 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2024/performance-awd/
+Tesla,Model 3,2024,RWD,361,not_rated,19949,2024 Tesla Model 3 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2024/rwd/
+Tesla,Model 3,2025,Long Range AWD,587,not_rated,20796,2025 Tesla Model 3 (All variants) 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2025/long-range-awd/
+Tesla,Model 3,2025,Long Range RWD,588,not_rated,20795,2025 Tesla Model 3 (All variants) 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2025/long-range-rwd/
+Tesla,Model 3,2025,Long Range RWD-I (19in wheels),589,not_rated,20795,2025 Tesla Model 3 (All variants) 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2025/long-range-rwd-i-19in-wheels/
+Tesla,Model 3,2025,Performance AWD,591,not_rated,20796,2025 Tesla Model 3 (All variants) 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2025/performance-awd/
+Tesla,Model 3,2026,Performance,880,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2026/performance/
+Tesla,Model 3,2026,Performance AWD,882,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2026/performance-awd/
+Tesla,Model 3,2026,Premium AWD,883,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2026/premium-awd/
+Tesla,Model 3,2026,Premium RWD,885,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2026/premium-rwd/
+Tesla,Model 3,2026,Standard RWD,886,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-3/2026/standard-rwd/
+Tesla,Model S,2020,Long Range,10,rated,15100,2020 Tesla Model S (All Variants) 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2020/long-range/
+Tesla,Model S,2020,Long Range Plus,11,rated,15100,2020 Tesla Model S (All Variants) 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2020/long-range-plus/
+Tesla,Model S,2020,Performance (19in Wheels),12,rated,15100,2020 Tesla Model S (All Variants) 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2020/performance-19in-wheels/
+Tesla,Model S,2020,Performance (21in Wheels),13,rated,15100,2020 Tesla Model S (All Variants) 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2020/performance-19in-wheels/
+Tesla,Model S,2020,Standard Range,14,rated,15100,2020 Tesla Model S (All Variants) 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2020/standard-range/
+Tesla,Model S,2021,Long Range,70,rated,15898,2021 Tesla Model S 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2021/long-range/
+Tesla,Model S,2021,Performance (19in Wheels),71,rated,15898,2021 Tesla Model S 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2021/performance-19in-wheels/
+Tesla,Model S,2021,Performance (21in Wheels),72,rated,15898,2021 Tesla Model S 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2021/performance-19in-wheels/
+Tesla,Model S,2021,Plaid (21inch wheels),73,rated,15898,2021 Tesla Model S 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2021/plaid-21inch-wheels/
+Tesla,Model S,2022,Model S,120,rated,19942,2022 Tesla Model S (All Variants) 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2022/model-s/
+Tesla,Model S,2022,Plaid (19 inch wheels),121,rated,19942,2022 Tesla Model S (All Variants) 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2022/plaid-19-inch-wheels/
+Tesla,Model S,2022,Plaid (21 inch wheels),122,rated,19942,2022 Tesla Model S (All Variants) 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2022/plaid-19-inch-wheels/
+Tesla,Model S,2023,Model S,208,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2023/model-s/
+Tesla,Model S,2024,Model S,362,rated,19952,2024 Tesla Model S (All Variants) 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2024/model-s/
+Tesla,Model S,2024,Plaid (19in wheels),348,rated,19952,2024 Tesla Model S (All Variants) 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2024/plaid-19in-wheels/
+Tesla,Model S,2024,Plaid (21in wheels),349,rated,19952,2024 Tesla Model S (All Variants) 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2024/plaid-19in-wheels/
+Tesla,Model S,2025,Model S,592,rated,20799,2025 Tesla Model S (All Variants) 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2025/model-s/
+Tesla,Model S,2025,Plaid (19in wheels),590,rated,20799,2025 Tesla Model S (All Variants) 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2025/plaid-19in-wheels/
+Tesla,Model S,2025,Plaid (21in wheels),593,rated,20799,2025 Tesla Model S (All Variants) 5 HB AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2025/plaid-19in-wheels/
+Tesla,Model S,2026,Model S,887,rated,22073,2026 TESLA MODEL S 5 HB BEV AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2026/model-s/
+Tesla,Model S,2026,Plaid,888,rated,22073,2026 TESLA MODEL S 5 HB BEV AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2026/plaid/
+Tesla,Model S,2026,Plaid (21in wheels),889,rated,22073,2026 TESLA MODEL S 5 HB BEV AWD,,,,5,5.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-s/2026/plaid/
+Tesla,Model X,2020,Long Range,15,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2020/long-range/
+Tesla,Model X,2020,Long Range Plus,16,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2020/long-range-plus/
+Tesla,Model X,2020,Performance (20in Wheels),17,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2020/performance-20in-wheels/
+Tesla,Model X,2020,Performance (22in Wheels),18,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2020/performance-20in-wheels/
+Tesla,Model X,2020,Standard Range,19,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2020/standard-range/
+Tesla,Model X,2021,Long Range Plus,74,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2021/long-range-plus/
+Tesla,Model X,2021,Performance (20in Wheels),75,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2021/performance-20in-wheels/
+Tesla,Model X,2021,Performance (22in Wheels),76,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2021/performance-20in-wheels/
+Tesla,Model X,2022,Model X,124,rated,19943,2022 Tesla Model X (All Variants) SUV AWD,,,,5,9.3,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2022/model-x/
+Tesla,Model X,2022,Plaid (20 inch wheels),123,rated,19943,2022 Tesla Model X (All Variants) SUV AWD,,,,5,9.3,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2022/plaid-20-inch-wheels/
+Tesla,Model X,2022,Plaid (22 inch wheels),125,rated,19943,2022 Tesla Model X (All Variants) SUV AWD,,,,5,9.3,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2022/plaid-20-inch-wheels/
+Tesla,Model X,2023,Model X,209,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2023/model-x/
+Tesla,Model X,2023,Plaid (20 inch wheels),211,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2023/plaid-20-inch-wheels/
+Tesla,Model X,2023,Plaid (22 inch wheels),212,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2023/plaid-20-inch-wheels/
+Tesla,Model X,2024,Model X,350,rated,19953,2024 Tesla Model X (All Variants) SUV AWD,,,,5,9.3,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2024/model-x/
+Tesla,Model X,2024,Plaid (20in wheels),351,rated,19953,2024 Tesla Model X (All Variants) SUV AWD,,,,5,9.3,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2024/plaid-20in-wheels/
+Tesla,Model X,2024,Plaid (22in wheels),352,rated,19953,2024 Tesla Model X (All Variants) SUV AWD,,,,5,9.3,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2024/plaid-20in-wheels/
+Tesla,Model X,2025,Model X,595,rated,20800,2025 Tesla Model X (All Variants) SUV AWD,,,,5,9.3,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2025/model-x/
+Tesla,Model X,2025,Plaid (20in wheels),594,rated,20800,2025 Tesla Model X (All Variants) SUV AWD,,,,5,9.3,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2025/plaid-20in-wheels/
+Tesla,Model X,2025,Plaid (22in wheels),597,rated,20800,2025 Tesla Model X (All Variants) SUV AWD,,,,5,9.3,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2025/plaid-20in-wheels/
+Tesla,Model X,2026,Model X,890,rated,22074,2026 TESLA MODEL X SUV BEV AWD,,,,5,9.3,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2026/model-x/
+Tesla,Model X,2026,Plaid,891,rated,22074,2026 TESLA MODEL X SUV BEV AWD,,,,5,9.3,2026-11-25,https://trimindex.com/vehicles/tesla/model-x/2026/plaid/
+Tesla,Model Y,2020,Long Range AWD,20,rated,15145,2020 Tesla Model Y SUV AWD,5,5,5,5,7.9,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2020/long-range-awd/
+Tesla,Model Y,2020,Performance AWD,21,rated,15145,2020 Tesla Model Y SUV AWD,5,5,5,5,7.9,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2020/performance-awd/
+Tesla,Model Y,2020,Performance AWD (21in Wheels),22,rated,15145,2020 Tesla Model Y SUV AWD,5,5,5,5,7.9,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2020/performance-awd/
+Tesla,Model Y,2021,Long Range AWD,77,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2021/long-range-awd/
+Tesla,Model Y,2021,Performance AWD,78,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2021/performance-awd/
+Tesla,Model Y,2021,Standard Range RWD,79,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2021/standard-range-rwd/
+Tesla,Model Y,2022,AWD,126,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2022/awd/
+Tesla,Model Y,2022,Long Range AWD,127,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2022/long-range-awd/
+Tesla,Model Y,2022,Performance AWD,128,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2022/performance-awd/
+Tesla,Model Y,2022,RWD,129,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2022/rwd/
+Tesla,Model Y,2023,AWD,213,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2023/awd/
+Tesla,Model Y,2023,Long Range AWD,214,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2023/long-range-awd/
+Tesla,Model Y,2023,Performance AWD,215,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2023/performance-awd/
+Tesla,Model Y,2024,Long Range AWD,353,rated,19951,2024 Tesla Model Y (All Variants) SUV AWD,5,5,5,5,7.9,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2024/long-range-awd/
+Tesla,Model Y,2024,Long Range AWD-I,354,rated,19951,2024 Tesla Model Y (All Variants) SUV AWD,5,5,5,5,7.9,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2024/long-range-awd-i/
+Tesla,Model Y,2024,Long Range RWD,355,rated,20082,2024 Tesla Model Y RWD SUV RWD,5,5,5,5,9.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2024/long-range-rwd/
+Tesla,Model Y,2024,Performance AWD,356,rated,19951,2024 Tesla Model Y (All Variants) SUV AWD,5,5,5,5,7.9,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2024/performance-awd/
+Tesla,Model Y,2024,RWD,357,rated,20082,2024 Tesla Model Y RWD SUV RWD,5,5,5,5,9.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2024/rwd/
+Tesla,Model Y,2025,Long Range AWD,596,rated,20798,2025 Tesla Model Y SUV AWD,5,5,5,5,7.9,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2025/long-range-awd/
+Tesla,Model Y,2025,Long Range RWD,598,rated,20797,2025 Tesla Model Y SUV RWD,5,5,5,5,9.7,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2025/long-range-rwd/
+Tesla,Model Y,2025,Performance AWD,599,rated,20798,2025 Tesla Model Y SUV AWD,5,5,5,5,7.9,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2025/performance-awd/
+Tesla,Model Y,2026,Long Range AWD,892,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2026/long-range-awd/
+Tesla,Model Y,2026,Long Range RWD,893,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2026/long-range-rwd/
+Tesla,Model Y,2026,Performance AWD,894,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2026/performance-awd/
+Tesla,Model Y,2026,Standard AWD,896,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2026/standard-awd/
+Tesla,Model Y,2026,Standard RWD (18in Wheels),897,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2026/standard-rwd-18in-wheels/
+Tesla,Model Y,2026,Standard RWD (19in Wheels),895,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/tesla/model-y/2026/standard-rwd-18in-wheels/
+Toyota,bZ,2026,(energy capacity 191 Ah),1119,rated,21686,2026 TOYOTA BZ SUV BEV FWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz/2026/energy-capacity-191-ah/
+Toyota,bZ,2026,(energy capacity 200 Ah),1120,rated,21686,2026 TOYOTA BZ SUV BEV FWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz/2026/energy-capacity-200-ah/
+Toyota,bZ,2026,AWD,1121,rated,21687,2026 TOYOTA BZ SUV BEV AWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz/2026/awd/
+Toyota,bZ,2026,AWD Limited,1122,rated,21687,2026 TOYOTA BZ SUV BEV AWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz/2026/awd-limited/
+Toyota,bZ,2026,Limited (energy capacity 191 Ah),1123,rated,21686,2026 TOYOTA BZ SUV BEV FWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz/2026/limited-energy-capacity-191-ah/
+Toyota,bZ,2026,Limited (energy capacity 200 Ah),1124,rated,21686,2026 TOYOTA BZ SUV BEV FWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz/2026/limited-energy-capacity-200-ah/
+Toyota,bZ,2026,Woodland AWD 235/60R18,1125,rated,22522,2026 TOYOTA BZ WOODLAND SUV BEV AWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz/2026/woodland-awd-235-60r18/
+Toyota,bZ,2026,Woodland AWD 235/65R18,1126,rated,22522,2026 TOYOTA BZ WOODLAND SUV BEV AWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz/2026/woodland-awd-235-60r18/
+Toyota,bZ4X,2023,AWD,332,rated,18622,2023 Toyota bZ4X SUV AWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz4x/2023/awd/
+Toyota,bZ4X,2023,bZ4X,329,rated,18621,2023 Toyota bZ4X SUV FWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz4x/2023/bz4x/
+Toyota,bZ4X,2023,Limited,331,rated,18621,2023 Toyota bZ4X SUV FWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz4x/2023/limited/
+Toyota,bZ4X,2023,Limited AWD,330,rated,18622,2023 Toyota bZ4X SUV AWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz4x/2023/limited-awd/
+Toyota,bZ4X,2024,AWD,561,rated,19464,2024 Toyota bZ4X SUV AWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz4x/2024/awd/
+Toyota,bZ4X,2024,bZ4X,560,rated,19463,2024 Toyota bZ4X SUV FWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz4x/2024/bz4x/
+Toyota,bZ4X,2024,Limited,563,rated,19463,2024 Toyota bZ4X SUV FWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz4x/2024/limited/
+Toyota,bZ4X,2024,Limited AWD,562,rated,19464,2024 Toyota bZ4X SUV AWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz4x/2024/limited-awd/
+Toyota,bZ4X,2025,AWD (18inch Wheels),850,rated,20291,2025 Toyota bZ4X SUV AWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz4x/2025/awd-18inch-wheels/
+Toyota,bZ4X,2025,AWD (20inch Wheels),851,rated,20291,2025 Toyota bZ4X SUV AWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz4x/2025/awd-18inch-wheels/
+Toyota,bZ4X,2025,bZ4X,852,rated,20290,2025 Toyota bZ4X SUV FWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz4x/2025/bz4x/
+Toyota,bZ4X,2025,Limited,853,rated,20290,2025 Toyota bZ4X SUV FWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz4x/2025/limited/
+Toyota,bZ4X,2025,Limited AWD,854,rated,20291,2025 Toyota bZ4X SUV AWD,5,5,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/bz4x/2025/limited-awd/
+Toyota,C-HR,2026,SE AWD (18-inch wheels),1127,rated,22525,2026 TOYOTA C-HR SUV BEV AWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/c-hr/2026/awd-18inch/
+Toyota,C-HR,2026,XSE AWD (20-inch wheels),1128,rated,22525,2026 TOYOTA C-HR SUV BEV AWD,5,4,5,4,11.6,2026-11-25,https://trimindex.com/vehicles/toyota/c-hr/2026/awd-20inch/
+Volkswagen,ID. Buzz,2025,4motion,834,rated,20378,2025 Volkswagen ID.BUZZ SUV AWD,5,4,5,4,13,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-buzz/2025/4motion/
+Volkswagen,ID. Buzz,2025,ID. Buzz,835,rated,20377,2025 Volkswagen ID.BUZZ SUV RWD,5,4,5,4,13,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-buzz/2025/id-buzz/
+Volkswagen,ID.4,2021,1st,106,rated,15574,2021 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2021/1st/
+Volkswagen,ID.4,2021,AWD Pro,109,rated,15583,2021 Volkswagen ID.4 SUV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2021/awd-pro/
+Volkswagen,ID.4,2021,AWD Pro S,108,rated,15583,2021 Volkswagen ID.4 SUV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2021/awd-pro-s/
+Volkswagen,ID.4,2021,Pro,107,rated,15574,2021 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2021/pro/
+Volkswagen,ID.4,2021,Pro S,110,rated,15574,2021 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2021/pro-s/
+Volkswagen,ID.4,2022,AWD Pro,195,rated,16517,2022 Volkswagen ID.4 SUV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2022/awd-pro/
+Volkswagen,ID.4,2022,AWD Pro S,196,rated,16517,2022 Volkswagen ID.4 SUV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2022/awd-pro-s/
+Volkswagen,ID.4,2022,Pro,197,rated,16507,2022 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2022/pro/
+Volkswagen,ID.4,2022,Pro S,198,rated,16507,2022 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2022/pro-s/
+Volkswagen,ID.4,2023,AWD Pro,314,rated,18302,2023 Volkswagen ID.4 SUV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2023/awd-pro/
+Volkswagen,ID.4,2023,AWD Pro S,318,rated,18302,2023 Volkswagen ID.4 SUV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2023/awd-pro-s/
+Volkswagen,ID.4,2023,ID.4,315,rated,18301,2023 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2023/id-4/
+Volkswagen,ID.4,2023,Pro,316,rated,18301,2023 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2023/pro/
+Volkswagen,ID.4,2023,Pro S,317,rated,18301,2023 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2023/pro-s/
+Volkswagen,ID.4,2023,S,328,rated,18301,2023 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2023/s/
+Volkswagen,ID.4,2024,AWD Pro,546,rated,19096,2024 Volkswagen ID.4 SUV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2024/awd-pro/
+Volkswagen,ID.4,2024,AWD Pro S,548,rated,19096,2024 Volkswagen ID.4 SUV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2024/awd-pro-s/
+Volkswagen,ID.4,2024,ID.4,545,rated,19097,2024 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2024/id-4/
+Volkswagen,ID.4,2024,Pro,549,rated,19097,2024 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2024/pro/
+Volkswagen,ID.4,2024,Pro S,547,rated,19097,2024 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2024/pro-s/
+Volkswagen,ID.4,2024,S,550,rated,19097,2024 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2024/s/
+Volkswagen,ID.4,2025,AWD Pro,837,rated,20374,2025 Volkswagen ID.4 SUV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2025/awd-pro/
+Volkswagen,ID.4,2025,AWD Pro S,838,rated,20374,2025 Volkswagen ID.4 SUV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2025/awd-pro-s/
+Volkswagen,ID.4,2025,ID.4,836,rated,20373,2025 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2025/id-4/
+Volkswagen,ID.4,2025,Pro,839,rated,20373,2025 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2025/pro/
+Volkswagen,ID.4,2025,Pro S,840,rated,20373,2025 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2025/pro-s/
+Volkswagen,ID.4,2025,S,841,rated,20373,2025 Volkswagen ID.4 SUV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2025/s/
+Volkswagen,ID.4,2026,AWD,1110,rated,21036,2026 VOLKSWAGEN ID.4 SUV BEV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2026/awd/
+Volkswagen,ID.4,2026,ID.4,1109,rated,21037,2026 VOLKSWAGEN ID.4 SUV BEV RWD,5,5,5,4,10.3,2026-11-25,https://trimindex.com/vehicles/volkswagen/id-4/2026/id-4/
+Volvo,C40,2022,Recharge twin,204,not_rated,16985,2022 Volvo C40 P8 Recharge 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/c40/2022/recharge-twin/
+Volvo,C40,2023,Recharge twin,338,not_rated,18673,2023 Volvo C40 Recharge Twin 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/c40/2023/recharge-twin/
+Volvo,C40,2024,Recharge,574,not_rated,19276,2024 Volvo C40 Recharge 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/c40/2024/recharge/
+Volvo,C40,2024,Recharge twin,575,not_rated,19275,2024 Volvo C40 Recharge 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/c40/2024/recharge-twin/
+Volvo,EC40,2025,EC40,867,not_rated,20122,2025 Volvo EC40 4 DR RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ec40/2025/ec40/
+Volvo,EC40,2025,Twin,866,not_rated,20121,2025 Volvo EC40 4 DR AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ec40/2025/twin/
+Volvo,EC40,2026,EC40,1140,not_rated,20869,2026 VOLVO EC40 SUV BEV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ec40/2026/ec40/
+Volvo,EC40,2026,Twin,1141,not_rated,20870,2026 VOLVO EC40 SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ec40/2026/twin/
+Volvo,EX30,2025,Single Motor extended range (18 Inch Wheels),868,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ex30/2025/single-motor-extended-range-19-20-inch-wheels/
+Volvo,EX30,2025,Single Motor extended range (19/20 Inch Wheels),869,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ex30/2025/single-motor-extended-range-19-20-inch-wheels/
+Volvo,EX30,2025,Twin Performance (19 Inch Wheels),870,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ex30/2025/twin-performance-19-inch-wheels/
+Volvo,EX30,2025,Twin Performance (20 Inch Wheels),871,not_rated,,,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ex30/2025/twin-performance-19-inch-wheels/
+Volvo,EX30,2026,Cross Country (18 Inch Wheels),1143,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ex30/2026/cross-country-19-inch-wheels/
+Volvo,EX30,2026,Cross Country (19 Inch Wheels),1142,under_review,,,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ex30/2026/cross-country-19-inch-wheels/
+Volvo,EX30,2026,Single motor extended range,1144,not_rated,20867,2026 VOLVO EX30 SUV BEV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ex30/2026/single-motor-extended-range/
+Volvo,EX30,2026,Twin Performance,1145,not_rated,20868,2026 VOLVO EX30 SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ex30/2026/twin-performance/
+Volvo,EX40,2025,EX40,872,not_rated,20130,2025 Volvo EX40 SUV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ex40/2025/ex40/
+Volvo,EX40,2025,Twin,873,not_rated,20129,2025 Volvo EX40 SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ex40/2025/twin/
+Volvo,EX40,2026,EX40,1146,not_rated,20871,2026 VOLVO EX40 SUV BEV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ex40/2026/ex40/
+Volvo,EX40,2026,Twin,1147,not_rated,20872,2026 VOLVO EX40 SUV BEV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/ex40/2026/twin/
+Volvo,EX90,2025,Twin Motor (20 and 22 Inch Wheels),874,rated,20203,2025 Volvo EX90 SUV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volvo/ex90/2025/twin-motor-21-inch-wheels/
+Volvo,EX90,2025,Twin Motor (21 Inch Wheels),875,rated,20203,2025 Volvo EX90 SUV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volvo/ex90/2025/twin-motor-21-inch-wheels/
+Volvo,EX90,2025,Twin Motor Performance (20 and 22 Inch Wheels),876,rated,20203,2025 Volvo EX90 SUV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volvo/ex90/2025/twin-motor-performance-21-inch-wheels/
+Volvo,EX90,2025,Twin Motor Performance (21 Inch Wheels),884,rated,20203,2025 Volvo EX90 SUV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volvo/ex90/2025/twin-motor-performance-21-inch-wheels/
+Volvo,EX90,2026,(21 Inch Wheels),1149,rated,20882,2026 VOLVO EX90 SUV BEV RWD,,5,5,,,2026-11-25,https://trimindex.com/vehicles/volvo/ex90/2026/ex90/
+Volvo,EX90,2026,EX90,1148,rated,20882,2026 VOLVO EX90 SUV BEV RWD,,5,5,,,2026-11-25,https://trimindex.com/vehicles/volvo/ex90/2026/ex90/
+Volvo,EX90,2026,Twin Motor,1150,rated,20883,2026 VOLVO EX90 SUV BEV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volvo/ex90/2026/twin-motor/
+Volvo,EX90,2026,Twin Motor (21 Inch Wheels),1151,rated,20883,2026 VOLVO EX90 SUV BEV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volvo/ex90/2026/twin-motor/
+Volvo,EX90,2026,Twin Motor Performance,1152,rated,20883,2026 VOLVO EX90 SUV BEV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volvo/ex90/2026/twin-motor-performance/
+Volvo,EX90,2026,Twin Motor Performance (21 Inch Wheels),1153,rated,20883,2026 VOLVO EX90 SUV BEV AWD,5,5,5,4,10.9,2026-11-25,https://trimindex.com/vehicles/volvo/ex90/2026/twin-motor-performance/
+Volvo,XC40 Recharge,2021,Twin Motor,115,not_rated,15723,2021 Volvo XC40 Recharge SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/xc40/2021/awd-bev/
+Volvo,XC40 Recharge,2022,Twin Motor,205,not_rated,16998,2022 Volvo XC40 P8 Recharge AWD SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/xc40/2022/recharge-twin/
+Volvo,XC40 Recharge,2023,Twin Motor,339,not_rated,18685,2023 Volvo XC40 Recharge Twin SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/xc40/2023/recharge-twin/
+Volvo,XC40 Recharge,2024,Single Motor,577,not_rated,19287,2024 Volvo XC40 Recharge SUV RWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/xc40/2024/recharge/
+Volvo,XC40 Recharge,2024,Twin Motor,576,not_rated,19286,2024 Volvo XC40 Recharge SUV AWD,,,,,,2026-11-25,https://trimindex.com/vehicles/volvo/xc40/2024/recharge-twin/

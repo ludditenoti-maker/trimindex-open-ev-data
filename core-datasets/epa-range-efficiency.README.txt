@@ -1,0 +1,29 @@
+EPA range, efficiency and charge time per trim
+https://trimindex.com/data/epa-range-efficiency.csv
+
+One row per TrimIndex trim page with an EPA record: the figures fueleconomy.gov publishes for that record. A figure is empty where the page does not show it as EPA's (a held value, or a record for another configuration).
+
+Data through: 2026-11-25 (EPA records as retrieved from fueleconomy.gov on this date).
+Rows: 1,131, plus one header row. UTF-8, comma-separated, RFC 4180 quoting, CRLF line ends.
+A text value that starts with =, +, -, @ or a tab (after any leading spaces) carries a leading apostrophe so spreadsheets do not run it as a formula; numbers are written plainly.
+
+Licence and sources
+- TrimIndex licenses this file under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): its selection, the matching of records to model years and trims, the counts. Credit "TrimIndex (trimindex.com)" and link to https://trimindex.com/data/.
+- The underlying records come from fueleconomy.gov (U.S. EPA and U.S. Department of Energy). EPA's data licence page (https://edg.epa.gov/EPA_Data_License.htm) states that data produced by EPA is in the public domain by default and not subject to domestic copyright protection (17 U.S.C. 105). EPA has not reviewed or endorsed TrimIndex.
+
+Columns
+- make: Manufacturer as TrimIndex names it.
+- model: Model as TrimIndex pages name it (EQS Sedan and EQS SUV are separate models).
+- model_year: Model year.
+- trim: Trim as the TrimIndex page names it.
+- trimindex_vehicle_id: TrimIndex vehicle id: the key that joins the per-trim files.
+- epa_vehicle_id: fueleconomy.gov vehicle id of the record.
+- epa_range_mi: EPA combined range, miles.
+- epa_efficiency_kwh_100mi: EPA combined consumption, kWh per 100 miles.
+- epa_combined_mpge: EPA combined MPGe.
+- epa_charge_240v_hours: EPA time to charge at 240 V, hours.
+- epa_record_modified: Date fueleconomy.gov last modified the record, where it states one.
+- page_url: The TrimIndex trim page that shows these figures.
+
+How the figures are built: https://trimindex.com/methodology/
+Report an error: https://trimindex.com/corrections/
